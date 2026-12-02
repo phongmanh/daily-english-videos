@@ -1,0 +1,58 @@
+name: Collect stats
+
+# Read-only: views, watch time, likes, followers from YouTube, Facebook and Instagram.
+# Writes stats/summary.md, stats/latest.json and stats/history/<date>.json.
+# Time doesn't matter much, so GitHub's own (sometimes late) schedule is fine here.
+on:
+  schedule:
+    - cron: "23 2 * * *"    # 02:23 UTC = 09:23 Vietnam time
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back"
+        default: "90"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install packages
+        run: pip install google-api-python-client google-auth requests
+
+      - name: Collect stats
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python scripts/collect_stats.py --days "${{ inputs.days || '90' }}"
+
+      - name: Show summary on the run page
+        if: always()
+        run: '[ -f stats/summary.md ] && cat stats/summary.md >> "$GITHUB_STEP_SUMMARY" || true'
+
+      - name: Save
+        run: |
+          git config user.name "daily-english-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats/
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Stats $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
+          exit 1

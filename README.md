@@ -47,6 +47,7 @@ GitHub Actions (daily, 11:47 and 17:47 VN)  .github/workflows/publish-instagram.
 |---|---|
 | `words/<word>.json` | All content for one word (meaning, example, phonemes, colors) |
 | `words/queue.json` | Posting order |
+| `stats/summary.md` | Daily stats from YouTube, Facebook, Instagram (`scripts/collect_stats.py`, run by *Collect stats*) |
 | `state/published.json` | What has been posted (don't edit by hand unless re-posting) |
 | `engine/art/` | One illustration class per word (`WORD = "..."`, `frame(t)` → 1600×1600 image); `fallback.py` = backup picture for a word without one |
 | `scripts/check_words.py` | Is the queue low? (`--status`) / check new words before they're queued (`--check`) |

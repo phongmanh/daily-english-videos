@@ -11,7 +11,11 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 
 if len(sys.argv) != 2:
     sys.exit(__doc__)
-flow = InstalledAppFlow.from_client_secrets_file(sys.argv[1], scopes=["https://www.googleapis.com/auth/youtube.upload"])
+# upload = post videos; readonly + yt-analytics.readonly = read stats (scripts/collect_stats.py)
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
+          "https://www.googleapis.com/auth/youtube.readonly",
+          "https://www.googleapis.com/auth/yt-analytics.readonly"]
+flow = InstalledAppFlow.from_client_secrets_file(sys.argv[1], scopes=SCOPES)
 creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
 cs = json.load(open(sys.argv[1]))
 cs = cs.get("installed") or cs.get("web")
