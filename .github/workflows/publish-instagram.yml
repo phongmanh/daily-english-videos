@@ -2,6 +2,7 @@ name: Publish Instagram
 
 # Instagram's API can't schedule posts. The night runs upload the Reels and save them in
 # state/pending_instagram.json; these runs publish whatever is due (12:00 review, 18:00 post).
+# On Facebook "live" test days they also publish the Facebook post (state/pending_facebook.json).
 on:
   schedule:
     - cron: "47 4 * * *"    # 04:47 UTC = 11:47 Vietnam time (12:00 review)
@@ -10,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  actions: read          # to download the night run's video for live Facebook posts
 
 concurrency:
   group: daily-video        # never overlaps with the daily run
@@ -35,6 +37,14 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python scripts/instagram.py publish
+
+      - name: Publish the waiting Facebook posts that are due (Facebook test, live days)
+        if: ${{ always() }}
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/facebook_live.py publish
 
       - name: Save state
         if: ${{ always() }}

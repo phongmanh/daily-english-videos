@@ -1,9 +1,10 @@
 name: Daily video
 
 # Two posts a day:
-#   18:00  the cycle: 5 x word Short  ->  long video (those 5 words)  ->  repeat
+#   18:00  a new word Short every day
 #   12:00  review Short: 3 words already posted ("Do you remember?" or an A/B/C quiz, alternating);
-#          on Sundays, the next story from stories/queue.json instead (when all its words are posted)
+#          on Tue/Thu/Sun, the next story from stories/queue.json instead (when all its words are posted)
+#   The weekly long video is paused (LONG_VIDEO=off in scripts/make_video.py).
 # Runs at night (off the hour, so GitHub delays don't matter); the videos are scheduled to go public later.
 # Each slot has backups in case GitHub drops a scheduled run; only one run per slot posts each day.
 on:
@@ -156,7 +157,15 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           if [ -z "$FB_PAGE_TOKEN" ]; then echo "::warning::Facebook secrets not set — skipping (see SETUP.md)"; exit 0; fi
-          python scripts/upload_facebook.py out/meta.json --publish-at "$PUBLISH_AT"
+          # Facebook test (scripts/facebook_live.py): alternate days are published live at posting time
+          FB_MODE=$(python scripts/facebook_live.py mode --publish-at "$PUBLISH_AT")
+          echo "fb_mode=$FB_MODE" >> "$GITHUB_OUTPUT"
+          if [ "$FB_MODE" = "live" ]; then
+            python scripts/facebook_live.py save out/meta.json --publish-at "$PUBLISH_AT" \
+              --run-id "${{ github.run_id }}" --artifact "$KIND-$LABEL"
+          else
+            python scripts/upload_facebook.py out/meta.json --publish-at "$PUBLISH_AT"
+          fi
 
       - name: Upload to Instagram (published by the 11:47 / 17:47 run)
         id: ig
@@ -182,15 +191,16 @@ jobs:
           python scripts/tiktok.py send out/meta.json --publish-at "$PUBLISH_AT"
 
       - name: Record as posted
-        if: ${{ !cancelled() && !inputs.dry_run && (steps.yt.outputs.youtube_id != '' || steps.fb.outputs.facebook_id != '' || steps.ig.outputs.instagram_id != '' || steps.ig.outputs.instagram_pending != '' || steps.tt.outputs.tiktok_id != '') }}
+        if: ${{ !cancelled() && !inputs.dry_run && (steps.yt.outputs.youtube_id != '' || steps.fb.outputs.facebook_id != '' || steps.fb.outputs.facebook_pending != '' || steps.ig.outputs.instagram_id != '' || steps.ig.outputs.instagram_pending != '' || steps.tt.outputs.tiktok_id != '') }}
         run: |
           python scripts/mark_published.py out/meta.json --youtube "${{ steps.yt.outputs.youtube_id }}" \
             --facebook "${{ steps.fb.outputs.facebook_id }}" --instagram "${{ steps.ig.outputs.instagram_id }}" \
-            --tiktok "${{ steps.tt.outputs.tiktok_id }}" --publish-at "$PUBLISH_AT"
+            --tiktok "${{ steps.tt.outputs.tiktok_id }}" --fb-mode "${{ steps.fb.outputs.fb_mode }}" --publish-at "$PUBLISH_AT"
           git config user.name "daily-english-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/published.json
           [ -f state/pending_instagram.json ] && git add state/pending_instagram.json
+          [ -f state/pending_facebook.json ] && git add state/pending_facebook.json
           for f in docs/tiktok.json state/tiktok_token.enc; do [ -f "$f" ] && git add "$f"; done
           git commit -m "Posted $KIND: $LABEL (public $PUBLISH_AT)"
           git pull --rebase --quiet && git push

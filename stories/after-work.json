@@ -1,0 +1,23 @@
+{
+ "title": "After a Long Day",
+ "lines": [
+  {
+   "word": "unwind",
+   "text": "After a long day at work, Minh wanted to unwind."
+  },
+  {
+   "word": "serene",
+   "text": "He sat by the lake, where everything was quiet and serene.",
+   "say": "He sat by the lake, where everything was quiet, and serene."
+  },
+  {
+   "word": "sip",
+   "text": "He sipped a cup of Vietnamese coffee."
+  },
+  {
+   "word": "cozy",
+   "text": "At home, his little room felt warm and cozy.",
+   "say": "At home, his little room felt warm, and cozy."
+  }
+ ]
+}

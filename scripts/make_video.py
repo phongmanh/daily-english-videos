@@ -12,7 +12,7 @@ Usage:
   python scripts/make_video.py --kind review                 # today's 12:00 review
   python scripts/make_video.py --kind story --story rainy-evening
 
-Stories (stories/<name>.json, order in stories/queue.json) go out in the 12:00 slot on Sundays,
+Stories (stories/<name>.json, order in stories/queue.json) go out in the 12:00 slot on Tue/Thu/Sun (STORY_DAYS),
 once every word in the story has already been posted. A story is recorded as a review post
 with style "story", so the rest of the pipeline treats it like any other 12:00 post.
 """
@@ -22,6 +22,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 BATCH = 5
+# Weekly long video: paused (Dec 2026) - it got ~1-6 views and takes 10-15 min to build.
+# Set LONG_VIDEO=on (env or workflow) to bring it back.
+LONG_VIDEO = os.environ.get("LONG_VIDEO", "off").lower() == "on"
+# 12:00 slot: a story on these weekdays (Mon=0 ... Sun=6) when one is ready; other days recall/quiz.
+STORY_DAYS = {1, 3, 6}      # Tue, Thu, Sun
 from scripts.captions import word_meta, quiz_meta, long_meta, review_meta, story_meta
 VN = timezone(timedelta(hours=7))
 
@@ -40,6 +45,8 @@ def plan():
     batch = [e["word"] for e in since if e.get("kind", "word") == "word"]
     posted = {e["word"] for e in pub if e.get("kind", "word") == "word" and "word" in e}
     queue = [w for w in load("words/queue.json")["queue"] if w not in posted]
+    if not LONG_VIDEO:
+        return ("word", queue[0]) if queue else (None, "Queue is empty: add words to words/queue.json")
     if len(batch) < BATCH:
         if queue:
             return "word", queue[0]
@@ -63,7 +70,7 @@ def next_story(public_words):
     return None
 
 def plan_review(day=None):
-    """Sunday: the next ready story, if any. Otherwise pick 3 words that are already public,
+    """Story days (Tue/Thu/Sun): the next ready story, if any. Otherwise pick 3 words that are already public,
     mostly recent ones. Even days: recall, odd days: quiz."""
     day = day or datetime.now(VN).date()
     now = datetime.now(VN)
@@ -79,7 +86,7 @@ def plan_review(day=None):
             seen.append(e["word"])
     if len(seen) < 3:
         return None, "Need at least 3 posted words for a review"
-    if day.weekday() == 6:
+    if day.weekday() in STORY_DAYS:
         name = next_story(set(seen))
         if name:
             return "story", name

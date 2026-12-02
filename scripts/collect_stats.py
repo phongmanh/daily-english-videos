@@ -47,7 +47,7 @@ def post_index():
         if e.get("style"):
             kind = f"{kind}-{e['style']}"          # review-quiz / review-recall
         label = e.get("word") or e.get("story") or ", ".join(e.get("words", []))
-        info = {"kind": kind, "label": label, "publish_at": e.get("publish_at", "")}
+        info = {"kind": kind, "label": label, "publish_at": e.get("publish_at", ""), "fb_mode": e.get("fb_mode", "")}
         for key in ("youtube_id", "facebook_id", "instagram_id"):
             if e.get(key):
                 idx[e[key]] = info
@@ -177,6 +177,7 @@ def facebook(days, idx):
     for v in vids:
         info = idx.get(v["id"], {})
         row = {"id": v["id"], "kind": info.get("kind", "manual"), "label": info.get("label", ""),
+               "fb_mode": info.get("fb_mode") or ("by hand" if not info else "scheduled"),
                "title": v.get("title") or (v.get("description") or "")[:60],
                "published": v.get("created_time"), "length_s": v.get("length"),
                "url": v.get("permalink_url")}
@@ -288,8 +289,8 @@ def summary(snap):
         L.append("")
 
     if fb:
-        L += ["## Facebook videos", "| Published | Kind | Word(s) | Plays | Avg watch (s) | Reactions | Comments | Shares |",
-              "|---|---|---|---|---|---|---|---|"]
+        L += ["## Facebook videos", "| Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |",
+              "|---|---|---|---|---|---|---|---|---|"]
         hidden = 0
         for v in fb["videos"]:
             i = v.get("insights", {})
@@ -301,7 +302,7 @@ def summary(snap):
                 hidden += 1; continue      # never played: unpublished copies, failed uploads
             react = sum((i.get("post_video_likes_by_reaction_type") or i.get("total_video_reactions_by_type_total") or {}).values())
             social = i.get("post_video_social_actions") or i.get("total_video_stories_by_action_type") or {}
-            L.append(f"| {(v['published'] or '')[:10]} | {v['kind']} | {name(v)} | {n(plays)} | {secs(avg)} "
+            L.append(f"| {(v['published'] or '')[:10]} | {v['kind']} | {name(v)} | {v.get('fb_mode', '')} | {n(plays)} | {secs(avg)} "
                      f"| {n(react)} | {n(social.get('COMMENT', 0))} | {n(social.get('SHARE', 0))} |")
         if hidden:
             L.append(f"\n({hidden} Facebook videos with no plays are not shown.)")

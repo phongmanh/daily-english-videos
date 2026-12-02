@@ -12,7 +12,7 @@ X0, TWS = 96, 860
 PS = 720
 PX, PY = (W - PS) // 2 - 7, 220
 
-def _paper_bg(bg, accent):
+def _paper_bg(bg, accent, word=""):
     rng = np.random.default_rng(7)
     arr = np.ones((H, W, 3), np.float32) * np.array(bg, np.float32)
     arr += rng.normal(0, 5, (H, W, 1)).astype(np.float32)
@@ -25,7 +25,9 @@ def _paper_bg(bg, accent):
             d.ellipse([x - 2.5, y - 2.5, x + 2.5, y + 2.5], fill=INK + (38,))
     d.rounded_rectangle([PX + 16, PY + 16, PX + PS + 16, PY + PS + 16], 40, fill=INK + (255,))
     f = inter("Bold", 30); f2 = gel(36, b"Bold Italic", italic=True)
-    t1, t2 = "DAILY ENGLISH", "word of the day"
+    t1, t2 = "DAILY ENGLISH", f"{word} nghĩa là gì?" if word else "word of the day"   # hook from frame 0
+    while word and d.textlength(t1, font=f) + 72 + d.textlength(t2, font=f2) > W - 80 and f2.size > 24:
+        f2 = gel(f2.size - 2, b"Bold Italic", italic=True)
     w1, w2 = d.textlength(t1, font=f), d.textlength(t2, font=f2)
     x = (W - (w1 + 72 + w2)) / 2
     d.rounded_rectangle([x, 104, x + w1 + 48, 160], 28, fill=INK + (255,))
@@ -74,7 +76,7 @@ def _card(wd, accent):
 
 def build_scene(wd, dur, mk):
     accent, bg = tuple(wd["accent"]), tuple(wd["bg"])
-    BGA = _paper_bg(bg, accent)
+    BGA = _paper_bg(bg, accent, wd["word"])
     MASK, BORDER = _masks()
     art = get_art(wd["word"])
     first = lambda k: mk[k][0][0]

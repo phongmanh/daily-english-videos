@@ -28,12 +28,13 @@ def _body(lines, shorts):
 
 def word_meta(wd):
     w = wd["word"]
-    lines = [f"📖 Word of the Day: {w} {wd['ipa']} ({wd['pos']})",
-             f"🇻🇳 {wd['vi']}",
+    lines = [f"🇻🇳 {w} nghĩa là gì? → {wd['vi']}",
+             f"📖 Word of the Day: {w} {wd['ipa']} ({wd['pos']})",
              f"💡 Meaning: {wd['meaning']}",
              f"✏️ Example: {wd['example']}",
              f"🗣️ Sounds like: {_sounds_like(wd)}"]
-    return {"title": _fit(f"{w} ({_vi_short(wd)}) – How to Pronounce | {BRAND} #shorts"),
+    # Vietnamese search phrasing first: most viewers are Vietnamese learners searching "<word> nghĩa là gì"
+    return {"title": _fit(f"{w} nghĩa là gì? Cách phát âm {w} chuẩn | {BRAND} #shorts"),
             "description": _body(lines, shorts=True),
             "facebook_description": _body(lines, shorts=False),
             "tags": TAGS + [w, f"how to pronounce {w}", f"{w} meaning", f"{w} nghĩa là gì"]}
@@ -66,17 +67,17 @@ def review_meta(style, words):
     """style: 'recall' (do you remember?) or 'quiz' (A/B/C). Posted at 12:00."""
     names = [w["word"] for w in words]
     if style == "recall":
-        lines = ["🧠 Daily Review: Do you still remember these words?",
-                 "🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?", ""] + \
+        lines = ["🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?",
+                 "🧠 Daily Review: Do you still remember these words?", ""] + \
                 [f"• {w['word']} {w['ipa']}" for w in words] + \
                 ["", f"💬 Comment how many you remembered: 0 to {len(words)}!"]
-        title = f"Do You Remember? {', '.join(names)} – Daily Review | {BRAND} #shorts"
+        title = f"Bạn còn nhớ {' và '.join(names)} nghĩa là gì? Ôn từ vựng | {BRAND} #shorts"
     else:
-        lines = ["🧠 Quick Quiz: Can you get 3/3?",
-                 "🇻🇳 Ôn tập từ vựng – bạn được mấy điểm?",
+        lines = ["🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?",
+                 "🧠 Quick Quiz: Can you get 3/3?",
                  f"📝 Words: {' · '.join(sorted(names))}",
                  "💬 Comment your score: 0, 1, 2 or 3!"]
-        title = f"Quick English Quiz – Can You Get 3/3? | {BRAND} #shorts"
+        title = f"Đố vui từ vựng tiếng Anh – Bạn được 3/3 không? | {BRAND} #shorts"
     return {"title": _fit(title),
             "description": _body(lines, shorts=True),
             "facebook_description": _body(lines, shorts=False),
@@ -85,11 +86,11 @@ def review_meta(style, words):
 def story_meta(story, words):
     """Story Short: a tiny story that uses words we already taught (posted in the 12:00 slot)."""
     names = [w["word"] for w in words]
-    lines = [f"📖 Story time: {story['title']}",
-             "🇻🇳 Nghe một câu chuyện ngắn và tìm những từ bạn đã học!", ""] + \
+    lines = ["🇻🇳 Nghe một câu chuyện ngắn và tìm những từ bạn đã học!",
+             f"📖 Story time: {story['title']}", ""] + \
             [f"• {w['word']} {w['ipa']} – {w['vi']}" for w in words] + \
             ["", "💬 Which word do you like most? Write your own sentence with it!"]
-    return {"title": _fit(f"{story['title']} – A Tiny English Story ({', '.join(names)}) | {BRAND} #shorts"),
+    return {"title": _fit(f"Truyện ngắn tiếng Anh: {story['title']} ({', '.join(names)}) | {BRAND} #shorts"),
             "description": _body(lines, shorts=True),
             "facebook_description": _body(lines, shorts=False),
             "tags": TAGS + ["english story", "short english story", "learn english with stories"] + names}

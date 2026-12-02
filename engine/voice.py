@@ -47,8 +47,8 @@ LINES = {
     "turn": ["Your turn.", "Now you try.", "Say it with me.", "Now you.", "Try it out loud."],
     "meaning": ["It means:", "This word means:", "Here's the meaning:", "In simple words:"],
     "example": ["For example:", "Like this:", "You can say:", "Here's an example:"],
-    "follow": ["Follow for a new word every day!", "See you tomorrow with a new word!",
-               "Follow for one new word every day!", "Come back tomorrow for another word!"],
+    "follow": ["Follow for a new word every day!", "See you tomorrow!",
+               "Follow for more!", "New word tomorrow!"],
 }
 
 def pick(key, seed):
@@ -56,29 +56,27 @@ def pick(key, seed):
     return opts[(seed + 7 * list(LINES).index(key)) % len(opts)]
 
 def short_track(W):
-    """Narration for one Short. W is a word dict from words/<word>.json."""
+    """Narration for one Short (~25 s). W is a word dict from words/<word>.json.
+    Starts with the word itself (no intro line) so the first 2 seconds carry the hook."""
     seed = sum(map(ord, W["word"]))
-    tr = Track(0.5)
-    tr.add("hook", say(pick("hook", seed)), 0.25)
-    tr.add("word", say(W["ph"], ph=True), 0.8)
-    tr.add("listen", say(pick("listen", seed)), 0.4)
+    tr = Track(0.3)
+    tr.marks["hook"] = [[0.3, 0.3]]
+    tr.add("word", say(W["ph"], ph=True), 0.5)
+    tr.marks["listen"] = [[round(tr.t, 3), round(tr.t, 3)]]      # pronunciation card appears (no speech)
     for j, s in enumerate(W["syl"]):
-        tr.add(f"syl{j}", say(s, speed=SLOW, ph=True), 0.45)
-    tr.gap(0.15)
-    tr.add("word", say(W["ph"], speed=SLOW, ph=True), 0.55)
-    tr.add("word", say(W["ph"], ph=True), 0.8)
-    tr.add("note", say(W["note_say"]), 0.8)
+        tr.add(f"syl{j}", say(s, speed=SLOW, ph=True), 0.3)
+    tr.add("word", say(W["ph"], ph=True), 0.5)
     if W.get("vn_tip_say"):
-        tr.add("vntip", say(pick("vn", seed) + " " + W["vn_tip_say"]), 0.8)
-    tr.add("turn_say", say(pick("turn", seed)), 0.3)
+        tr.add("vntip", say(W["vn_tip_say"]), 0.5)
+    tr.add("turn_say", say(pick("turn", seed)), 0.2)
     st = tr.t
-    tr.gap(2.2)
+    tr.gap(1.8)
     tr.marks["turn"] = [[round(st, 3), round(tr.t, 3)]]
-    tr.add("word", say(W["ph"], ph=True), 0.9)
-    tr.add("meaning", say(pick("meaning", seed) + " " + W["mean_say"]), 0.7)
-    tr.add("example", say(pick("example", seed) + " " + W["ex_say"]), 0.8)
+    tr.add("word", say(W["ph"], ph=True), 0.5)
+    tr.add("meaning", say(pick("meaning", seed) + " " + W["mean_say"]), 0.4)
+    tr.add("example", say(W["ex_say"]), 0.5)
     tr.add("follow", say(pick("follow", seed)), 0.0)
-    audio, dur = tr.render(1.5)
+    audio, dur = tr.render(0.9)
     return audio, dur, tr.marks
 
 NUM = ["one", "two", "three", "four", "five"]

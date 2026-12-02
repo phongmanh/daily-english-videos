@@ -1,0 +1,22 @@
+{
+ "title": "Sunday in the Park",
+ "lines": [
+  {
+   "word": "stroll",
+   "text": "On Sunday morning, Nam strolled through the park."
+  },
+  {
+   "word": "breeze",
+   "text": "A cool breeze moved the leaves above him.",
+   "say": "A cool breeze... moved the leaves above him."
+  },
+  {
+   "word": "bloom",
+   "text": "Pink flowers were starting to bloom in the sun."
+  },
+  {
+   "word": "picnic",
+   "text": "His friends were waiting for him with a big picnic."
+  }
+ ]
+}

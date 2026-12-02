@@ -131,6 +131,17 @@ GitHub → **Actions → Daily video → Run workflow**
 - To post a review by hand: **Run workflow** with kind = **review**.
 - Posts are recorded in `state/published.json`; the next word comes from `words/queue.json`.
 
+## Tests running (from Dec 2026)
+
+Based on the first stats (`stats/summary.md`):
+- **Facebook: scheduled vs live** (`scripts/facebook_live.py`). Alternate days: the Reel is either scheduled by the
+  night run (as before) or published live at 11:47 / 17:47 by the *Publish Instagram* run. The *Posted* column in
+  `stats/summary.md` shows which. Stop with `FB_TEST=off`.
+- **Vietnamese titles**: "<word> nghĩa là gì? Cách phát âm <word> chuẩn", and "<word> nghĩa là gì?" on screen from the first frame.
+- **Shorter word Shorts**: ~20–25 s (was 35–41 s). The video starts with the word, no intro line.
+- **More stories**: Tue, Thu and Sun at 12:00 (`STORY_DAYS` in `scripts/make_video.py`), from `stories/queue.json`.
+- **Weekly long video paused** (`LONG_VIDEO=on` brings it back).
+
 ## If something breaks
 
 - GitHub emails you when a run fails. Open the run to see which step failed.
