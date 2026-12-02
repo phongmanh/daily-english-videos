@@ -98,6 +98,25 @@ you open it, paste the caption and tap **Post** (about 30 seconds).
 (or whenever you like). Captions with a **Copy** button: <https://phongmanh.github.io/daily-english-videos/tiktok.html>.
 TikTok allows at most **5 waiting drafts** in 24 hours: if you don't post or delete them, new ones are skipped.
 
+## 2d. Stats (read-only, for the Collect stats run)
+
+Uses the same secrets — you only add permissions once.
+
+**YouTube**
+1. Google Cloud → **APIs & Services → Library** → enable **YouTube Analytics API** (YouTube Data API v3 is already on).
+2. **OAuth consent screen → Data access / Scopes** → add `youtube.readonly` and `yt-analytics.readonly`.
+3. Run `python scripts/get_youtube_token.py ~/Downloads/client_secret_xxx.json` again (it now asks for upload + read),
+   sign in to the **Daily English** channel, and update `YT_REFRESH_TOKEN`. Uploads keep working with the new token.
+
+**Facebook / Instagram**
+1. Generate the Page token again (step 2) and add `read_insights` (Facebook) and `instagram_manage_insights` (Instagram)
+   to the permissions you already have. Keep the old ones.
+2. Make it long-lived the same way and update `FB_PAGE_TOKEN`.
+
+Then **Actions → Collect stats → Run workflow**. It writes `stats/summary.md` (tables), `stats/latest.json`
+and one file per day in `stats/history/`. If a platform lacks a permission, the run still finishes and
+shows a warning saying which one to add.
+
 ## 3. Test
 
 GitHub → **Actions → Daily video → Run workflow**
