@@ -271,6 +271,18 @@ def n(x):
     return "" if x is None else (f"{x:,}" if isinstance(x, int) else str(x))
 
 
+def secs(ms):
+    return "" if not ms else f"{ms / 1000:.1f}"
+
+
+def name(v):
+    """Word(s) for our posts; first line of the title for posts made by hand."""
+    if v.get("label"):
+        return v["label"]
+    t = (v.get("title") or "").splitlines()[0] if v.get("title") else ""
+    return t[:40].replace("|", "/")
+
+
 def summary(snap):
     L = [f"# Daily English stats", f"Updated {snap['collected_at']} (Vietnam time). Last {snap['days']} days.", ""]
     yt, fb, ig = snap.get("youtube"), snap.get("facebook"), snap.get("instagram")
@@ -285,7 +297,7 @@ def summary(snap):
         L += ["## YouTube videos", "| Published | Kind | Word(s) | Views | Likes | Comm. | Avg watch (s) | Avg % watched | Subs + |",
               "|---|---|---|---|---|---|---|---|---|"]
         for v in yt["videos"]:
-            L.append(f"| {v['published'][:10]} | {v['kind']} | {v['label'] or v['title'][:30]} | {n(v['views'])} | {n(v['likes'])} "
+            L.append(f"| {v['published'][:10]} | {v['kind']} | {name(v)} | {n(v['views'])} | {n(v['likes'])} "
                      f"| {n(v['comments'])} | {n(v.get('avg_view_seconds'))} | {n(v.get('avg_view_percent'))} | {n(v.get('subs_gained'))} |")
         if yt.get("traffic_sources"):
             L += ["", "Where YouTube views come from: " +
@@ -293,26 +305,33 @@ def summary(snap):
         L.append("")
 
     if fb:
-        L += ["## Facebook videos", "| Published | Kind | Word(s) | Plays | Reach | Avg watch (ms) | Reactions/comments/shares |",
-              "|---|---|---|---|---|---|---|"]
+        L += ["## Facebook videos", "| Published | Kind | Word(s) | Plays | Avg watch (s) | Reactions | Comments | Shares |",
+              "|---|---|---|---|---|---|---|---|"]
+        hidden = 0
         for v in fb["videos"]:
             i = v.get("insights", {})
-            plays = i.get("blue_reels_play_count") or i.get("fb_reels_total_plays") or i.get("total_video_views")
-            reach = i.get("post_impressions_unique") or i.get("total_video_impressions_unique")
-            avg = i.get("post_video_avg_time_watched") or i.get("total_video_avg_time_watched")
-            social = i.get("post_video_social_actions") or i.get("total_video_stories_by_action_type")
-            L.append(f"| {(v['published'] or '')[:10]} | {v['kind']} | {v['label'] or v['title'][:30]} | {n(plays)} "
-                     f"| {n(reach)} | {n(avg)} | {social if social else ''} |")
+            plays = i.get("blue_reels_play_count") or i.get("total_video_views") or 0
+            avg = i.get("post_video_avg_time_watched") or i.get("total_video_avg_time_watched") or 0
+            if not plays and avg and i.get("post_video_view_time"):
+                plays = f"~{round(i['post_video_view_time'] / avg)}"   # no play count for these: total watch time / avg
+            if not plays and not avg:
+                hidden += 1; continue      # never played: unpublished copies, failed uploads
+            react = sum((i.get("post_video_likes_by_reaction_type") or i.get("total_video_reactions_by_type_total") or {}).values())
+            social = i.get("post_video_social_actions") or i.get("total_video_stories_by_action_type") or {}
+            L.append(f"| {(v['published'] or '')[:10]} | {v['kind']} | {name(v)} | {n(plays)} | {secs(avg)} "
+                     f"| {n(react)} | {n(social.get('COMMENT', 0))} | {n(social.get('SHARE', 0))} |")
+        if hidden:
+            L.append(f"\n({hidden} Facebook videos with no plays are not shown.)")
         L.append("")
 
     if ig:
-        L += ["## Instagram Reels", "| Published | Kind | Word(s) | Views | Reach | Likes | Saves | Shares | Avg watch (ms) |",
+        L += ["## Instagram Reels", "| Published | Kind | Word(s) | Views | Reach | Likes | Saves | Shares | Avg watch (s) |",
               "|---|---|---|---|---|---|---|---|---|"]
         for v in ig["videos"]:
             i = v.get("insights", {})
-            L.append(f"| {v['published'][:10]} | {v['kind']} | {v['label'] or v['title'][:30]} | {n(i.get('views'))} "
+            L.append(f"| {v['published'][:10]} | {v['kind']} | {name(v)} | {n(i.get('views'))} "
                      f"| {n(i.get('reach'))} | {n(v.get('likes'))} | {n(i.get('saved'))} | {n(i.get('shares'))} "
-                     f"| {n(i.get('ig_reels_avg_watch_time'))} |")
+                     f"| {secs(i.get('ig_reels_avg_watch_time'))} |")
         L.append("")
     return "\n".join(L)
 
