@@ -104,8 +104,8 @@ Uses the same secrets — you only add permissions once.
 
 **YouTube**
 1. Google Cloud → **APIs & Services → Library** → enable **YouTube Analytics API** (YouTube Data API v3 is already on).
-2. **OAuth consent screen → Data access / Scopes** → add `youtube.readonly` and `yt-analytics.readonly`.
-3. Run `python scripts/get_youtube_token.py ~/Downloads/client_secret_xxx.json` again (it now asks for upload + read),
+2. **Google Auth Platform → Data Access** → add `yt-analytics.readonly` (non-sensitive, no verification). Don't add `youtube.readonly`: it needs Google's approval and isn't used.
+3. Run `python scripts/get_youtube_token.py ~/Downloads/client_secret_xxx.json` again (it now asks for upload + analytics),
    sign in to the **Daily English** channel, and update `YT_REFRESH_TOKEN`. Uploads keep working with the new token.
 
 **Facebook / Instagram**

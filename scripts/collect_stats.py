@@ -7,7 +7,7 @@ Writes:
 
 Needs env (same secrets as the upload runs):
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-      the refresh token must include the read scopes (run scripts/get_youtube_token.py again once)
+      the refresh token must include yt-analytics.readonly (run scripts/get_youtube_token.py again once)
   FB_PAGE_ID, FB_PAGE_TOKEN
       Page token with read_insights (+ instagram_manage_insights for Instagram)
 A platform whose secrets or permissions are missing is skipped with a warning; the others still run.
@@ -24,8 +24,7 @@ PUBLISHED = os.path.join(ROOT, "state", "published.json")
 VN = timezone(timedelta(hours=7))
 V = "v25.0"
 API = f"https://graph.facebook.com/{V}"
-YT_SCOPES = ["https://www.googleapis.com/auth/youtube.readonly",
-             "https://www.googleapis.com/auth/yt-analytics.readonly"]
+YT_SCOPES = ["https://www.googleapis.com/auth/yt-analytics.readonly"]
 
 
 def warn(msg):
@@ -56,6 +55,8 @@ def post_index():
 
 
 # ---------- YouTube ----------
+# Uses only the YouTube Analytics API (scope yt-analytics.readonly, non-sensitive, no Google
+# verification needed). Video names come from state/published.json. Analytics numbers lag 1-3 days.
 
 def youtube(days, idx):
     try:
@@ -65,79 +66,51 @@ def youtube(days, idx):
                             token_uri="https://oauth2.googleapis.com/token",
                             client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
                             scopes=YT_SCOPES)
-        data = build("youtube", "v3", credentials=creds, cache_discovery=False)
-        ch = data.channels().list(part="snippet,statistics,contentDetails", mine=True).execute()["items"][0]
+        an = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
+        end = datetime.now(VN).date()
+        start = end - timedelta(days=days)
+
+        def q(**kw):
+            r = an.reports().query(ids="channel==MINE", endDate=str(end), **kw).execute()
+            cols = [c["name"] for c in r["columnHeaders"]]
+            return [dict(zip(cols, row)) for row in r.get("rows", [])]
+
+        life = q(startDate="2005-01-01", metrics="views,subscribersGained,subscribersLost")
     except KeyError as e:
         warn(f"YouTube skipped: secret {e} not set"); return None
     except Exception as e:
-        warn(f"YouTube skipped: {e}. If it says 'invalid_scope' or 'insufficient', run "
-             "scripts/get_youtube_token.py again and update YT_REFRESH_TOKEN (see SETUP.md).")
+        warn(f"YouTube skipped: {e}. If it says 'invalid_scope', run scripts/get_youtube_token.py again "
+             "and update YT_REFRESH_TOKEN (SETUP.md 2d).")
         return None
 
-    out = {"channel": {"title": ch["snippet"]["title"],
-                       "subscribers": int(ch["statistics"].get("subscriberCount", 0)),
-                       "views": int(ch["statistics"].get("viewCount", 0)),
-                       "videos": int(ch["statistics"].get("videoCount", 0))},
+    t = life[0] if life else {}
+    out = {"channel": {"subscribers": int(t.get("subscribersGained", 0) - t.get("subscribersLost", 0)),
+                       "views": int(t.get("views", 0))},
            "videos": [], "daily": []}
-
-    # All uploads (live counts from the Data API; Analytics lags 1-3 days)
-    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
-    ids, token = [], None
-    while True:
-        r = data.playlistItems().list(part="contentDetails", playlistId=uploads, maxResults=50, pageToken=token).execute()
-        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
-        token = r.get("nextPageToken")
-        if not token:
-            break
-    videos = {}
-    for i in range(0, len(ids), 50):
-        r = data.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[i:i + 50])).execute()
-        for v in r["items"]:
-            s = v["statistics"]
-            info = idx.get(v["id"], {})
-            videos[v["id"]] = {
-                "id": v["id"], "title": v["snippet"]["title"],
-                "kind": info.get("kind", "manual"), "label": info.get("label", ""),
-                "published": v["status"].get("publishAt") or v["snippet"]["publishedAt"],
-                "privacy": v["status"]["privacyStatus"],
-                "duration": v["contentDetails"]["duration"],
-                "views": int(s.get("viewCount", 0)), "likes": int(s.get("likeCount", 0)),
-                "comments": int(s.get("commentCount", 0)),
-            }
-
-    # Watch time, retention, shares, subs per video (YouTube Analytics API)
-    end = datetime.now(VN).date()
-    start = end - timedelta(days=days)
     try:
-        an = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
-        r = an.reports().query(ids="channel==MINE", startDate=str(start), endDate=str(end), dimensions="video",
-                               metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,"
-                                       "shares,subscribersGained",
-                               sort="-views", maxResults=200).execute()
-        cols = [c["name"] for c in r["columnHeaders"]]
-        for row in r.get("rows", []):
-            d = dict(zip(cols, row))
-            v = videos.get(d["video"])
-            if v:
-                v.update({"watch_minutes": round(d["estimatedMinutesWatched"], 1),
-                          "avg_view_seconds": d["averageViewDuration"],
-                          "avg_view_percent": round(d["averageViewPercentage"], 1),
-                          "shares": d["shares"], "subs_gained": d["subscribersGained"]})
-        r = an.reports().query(ids="channel==MINE", startDate=str(start), endDate=str(end), dimensions="day",
-                               metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost",
-                               sort="day").execute()
-        cols = [c["name"] for c in r["columnHeaders"]]
-        out["daily"] = [dict(zip(cols, row)) for row in r.get("rows", [])]
-        r = an.reports().query(ids="channel==MINE", startDate=str(start), endDate=str(end),
-                               dimensions="insightTrafficSourceType", metrics="views", sort="-views").execute()
-        out["traffic_sources"] = {row[0]: row[1] for row in r.get("rows", [])}
-        r = an.reports().query(ids="channel==MINE", startDate=str(start), endDate=str(end),
-                               dimensions="country", metrics="views", sort="-views", maxResults=10).execute()
-        out["top_countries"] = {row[0]: row[1] for row in r.get("rows", [])}
+        rows = q(startDate=str(start), dimensions="video", sort="-views", maxResults=200,
+                 metrics="views,likes,comments,shares,estimatedMinutesWatched,averageViewDuration,"
+                         "averageViewPercentage,subscribersGained")
+        for d in rows:
+            info = idx.get(d["video"], {})
+            out["videos"].append({
+                "id": d["video"], "kind": info.get("kind", "manual"),
+                "label": info.get("label", ""), "title": f"youtu.be/{d['video']}",
+                "published": info.get("publish_at", ""),
+                "views": int(d["views"]), "likes": int(d["likes"]), "comments": int(d["comments"]),
+                "shares": int(d["shares"]), "watch_minutes": round(d["estimatedMinutesWatched"], 1),
+                "avg_view_seconds": d["averageViewDuration"],
+                "avg_view_percent": round(d["averageViewPercentage"], 1),
+                "subs_gained": int(d["subscribersGained"])})
+        out["daily"] = q(startDate=str(start), dimensions="day", sort="day",
+                         metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost")
+        out["traffic_sources"] = {d["insightTrafficSourceType"]: d["views"] for d in
+                                  q(startDate=str(start), dimensions="insightTrafficSourceType", metrics="views", sort="-views")}
+        out["top_countries"] = {d["country"]: d["views"] for d in
+                                q(startDate=str(start), dimensions="country", metrics="views", sort="-views", maxResults=10)}
     except Exception as e:
-        warn(f"YouTube Analytics part skipped: {e}")
-
-    out["videos"] = sorted(videos.values(), key=lambda v: v["published"])
+        warn(f"Part of YouTube Analytics skipped: {e}")
+    out["videos"].sort(key=lambda v: v["published"] or "")
     return out
 
 
@@ -294,10 +267,11 @@ def summary(snap):
     L.append("")
 
     if yt:
-        L += ["## YouTube videos", "| Published | Kind | Word(s) | Views | Likes | Comm. | Avg watch (s) | Avg % watched | Subs + |",
+        L += ["## YouTube videos", "(YouTube Analytics is 1-3 days behind.)", "",
+              "| Published | Kind | Word(s) | Views | Likes | Comm. | Avg watch (s) | Avg % watched | Subs + |",
               "|---|---|---|---|---|---|---|---|---|"]
         for v in yt["videos"]:
-            L.append(f"| {v['published'][:10]} | {v['kind']} | {name(v)} | {n(v['views'])} | {n(v['likes'])} "
+            L.append(f"| {(v['published'] or '')[:10]} | {v['kind']} | {name(v)} | {n(v['views'])} | {n(v['likes'])} "
                      f"| {n(v['comments'])} | {n(v.get('avg_view_seconds'))} | {n(v.get('avg_view_percent'))} | {n(v.get('subs_gained'))} |")
         if yt.get("traffic_sources"):
             L += ["", "Where YouTube views come from: " +
