@@ -65,7 +65,16 @@ def youtube(days, idx):
         creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
                             token_uri="https://oauth2.googleapis.com/token",
                             client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
-                            scopes=YT_SCOPES)
+                            scopes=None)          # ask for whatever the token has, then check it
+        from google.auth.transport.requests import Request
+        creds.refresh(Request())
+        granted = sorted(getattr(creds, "granted_scopes", None) or [])
+        print("YouTube token permissions:", ", ".join(x.rsplit("/", 1)[-1] for x in granted) or "(not reported)")
+        if granted and YT_SCOPES[0] not in granted:
+            warn("YouTube skipped: the token in YT_REFRESH_TOKEN has no yt-analytics.readonly permission. "
+                 "Run `git pull`, then scripts/get_youtube_token.py, tick ALL boxes on Google's page, "
+                 "and paste the new YT_REFRESH_TOKEN into GitHub Secrets.")
+            return None
         an = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
         end = datetime.now(VN).date()
         start = end - timedelta(days=days)
