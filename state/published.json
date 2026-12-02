@@ -266,6 +266,16 @@
    "publish_at": "2026-12-02T18:00:00+07:00",
    "made_at": "2026-12-01T19:44:09+00:00",
    "word": "picnic"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "IQ0zyXogMIk",
+   "facebook_id": "",
+   "instagram_id": "",
+   "publish_at": "2026-12-03T18:00:00+07:00",
+   "made_at": "2026-12-02T17:31:01+00:00",
+   "word": "wander",
+   "fb_mode": "live"
   }
  ]
 }
