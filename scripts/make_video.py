@@ -11,6 +11,8 @@ Usage:
   python scripts/make_video.py --kind long --words stroll,sip,doze,soothing,linger
   python scripts/make_video.py --kind review                 # today's 12:00 review
   python scripts/make_video.py --kind story --story rainy-evening
+  python scripts/make_video.py --kind listen                 # relaxing listening video: every public word
+  python scripts/make_video.py --kind listen --words cozy,sip,doze
 
 Stories (stories/<name>.json, order in stories/queue.json) go out in the 12:00 slot on Tue/Thu/Sun (STORY_DAYS),
 once every word in the story has already been posted. A story is recorded as a review post
@@ -27,7 +29,7 @@ BATCH = 5
 LONG_VIDEO = os.environ.get("LONG_VIDEO", "off").lower() == "on"
 # 12:00 slot: a story on these weekdays (Mon=0 ... Sun=6) when one is ready; other days recall/quiz.
 STORY_DAYS = {1, 3, 6}      # Tue, Thu, Sun
-from scripts.captions import word_meta, quiz_meta, long_meta, review_meta, story_meta
+from scripts.captions import word_meta, quiz_meta, long_meta, review_meta, story_meta, listen_meta
 VN = timezone(timedelta(hours=7))
 
 def load(p):
@@ -54,6 +56,20 @@ def plan():
             return "long", batch
         return None, "Queue is empty: add words to words/queue.json"
     return "long", batch[:BATCH]
+
+def public_words(now=None):
+    """Words already public (in the order they were posted). A word scheduled for later today is left out."""
+    now = now or datetime.now(VN)
+    seen = []
+    for e in load("state/published.json")["published"]:
+        if e.get("kind", "word") != "word" or "word" not in e:
+            continue
+        at = e.get("publish_at")
+        if at and datetime.fromisoformat(at) > now:
+            continue
+        if e["word"] not in seen:
+            seen.append(e["word"])
+    return seen
 
 def story(name):
     return load(f"stories/{name}.json")
@@ -109,7 +125,7 @@ def meta_long(words, chapters):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--kind", choices=["auto", "word", "quiz", "long", "review", "story"], default="auto")
+    ap.add_argument("--kind", choices=["auto", "word", "quiz", "long", "review", "story", "listen"], default="auto")
     ap.add_argument("--style", choices=["recall", "quiz"], help="for --kind review (default: by date)")
     ap.add_argument("--story", help="for --kind story: stories/<name>.json (empty = next ready story)")
     ap.add_argument("--word")
@@ -145,6 +161,10 @@ def main():
                 arg = plan_review(datetime.now(VN).date() - timedelta(days=1))[1]
         if a.words:
             arg = a.words.split(",")
+    elif kind == "listen":
+        arg = a.words.split(",") if a.words else public_words()
+        if len(arg) < 3:
+            print("Need at least 3 public words for a listening video", file=sys.stderr); sys.exit(2)
     else:
         arg = a.words.split(",") if a.words else plan()[1]
 
@@ -184,6 +204,17 @@ def main():
         seed = sum(map(ord, "".join(arg)))
         dur, qs = render_quiz(words, video, seed=seed, preview_png=os.path.join(a.out, "quiz.png"))
         meta = meta_quiz(words, qs)
+    elif kind == "listen":
+        from engine.listen import render_listen
+        from engine.thumbnail import make_long_thumbnail
+        words = [word(w) for w in arg]
+        video = os.path.join(a.out, "listen.mp4")
+        dur, chapters = render_listen(words, video, seed=len(arg) + 11)
+        meta = {"kind": "listen", "words": [w["word"] for w in words], **listen_meta(words, chapters, dur)}
+        mins = max(1, round(dur / 60))
+        meta["thumbnail"] = make_long_thumbnail(
+            words, os.path.join(a.out, "listen_thumbnail.png"), big=(f"{mins} Minutes", "Relaxing"),
+            sub=f"English listening · {len(words)} words", vn=f"Nghe {len(words)} từ vựng thư giãn", max_pills=5)
     else:
         from engine.long import render_long
         words = [word(w) for w in arg]

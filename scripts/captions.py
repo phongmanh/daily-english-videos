@@ -63,6 +63,29 @@ def long_meta(words, chapters):
             "facebook_description": _body(lines, shorts=False),
             "tags": TAGS + names}
 
+def listen_meta(words, chapters, duration):
+    """Relaxing listening video (long, horizontal): every word so far, slow, with review rounds."""
+    names = [w["word"] for w in words]
+    n, mins = len(words), max(1, round(duration / 60))
+    chap = [f"{int(s // 60)}:{int(s % 60):02d} {label}" for s, label in chapters]
+    lines = [f"🎧 {mins} phút nghe tiếng Anh thư giãn: {n} từ vựng thông dụng, đọc chậm, có nghĩa tiếng Việt",
+             f"🌿 Relaxing English listening: {n} everyday words, slow and calm. Listen and repeat, "
+             "or just play it in the background while you study, work or rest.",
+             "",
+             "How it works · Cách học:",
+             "1. Listen to each word slowly · Nghe từng từ thật chậm",
+             "2. Repeat in the pauses · Đọc theo trong khoảng lặng",
+             "3. Every 5 words: \"Do you remember?\" · Sau mỗi 5 từ: ôn tập",
+             ""] + [f"• {w['word']} {w['ipa']} – {w['vi']}" for w in words] + ["", "⏱️ Chapters"] + chap + \
+            ["", "🔔 Subscribe for a new word every day · Đăng ký kênh để học từ mới mỗi ngày"]
+    return {"title": _fit(f"{mins} phút nghe từ vựng tiếng Anh thư giãn – {n} từ, đọc chậm | Relaxing English Listening"),
+            "description": _body(lines, shorts=False),
+            "facebook_title": f"{mins} phút nghe từ vựng tiếng Anh thư giãn – {n} từ",
+            "facebook_description": _body(lines, shorts=False),
+            "tags": TAGS + ["relaxing english", "english listening", "learn english while sleeping",
+                            "english listening practice", "luyện nghe tiếng anh", "nghe tiếng anh thư giãn",
+                            "từ vựng tiếng anh thông dụng"] + names}
+
 def review_meta(style, words):
     """style: 'recall' (do you remember?) or 'quiz' (A/B/C). Posted at 12:00."""
     names = [w["word"] for w in words]

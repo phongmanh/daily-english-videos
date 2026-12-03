@@ -47,6 +47,8 @@ def post_index():
         if e.get("style"):
             kind = f"{kind}-{e['style']}"          # review-quiz / review-recall
         label = e.get("word") or e.get("story") or ", ".join(e.get("words", []))
+        if kind == "listen":                        # relaxing listening video: all words, label gets too long
+            label = f"{len(e.get('words', []))} words ({e['words'][0]} … {e['words'][-1]})" if e.get("words") else "listen"
         info = {"kind": kind, "label": label, "publish_at": e.get("publish_at", ""), "fb_mode": e.get("fb_mode", "")}
         for key in ("youtube_id", "facebook_id", "instagram_id"):
             if e.get(key):

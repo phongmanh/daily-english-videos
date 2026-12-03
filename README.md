@@ -24,6 +24,11 @@ Each Short (~30–35 s, 1080×1920): today's word → syllables with stress → 
 "your turn" pause → Vietnamese meaning → definition → example → follow reminder.
 Paper-style background, a new illustration per word, Kokoro AI voice, original background music.
 
+**Listening video** (long, horizontal, ~15–30 min): every word that is already public, read slowly, with pauses
+to repeat, the example read twice, and a "Do you remember?" round after every 5 words. Made for background listening,
+so it builds YouTube watch hours (Shorts don't count). YouTube only, posted public right away.
+Manual for now: **Actions → Listening video → Run workflow** (`engine/listen.py`, `.github/workflows/listen-video.yml`).
+
 Manual run: **Actions → Daily video → Run workflow** (choose kind, words, or dry run).
 
 **First time?** Read [SETUP.md](SETUP.md) to connect YouTube and Facebook.
@@ -55,6 +60,7 @@ GitHub Actions (daily, 11:47 and 17:47 VN)  .github/workflows/publish-instagram.
 | `engine/quiz.py` | Quiz Short (A/B/C) |
 | `engine/recall.py` | "Do you remember?" review Short |
 | `engine/long.py` | Weekly long video |
+| `engine/listen.py` | Relaxing listening video (all public words, slow, review rounds) |
 | `engine/story.py` | Story Short (one word per line, words light up as they are read) |
 | `stories/<name>.json` | One story: title + lines (`stories/queue.json` = posting order) |
 | `engine/voice.py` | Narration script + Kokoro TTS |

@@ -20,7 +20,8 @@ def _sticker(img, size, angle, border=10, shadow=12, radius=40):
     d.rounded_rectangle([0, 0, s - 1, s - 1], radius, outline=INK + (255,), width=border)
     return tile.rotate(angle, resample=Image.BICUBIC, expand=True)
 
-def make_long_thumbnail(words, path):
+def make_long_thumbnail(words, path, big=None, sub="with pronunciation", vn=None, tag="DAILY ENGLISH", max_pills=None):
+    """big: two lines of the big title (default: "<n> English", "Words"). max_pills: show at most this many word pills."""
     rng = np.random.default_rng(5)
     arr = np.ones((H, W, 3), np.float32) * np.array(NEUTRAL, np.float32)
     arr += rng.normal(0, 4, (H, W, 1)).astype(np.float32)
@@ -40,29 +41,31 @@ def make_long_thumbnail(words, path):
 
     # left: big text
     d = ImageDraw.Draw(im)
-    tag = "DAILY ENGLISH"
     ft = inter("Bold", 30)
     tw = d.textlength(tag, font=ft)
     d.rounded_rectangle([60, 56, 60 + tw + 44, 108], 26, fill=INK)
     d.text((82, 82), tag, font=ft, fill=PAPER, anchor="lm")
     n = len(words)
-    d.text((54, 118), f"{n} English", font=gel(104, b"Bold"), fill=INK)
-    d.text((54, 228), "Words", font=gel(104, b"Bold"), fill=INK)
+    b1, b2 = big or (f"{n} English", "Words")
+    d.text((54, 118), b1, font=gel(104, b"Bold"), fill=INK)
+    d.text((54, 228), b2, font=gel(104, b"Bold"), fill=INK)
     acc0 = tuple(words[0]["accent"])
-    d.text((58, 352), "with pronunciation", font=gel(40, b"Bold Italic", italic=True), fill=acc0)
+    d.text((58, 352), sub, font=gel(40, b"Bold Italic", italic=True), fill=acc0)
     # word pills
     x, y = 58, 430
     fp = inter("Bold", 34)
-    for w in words:
-        t = w["word"]
+    shown = words if max_pills is None else words[:max_pills]
+    pills = [(w["word"], tuple(w["accent"])) for w in shown]
+    if len(shown) < n:
+        pills.append((f"+{n - len(shown)} more", INK))
+    for t, acc in pills:
         pw = d.textlength(t, font=fp) + 44
         if x + pw > 640:
             x, y = 58, y + 76
-        acc = tuple(w["accent"])
         d.rounded_rectangle([x + 5, y + 5, x + pw + 5, y + 60], 30, fill=INK)
         d.rounded_rectangle([x, y, x + pw, y + 55], 30, fill=acc, outline=INK, width=4)
         d.text((x + pw / 2, y + 28), t, font=fp, fill=PAPER, anchor="mm")
         x += pw + 18
-    d.text((58, y + 84), f"Học {n} từ vựng tiếng Anh", font=inter("SemiBold", 32), fill=MUTE)
+    d.text((58, y + 84), vn or f"Học {n} từ vựng tiếng Anh", font=inter("SemiBold", 32), fill=MUTE)
     im.convert("RGB").save(path, "PNG", optimize=True)
     return path

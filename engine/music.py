@@ -22,12 +22,17 @@ def make_music(dur, seed=0):
     pad = np.zeros(n)
     for k in range(int(dur / seg) + 1):
         start = k * seg - 2.0
-        env = np.clip((t - start) / 3.0, 0, 1) * np.clip((start + seg + 4.0 - t) / 3.0, 0, 1)
+        # Each chord only sounds from start to start+seg+4 s: work on that slice only (fast for long videos).
+        i0, i1 = max(0, int(start * SR)), min(n, int((start + seg + 4.0) * SR) + 2)
+        if i0 >= i1:
+            continue
+        tt_ = t[i0:i1]
+        env = np.clip((tt_ - start) / 3.0, 0, 1) * np.clip((start + seg + 4.0 - tt_) / 3.0, 0, 1)
         env = 0.5 - 0.5 * np.cos(np.pi * env)
         for m in chords[k % 4]:
             for det in (-0.12, 0.12):
                 ff = _hz(m) * 2 ** (det / 12)
-                pad += env * (np.sin(2 * np.pi * ff * t) + 0.25 * np.sin(4 * np.pi * ff * t + 1.0))
+                pad[i0:i1] += env * (np.sin(2 * np.pi * ff * tt_) + 0.25 * np.sin(4 * np.pi * ff * tt_ + 1.0))
     pad *= 0.6 + 0.4 * np.sin(2 * np.pi * 0.07 * t)
     scale = [72, 74, 76, 79, 81, 84]
     plk = np.zeros(n)
@@ -46,6 +51,12 @@ def make_music(dur, seed=0):
     out = out / np.abs(out).max() * 0.25
     return np.stack([out, np.roll(out, int(0.012 * SR))], 1)
 
+def _box(x, w):
+    """Same as np.convolve(x, np.ones(w) / w, mode="same"), but O(n) (np.convolve is very slow on long audio)."""
+    lo = (w - 1) // 2
+    c = np.concatenate([[0.0], np.cumsum(np.concatenate([np.zeros(w - 1 - lo), x, np.zeros(lo)]))])
+    return (c[w:] - c[:-w]) / w
+
 def mix_with_voice(voice, voice_sr, dur, seed=0):
     """Resample voice to 44.1k, duck music under it, return stereo float array."""
     total = int(dur * SR)
@@ -53,7 +64,7 @@ def mix_with_voice(voice, voice_sr, dur, seed=0):
     vo = np.zeros(total); vo[:min(total, len(v))] = v[:total]
     vo = vo / max(1e-6, np.abs(vo).max()) * 0.85
     m = make_music(dur + 1, seed)[:total]
-    env = np.convolve(np.abs(vo), np.ones(SR // 5) / (SR // 5), mode="same")
-    duck = np.convolve(1 - 0.55 * np.clip(env / 0.05, 0, 1), np.ones(SR // 4) / (SR // 4), mode="same")
+    env = _box(np.abs(vo), SR // 5)
+    duck = _box(1 - 0.55 * np.clip(env / 0.05, 0, 1), SR // 4)
     out = m * 0.9 * duck[:, None] + vo[:, None]
     return out / max(1.0, np.abs(out).max()) * 0.95

@@ -2,7 +2,7 @@
 
 Needs env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 Usage: python scripts/upload_youtube.py out/meta.json --publish-at 2026-11-25T18:00:00+07:00
-       (omit --publish-at to keep the video private)
+       (omit --publish-at to keep the video private, or add --privacy public to make it public now)
 """
 import argparse, json, os, sys, time
 from google.oauth2.credentials import Credentials
@@ -14,6 +14,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("meta")
     ap.add_argument("--publish-at", help="ISO 8601 time with timezone")
+    ap.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private",
+                    help="used when there is no --publish-at (e.g. public = live right away)")
     a = ap.parse_args()
     meta = json.load(open(a.meta, encoding="utf-8"))
     creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
@@ -21,7 +23,7 @@ def main():
                         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
                         scopes=["https://www.googleapis.com/auth/youtube.upload"])
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
-    status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+    status = {"privacyStatus": "private" if a.publish_at else a.privacy, "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": True}   # realistic AI narrator -> YouTube "altered or synthetic" disclosure
     if a.publish_at:
         status["publishAt"] = a.publish_at
