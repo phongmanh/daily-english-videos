@@ -9,19 +9,5 @@
   "video": "wander.mp4",
   "publish_at": "2026-12-03T18:00:00+07:00",
   "created": 1796232620
- },
- {
-  "run_id": "46939441379",
-  "artifact": "review-unwind-serene-sip-cozy",
-  "kind": "review",
-  "words": [
-   "unwind",
-   "serene",
-   "sip",
-   "cozy"
-  ],
-  "video": "story.mp4",
-  "publish_at": "2026-12-03T12:00:00+07:00",
-  "created": 1796235971
  }
 ]
