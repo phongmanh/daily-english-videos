@@ -327,6 +327,20 @@
    "made_at": "2026-12-03T19:45:04+00:00",
    "word": "snuggle",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "1BXiaxumps4",
+   "facebook_id": "3357655477751327",
+   "instagram_id": "",
+   "publish_at": "2026-12-04T12:00:00+07:00",
+   "made_at": "2026-12-03T19:47:32+00:00",
+   "words": [
+    "linger",
+    "stroll"
+   ],
+   "style": "recall",
+   "fb_mode": "scheduled"
   }
  ]
 }
