@@ -17,7 +17,7 @@
 <main>
   <p><a href="./">← Daily English uploader</a></p>
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated: 26 November 2026</p>
+  <p class="muted">Last updated: 3 December 2026</p>
 
   <p>"Daily English uploader" (the "app") is a private tool used only by the owner of the
      Daily English YouTube channel and Facebook Page to publish their own vocabulary videos.</p>
@@ -26,7 +26,11 @@
   <ul>
     <li><strong>YouTube:</strong> permission to upload videos to the owner's own channel
         (scope <code>youtube.upload</code>). The app uploads videos and sets their title, description,
-        tags and publish time. It does not read viewers' data, comments, subscriptions or analytics.</li>
+        tags and publish time. It also adds the owner's own uploaded videos to the owner's own playlists
+        (scope <code>youtube.force-ssl</code>), and reads the owner's own channel totals (views, watch time)
+        to see how the videos perform (scope <code>yt-analytics.readonly</code>).
+        It does not read viewers' personal data, comments or subscriptions, and changes nothing
+        except the owner's own videos and playlists.</li>
     <li><strong>Facebook:</strong> permission to publish posts and videos to the owner's own Page.
         It does not read data about people who view or interact with the Page.</li>
     <li><strong>TikTok:</strong> the owner's basic profile (<code>user.info.basic</code>) and permission to send

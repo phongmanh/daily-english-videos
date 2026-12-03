@@ -117,6 +117,42 @@ Then **Actions → Collect stats → Run workflow**. It writes `stats/summary.md
 and one file per day in `stats/history/`. If a platform lacks a permission, the run still finishes and
 shows a warning saying which one to add.
 
+## 2e. Playlist auto-add (after Google approves it)
+
+New listening videos can go into the playlist **Luyện nghe tiếng Anh thư giãn | Relaxing English Listening**
+(`PLJhOOgiw-aWE`) by themselves. That needs the `youtube.force-ssl` permission, which is **sensitive**: Google must
+verify the app first. Until then the *Listening video* run says "add it by hand" (Studio → video → Playlists).
+The upload token (`YT_REFRESH_TOKEN`) is not touched: the playlist uses its own token.
+
+**A. Ask Google for verification** (Google Cloud console, project of `YT_CLIENT_ID`)
+1. **Google Auth Platform → Branding**
+   - App name `Daily English uploader`, support email, logo (the channel logo).
+   - Home page: `https://phongmanh.github.io/daily-english-videos/`
+   - Privacy policy: `https://phongmanh.github.io/daily-english-videos/privacy.html` (already lists `youtube.force-ssl`)
+   - Terms: `https://phongmanh.github.io/daily-english-videos/terms.html`
+   - Authorized domain: `phongmanh.github.io`. Google asks you to prove you own it: open
+     [Search Console](https://search.google.com/search-console) → add the URL-prefix property
+     `https://phongmanh.github.io/daily-english-videos/` → HTML-file method → put that file in `docs/` and push.
+2. **Data Access → Add or remove scopes** → add `.../auth/youtube.force-ssl` → Save.
+3. Google asks **why** (paste this) and for a **demo video**:
+   > Daily English uploader is a private tool used only by the owner of the Daily English YouTube channel.
+   > After it uploads one of the owner's own videos, it adds that video to one of the owner's own playlists
+   > (playlistItems.insert, and playlistItems.list to avoid adding it twice). No other user's data is read or changed.
+   > youtube.upload cannot add videos to playlists, and no narrower scope allows playlistItems.insert.
+4. **Demo video** (upload to YouTube as *Unlisted*, paste the link), 1–2 minutes, screen recording:
+   1. Run `python scripts/get_youtube_token.py client_secret.json --playlist` and show Google's consent page
+      (the app name and the `youtube.force-ssl` line, with the browser address bar visible).
+   2. Show the *Listening video* workflow on GitHub and the "Add to the listening playlist" step.
+   3. Show the video appearing in the playlist on YouTube.
+5. **Verification Center → Submit for verification.** It usually takes a few days to a few weeks; Google writes by email.
+
+**B. After Google approves**
+1. `python scripts/get_youtube_token.py ~/Downloads/client_secret_xxx.json --playlist` → sign in to the **Daily English** channel.
+2. Add the printed `YT_PLAYLIST_REFRESH_TOKEN` as a GitHub Secret. Keep `YT_REFRESH_TOKEN` as it is.
+3. Optional: a different playlist → GitHub → Settings → Variables → `YT_LISTEN_PLAYLIST` = its ID.
+
+From then on, every *Listening video* run adds the new video to the playlist.
+
 ## 3. Test
 
 GitHub → **Actions → Daily video → Run workflow**

@@ -93,6 +93,24 @@ jobs:
           if [ -z "$YT_REFRESH_TOKEN" ]; then echo "::error::YouTube secrets not set (see SETUP.md)"; exit 1; fi
           python scripts/upload_youtube.py out/meta.json --privacy "$PRIVACY"
 
+      - name: Add to the listening playlist
+        id: pl
+        if: ${{ !inputs.dry_run && steps.yt.outputs.youtube_id != '' }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_PLAYLIST_REFRESH_TOKEN: ${{ secrets.YT_PLAYLIST_REFRESH_TOKEN }}
+          PLAYLIST: ${{ vars.YT_LISTEN_PLAYLIST || 'PLJhOOgiw-aWE' }}
+        run: |
+          # Needs youtube.force-ssl (Google verification). Until YT_PLAYLIST_REFRESH_TOKEN exists, add it by hand.
+          if [ -z "$YT_PLAYLIST_REFRESH_TOKEN" ]; then
+            echo "::notice::Playlist not set up yet (waiting for Google verification, SETUP.md 2e). Add the video by hand: Studio → video → Playlists."
+            echo "manual=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          python scripts/add_to_playlist.py "${{ steps.yt.outputs.youtube_id }}" --playlist "$PLAYLIST"
+          echo "added=true" >> "$GITHUB_OUTPUT"
+
       - name: Record as posted
         if: ${{ !inputs.dry_run && steps.yt.outputs.youtube_id != '' }}
         run: |
@@ -110,5 +128,8 @@ jobs:
           {
             echo "### Listening video: ${LABEL:-?}"
             [ -n "${{ steps.yt.outputs.youtube_id }}" ] && echo "- YouTube (${{ inputs.privacy }}): https://youtu.be/${{ steps.yt.outputs.youtube_id }}"
+            [ "${{ steps.pl.outputs.added }}" = "true" ] && echo "- Added to the playlist ✅"
+            [ "${{ steps.pl.outputs.manual }}" = "true" ] && echo "- ⚠️ Add it to the playlist by hand: Studio → video → Playlists → *Luyện nghe tiếng Anh thư giãn*"
+            [ "${{ steps.pl.outcome }}" = "failure" ] && echo "- ⚠️ Adding to the playlist failed (see the step log) — add it by hand"
             echo "- Preview: see *Artifacts* below (kept 3 days)"
           } >> $GITHUB_STEP_SUMMARY
