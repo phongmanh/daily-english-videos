@@ -1,0 +1,51 @@
+{
+ "word": "snuggle",
+ "ipa": "/ˈsnʌɡəl/",
+ "pos": "verb",
+ "vi": "rúc vào, ôm ấp, nằm cuộn tròn",
+ "meaning": "To lie close and warm against someone or something soft.",
+ "mean_say": "to lie close and warm against someone or something soft.",
+ "example": "The kitten snuggled into the warm blanket.",
+ "ex_say": "The kitten snuggled into the warm blanket.",
+ "forms": [
+  "snuggled",
+  "snuggle"
+ ],
+ "ph": "snˈʌɡəl",
+ "syl": [
+  "snˈʌ",
+  "ɡəl"
+ ],
+ "chips": [
+  "snug",
+  "gle"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SNUG",
+   true
+  ],
+  [
+   "-gul",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. The \"-gle\" sounds like \"gul\".",
+ "note_say": "The stress is on the first syllable. The end sounds like gul, as in giggle.",
+ "tip": "We often say \"snuggle up\": \"Let's snuggle up and watch a movie.\"",
+ "tip_say": "We often say snuggle up. Let's snuggle up and watch a movie.",
+ "vn_tip": "Âm /ʌ/ ngắn như “ă”: nói “SNĂG-gồ”, đừng kéo dài thành “snoo”.",
+ "vn_tip_say": "The u is short, like in cup. Say snuggle, not snoogle.",
+ "bg": [
+  244,
+  214,
+  222
+ ],
+ "accent": [
+  170,
+  64,
+  98
+ ],
+ "scene": "A sleeping cat curled up in a knitted blanket by a window at night, with snow softly falling outside and a candle flickering."
+}

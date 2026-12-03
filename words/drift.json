@@ -1,0 +1,45 @@
+{
+ "word": "drift",
+ "ipa": "/drɪft/",
+ "pos": "verb",
+ "vi": "trôi, trôi dạt, trôi lững lờ",
+ "meaning": "To move slowly and gently, carried by water or air.",
+ "mean_say": "to move slowly and gently, carried by water or air.",
+ "example": "A small boat drifted slowly across the lake.",
+ "ex_say": "A small boat drifted slowly across the lake.",
+ "forms": [
+  "drifted",
+  "drift"
+ ],
+ "ph": "dɹˈɪft",
+ "syl": [
+  "dɹˈɪft"
+ ],
+ "chips": [
+  "drift"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "DRIFT",
+   true
+  ]
+ ],
+ "note": "One syllable. Short \"i\", like in \"gift\".",
+ "note_say": "It's just one syllable. It rhymes with gift.",
+ "tip": "\"Drift off\" means fall asleep slowly: \"I drifted off on the sofa.\"",
+ "tip_say": "Drift off means to fall asleep slowly. I drifted off on the sofa.",
+ "vn_tip": "Đọc rõ cả cụm cuối /ft/: “drift”, đừng nói thành “đrip” hay “đri”.",
+ "vn_tip_say": "Say the F T at the end clearly. Drift, not drip.",
+ "bg": [
+  204,
+  230,
+  232
+ ],
+ "accent": [
+  36,
+  116,
+  128
+ ],
+ "scene": "A small rowing boat drifting across a calm lake at golden hour, with lily pads, floating leaves and soft ripples moving on the water."
+}

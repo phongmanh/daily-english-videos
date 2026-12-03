@@ -1,0 +1,51 @@
+{
+ "word": "lantern",
+ "ipa": "/ˈlæntərn/",
+ "pos": "noun",
+ "vi": "đèn lồng, đèn bão",
+ "meaning": "A lamp with a cover around the light, often carried or hung up.",
+ "mean_say": "a lamp with a cover around the light, often carried or hung up.",
+ "example": "Colorful lanterns lit up the old street at night.",
+ "ex_say": "Colorful lanterns lit up the old street at night.",
+ "forms": [
+  "lanterns",
+  "lantern"
+ ],
+ "ph": "lˈæntɚn",
+ "syl": [
+  "lˈæn",
+  "tɚn"
+ ],
+ "chips": [
+  "lan",
+  "tern"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "LAN",
+   true
+  ],
+  [
+   "-tern",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"a\" is open, like in \"cat\".",
+ "note_say": "The stress is on the first syllable. The a is open, like in cat.",
+ "tip": "Paper lanterns are hung up for festivals, like the Mid-Autumn Festival.",
+ "tip_say": "Paper lanterns are hung up for festivals, like the Mid-Autumn Festival.",
+ "vn_tip": "Âm /æ/ mở miệng rộng, giữa “a” và “e”; cuối từ nhớ đọc âm /n/: “LAN-tơn”.",
+ "vn_tip_say": "Open your mouth wide for the a, like in cat, and finish with the N: lantern.",
+ "bg": [
+  248,
+  222,
+  190
+ ],
+ "accent": [
+  184,
+  82,
+  32
+ ],
+ "scene": "Round paper lanterns in red, orange and yellow hanging on strings across an old town street at dusk, gently swaying and glowing."
+}

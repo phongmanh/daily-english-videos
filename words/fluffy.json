@@ -1,0 +1,50 @@
+{
+ "word": "fluffy",
+ "ipa": "/ˈflʌfi/",
+ "pos": "adjective",
+ "vi": "mềm xốp, bông xù",
+ "meaning": "Soft and light, like cotton, fur or clouds.",
+ "mean_say": "soft and light, like cotton, fur or clouds.",
+ "example": "The sky was full of fluffy white clouds.",
+ "ex_say": "The sky was full of fluffy white clouds.",
+ "forms": [
+  "fluffy"
+ ],
+ "ph": "flˈʌfi",
+ "syl": [
+  "flˈʌ",
+  "fi"
+ ],
+ "chips": [
+  "fluf",
+  "fy"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "FLUF",
+   true
+  ],
+  [
+   "-ee",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"u\" is short, like in \"cup\".",
+ "note_say": "The stress is on the first syllable. The u is short, like in cup.",
+ "tip": "Use it for food too: \"fluffy pancakes\" are soft and light inside.",
+ "tip_say": "You can use it for food too. Fluffy pancakes are soft and light inside.",
+ "vn_tip": "Nhớ chạm môi dưới vào răng trên cho âm /f/, và giữ cụm “fl” liền nhau: “FLĂ-fi”.",
+ "vn_tip_say": "Touch your top teeth to your bottom lip for the F, and say F L together: fluffy.",
+ "bg": [
+  214,
+  230,
+  246
+ ],
+ "accent": [
+  58,
+  104,
+  170
+ ],
+ "scene": "Big fluffy white clouds floating slowly across a soft blue sky over gentle hills, with a fluffy sheep grazing below and a kite bobbing in the wind."
+}

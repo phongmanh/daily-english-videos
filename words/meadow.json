@@ -1,0 +1,51 @@
+{
+ "word": "meadow",
+ "ipa": "/ˈmɛdoʊ/",
+ "pos": "noun",
+ "vi": "đồng cỏ, bãi cỏ",
+ "meaning": "A wide, open field of grass and wild flowers.",
+ "mean_say": "a wide, open field of grass and wild flowers.",
+ "example": "We had lunch in a sunny meadow full of flowers.",
+ "ex_say": "We had lunch in a sunny meadow full of flowers.",
+ "forms": [
+  "meadow",
+  "meadows"
+ ],
+ "ph": "mˈɛdoʊ",
+ "syl": [
+  "mˈɛ",
+  "doʊ"
+ ],
+ "chips": [
+  "mea",
+  "dow"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "MED",
+   true
+  ],
+  [
+   "-oh",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"mea\" sounds like \"med\", and \"dow\" rhymes with \"go\".",
+ "note_say": "The stress is on the first syllable. Mea sounds like med, and dow rhymes with go.",
+ "tip": "A meadow is wild and natural. A lawn is short grass in a garden or park.",
+ "tip_say": "A meadow is wild and natural. A lawn is short grass in a garden or a park.",
+ "vn_tip": "“ea” ở đây đọc là /ɛ/ như “e”, không phải “mi”: nói “ME-đâu”, đừng nói “mi-đao”.",
+ "vn_tip_say": "The e a here sounds like the e in bed. Say meadow, not mee-dow.",
+ "bg": [
+  222,
+  236,
+  200
+ ],
+ "accent": [
+  66,
+  124,
+  52
+ ],
+ "scene": "A sunny meadow of tall grass and wild flowers under a blue sky, with grass swaying, clouds drifting and butterflies fluttering."
+}
