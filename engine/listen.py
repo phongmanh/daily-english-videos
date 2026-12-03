@@ -27,7 +27,8 @@ def groups(n, size=GROUP):
     """Split range(n) into groups of `size`; a last group smaller than 3 joins the previous one."""
     gs = [list(range(i, min(n, i + size))) for i in range(0, n, size)]
     if len(gs) > 1 and len(gs[-1]) < 3:
-        gs[-2] += gs.pop()
+        last = gs.pop()
+        gs[-1] += last
     return gs
 
 
@@ -215,8 +216,17 @@ def _render_job(job):
     return path
 
 
+def _complete(wd):
+    """The first words (posted by hand) have no 'note' / 'tip_say': build them from the fields they do have."""
+    wd = dict(wd)
+    wd.setdefault("note", wd.get("note_say", ""))
+    wd.setdefault("tip_say", wd.get("tip", "").replace('"', "").replace("“", "").replace("”", ""))
+    return wd
+
+
 def render_listen(words, out_path, seed=0, workers=None):
     """Returns (total duration, chapters [(seconds, label)])."""
+    words = [_complete(w) for w in words]
     tr = tracks(words)
     plan = [("title", ("title", None), "Intro")]
     for g, idx in enumerate(groups(len(words))):
