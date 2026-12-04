@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-02 15:26",
+ "collected_at": "2026-12-04 10:20",
  "days": 90,
  "youtube": {
   "channel": {
-   "subscribers": 1,
-   "views": 767
+   "subscribers": 2,
+   "views": 889
   },
   "videos": [
    {
@@ -28,13 +28,13 @@
     "label": "",
     "title": "youtu.be/Q8g9TqI3MCo",
     "published": "",
-    "views": 78,
+    "views": 81,
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 2,
-    "avg_view_seconds": 10,
-    "avg_view_percent": 30.3,
+    "watch_minutes": 3,
+    "avg_view_seconds": 12,
+    "avg_view_percent": 36.7,
     "subs_gained": 0
    },
    {
@@ -239,7 +239,7 @@
     "title": "youtu.be/gAzmCOtc6lQ",
     "published": "2026-11-28T18:00:00+07:00",
     "views": 1,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "watch_minutes": 2,
@@ -253,7 +253,7 @@
     "label": "rainy-evening",
     "title": "youtu.be/ce0FxU4KwOE",
     "published": "2026-11-29T12:00:00+07:00",
-    "views": 9,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -291,23 +291,69 @@
     "avg_view_seconds": 22,
     "avg_view_percent": 70.3,
     "subs_gained": 0
+   },
+   {
+    "id": "lEeRqpMldWQ",
+    "kind": "word",
+    "label": "gentle",
+    "title": "youtu.be/lEeRqpMldWQ",
+    "published": "2026-11-30T18:00:00+07:00",
+    "views": 3,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 0,
+    "avg_view_seconds": 44,
+    "avg_view_percent": 107.0,
+    "subs_gained": 0
+   },
+   {
+    "id": "kb_gqOL4WOs",
+    "kind": "review-quiz",
+    "label": "linger, sip, gentle, bloom, stroll",
+    "title": "youtu.be/kb_gqOL4WOs",
+    "published": "2026-12-01T12:53:00+07:00",
+    "views": 54,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 4,
+    "avg_view_seconds": 13,
+    "avg_view_percent": 42.8,
+    "subs_gained": 0
+   },
+   {
+    "id": "MWj9IuXTmQM",
+    "kind": "word",
+    "label": "drizzle",
+    "title": "youtu.be/MWj9IuXTmQM",
+    "published": "2026-12-01T18:00:00+07:00",
+    "views": 28,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 6,
+    "avg_view_seconds": 40,
+    "avg_view_percent": 104.5,
+    "subs_gained": 0
+   },
+   {
+    "id": "bSaT_k4TGQ4",
+    "kind": "review-recall",
+    "label": "unwind, drowsy",
+    "title": "youtu.be/bSaT_k4TGQ4",
+    "published": "2026-12-02T12:00:00+07:00",
+    "views": 36,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 2,
+    "avg_view_seconds": 13,
+    "avg_view_percent": 41.0,
+    "subs_gained": 0
    }
   ],
   "daily": [
-   {
-    "day": "2026-09-03",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
-   {
-    "day": "2026-09-04",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
    {
     "day": "2026-09-05",
     "views": 0,
@@ -898,26 +944,40 @@
    },
    {
     "day": "2026-11-28",
-    "views": 5,
+    "views": 4,
     "estimatedMinutesWatched": 2,
     "subscribersGained": 0,
     "subscribersLost": 0
    },
    {
     "day": "2026-11-29",
-    "views": 26,
+    "views": 25,
     "estimatedMinutesWatched": 4,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-11-30",
+    "views": 14,
+    "estimatedMinutesWatched": 2,
+    "subscribersGained": 1,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-01",
+    "views": 110,
+    "estimatedMinutesWatched": 12,
     "subscribersGained": 0,
     "subscribersLost": 0
    }
   ],
   "traffic_sources": {
-   "SHORTS": 654,
-   "YT_SEARCH": 58,
-   "YT_OTHER_PAGE": 18,
-   "YT_CHANNEL": 15,
+   "SHORTS": 763,
+   "YT_SEARCH": 65,
+   "YT_OTHER_PAGE": 19,
+   "YT_CHANNEL": 16,
+   "SUBSCRIBER": 11,
    "RELATED_VIDEO": 7,
-   "SUBSCRIBER": 6,
    "NOTIFICATION": 5,
    "PLAYLIST": 2,
    "NO_LINK_OTHER": 1
@@ -930,14 +990,15 @@
  "facebook": {
   "page": {
    "name": "Daily English",
-   "followers": 280,
-   "likes": 280
+   "followers": 278,
+   "likes": 278
   },
   "videos": [
    {
     "id": "996078809715816",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "5 Calm English Words with Pronunciation | serene, cozy, breeze, drowsy, unwind",
     "published": "2026-11-23T03:13:42+0000",
     "length_s": 245.9,
@@ -1000,6 +1061,7 @@
     "id": "1841494410383498",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "serene – how to pronounce it\n#vocabulary #learnenglish #hoct",
     "published": "2026-11-23T03:54:08+0000",
     "length_s": 32.7,
@@ -1058,6 +1120,7 @@
     "id": "1877007006625218",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "cozy – how to pronounce it  \n#learnenglish #vocabulary #tuvu",
     "published": "2026-11-23T07:41:43+0000",
     "length_s": 35.8,
@@ -1116,6 +1179,7 @@
     "id": "3847487668738730",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "breeze – how to pronounce it\n#learnenglish #vocabulary #tuvu",
     "published": "2026-11-23T13:38:36+0000",
     "length_s": 32.033,
@@ -1176,6 +1240,7 @@
     "id": "29794966753440240",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "drowsy – how to pronounce it 🌙  \n#learnenglish #vocabulary #",
     "published": "2026-11-24T01:18:27+0000",
     "length_s": 32.833,
@@ -1185,13 +1250,13 @@
       "REACTION_LOVE": 3,
       "REACTION_LIKE": 8
      },
-     "post_video_avg_time_watched": 3891,
+     "post_video_avg_time_watched": 3882,
      "post_video_social_actions": {
       "COMMENT": 3
      },
-     "post_video_view_time": 1011879,
-     "blue_reels_play_count": 260,
-     "fb_reels_total_plays": 300,
+     "post_video_view_time": 1013351,
+     "blue_reels_play_count": 261,
+     "fb_reels_total_plays": 301,
      "fb_reels_replay_count": 40,
      "post_video_retention_graph": {
       "0": 1,
@@ -1239,6 +1304,7 @@
     "id": "4644551649156959",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "unwind – how to pronounce it 🌴\n#tuvungtienganh #englishvocab",
     "published": "2026-11-24T03:05:15+0000",
     "length_s": 35.066,
@@ -1302,6 +1368,7 @@
     "id": "3976174902548942",
     "kind": "word",
     "label": "stroll",
+    "fb_mode": "scheduled",
     "title": "stroll /stroʊl/ – đi dạo, tản bộ 🌳\nTo walk slowly and calmly",
     "published": "2026-11-24T08:20:23+0000",
     "length_s": 30.966,
@@ -1358,6 +1425,7 @@
     "id": "1450547897202494",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "",
     "published": "2026-11-25T00:30:49+0000",
     "length_s": 35.233,
@@ -1416,6 +1484,7 @@
     "id": "3008081769536686",
     "kind": "word",
     "label": "sip",
+    "fb_mode": "scheduled",
     "title": "📖 Word of the Day: sip /sɪp/ (verb)\n🇻🇳 nhấp, uống từng ngụm ",
     "published": "2026-11-25T02:10:39+0000",
     "length_s": 37.566,
@@ -1480,6 +1549,7 @@
     "id": "1691487832554185",
     "kind": "word",
     "label": "doze",
+    "fb_mode": "scheduled",
     "title": "📖 Word of the Day: doze /doʊz/ (verb)\n🇻🇳 ngủ gà ngủ gật, chợ",
     "published": "2026-11-25T02:14:46+0000",
     "length_s": 39.366,
@@ -1488,54 +1558,54 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 8681,
+     "post_video_avg_time_watched": 8614,
      "post_video_social_actions": {},
-     "post_video_view_time": 138896,
-     "blue_reels_play_count": 16,
-     "fb_reels_total_plays": 20,
+     "post_video_view_time": 146440,
+     "blue_reels_play_count": 17,
+     "fb_reels_total_plays": 21,
      "fb_reels_replay_count": 4,
      "post_video_retention_graph": {
-      "0": 0.8333,
+      "0": 0.8571,
       "1": 1,
       "2": 1,
       "3": 1,
       "4": 1,
-      "5": 0.8333,
-      "6": 0.8333,
-      "7": 0.8333,
-      "8": 0.8333,
-      "9": 0.6667,
-      "10": 0.6667,
-      "11": 0.5,
-      "12": 0.3333,
-      "13": 0.3333,
-      "14": 0.3333,
-      "15": 0.3333,
-      "16": 0.3333,
-      "17": 0.3333,
-      "18": 0.3333,
-      "19": 0.3333,
-      "20": 0.3333,
-      "21": 0.3333,
-      "22": 0.3333,
-      "23": 0.3333,
-      "24": 0.3333,
-      "25": 0.3333,
-      "26": 0.3333,
-      "27": 0.3333,
-      "28": 0.3333,
-      "29": 0.3333,
-      "30": 0.3333,
-      "31": 0.3333,
-      "32": 0.3333,
-      "33": 0.3333,
-      "34": 0.3333,
-      "35": 0.3333,
-      "36": 0.1667,
-      "37": 0.1667,
-      "38": 0.1667,
-      "39": 0.1667,
-      "40": 0.1667
+      "5": 0.8571,
+      "6": 0.8571,
+      "7": 0.8571,
+      "8": 0.7143,
+      "9": 0.5714,
+      "10": 0.5714,
+      "11": 0.4286,
+      "12": 0.2857,
+      "13": 0.2857,
+      "14": 0.2857,
+      "15": 0.2857,
+      "16": 0.2857,
+      "17": 0.2857,
+      "18": 0.2857,
+      "19": 0.2857,
+      "20": 0.2857,
+      "21": 0.2857,
+      "22": 0.2857,
+      "23": 0.2857,
+      "24": 0.2857,
+      "25": 0.2857,
+      "26": 0.2857,
+      "27": 0.2857,
+      "28": 0.2857,
+      "29": 0.2857,
+      "30": 0.2857,
+      "31": 0.2857,
+      "32": 0.2857,
+      "33": 0.2857,
+      "34": 0.2857,
+      "35": 0.2857,
+      "36": 0.1429,
+      "37": 0.1429,
+      "38": 0.1429,
+      "39": 0.1429,
+      "40": 0.1429
      },
      "post_video_followers": 0
     }
@@ -1544,6 +1614,7 @@
     "id": "1422031073252853",
     "kind": "review-quiz",
     "label": "serene, cozy, stroll, drowsy, breeze",
+    "fb_mode": "scheduled",
     "title": "🧠 Quick Quiz: Can you get 3/3?\n🇻🇳 Ôn tập từ vựng – bạn được ",
     "published": "2026-11-25T05:20:30+0000",
     "length_s": 62.533,
@@ -1608,6 +1679,7 @@
     "id": "2587002525144708",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "",
     "published": "2026-11-25T11:04:55+0000",
     "length_s": 39.5,
@@ -1666,6 +1738,7 @@
     "id": "1142711501994133",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "",
     "published": "2026-11-25T11:05:11+0000",
     "length_s": 37.7,
@@ -1724,6 +1797,7 @@
     "id": "3559567420887547",
     "kind": "word",
     "label": "soothing",
+    "fb_mode": "scheduled",
     "title": "📖 Word of the Day: soothing /ˈsuːðɪŋ/ (adjective)\n🇻🇳 êm dịu,",
     "published": "2026-11-26T02:27:25+0000",
     "length_s": 43.266,
@@ -1732,11 +1806,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 12363,
+     "post_video_avg_time_watched": 11989,
      "post_video_social_actions": {},
-     "post_video_view_time": 395618,
-     "blue_reels_play_count": 32,
-     "fb_reels_total_plays": 53,
+     "post_video_view_time": 395657,
+     "blue_reels_play_count": 33,
+     "fb_reels_total_plays": 54,
      "fb_reels_replay_count": 21,
      "post_video_retention_graph": {
       "0": 1,
@@ -1788,6 +1862,7 @@
     "id": "1184670380907042",
     "kind": "review-recall",
     "label": "drowsy, unwind",
+    "fb_mode": "scheduled",
     "title": "🧠 Daily Review: Do you still remember these words?\n🇻🇳 Ôn tập",
     "published": "2026-11-26T02:48:22+0000",
     "length_s": 33.432,
@@ -1796,50 +1871,50 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 15349,
+     "post_video_avg_time_watched": 14774,
      "post_video_social_actions": {},
-     "post_video_view_time": 153495,
-     "blue_reels_play_count": 10,
-     "fb_reels_total_plays": 17,
+     "post_video_view_time": 162517,
+     "blue_reels_play_count": 11,
+     "fb_reels_total_plays": 18,
      "fb_reels_replay_count": 7,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.75,
-      "5": 0.75,
-      "6": 0.625,
-      "7": 0.625,
-      "8": 0.5,
-      "9": 0.5,
-      "10": 0.5,
-      "11": 0.375,
-      "12": 0.375,
-      "13": 0.375,
-      "14": 0.375,
-      "15": 0.375,
-      "16": 0.375,
-      "17": 0.375,
-      "18": 0.375,
-      "19": 0.375,
-      "20": 0.375,
-      "21": 0.375,
-      "22": 0.375,
-      "23": 0.375,
-      "24": 0.375,
-      "25": 0.375,
-      "26": 0.375,
-      "27": 0.375,
-      "28": 0.375,
-      "29": 0.375,
-      "30": 0.375,
-      "31": 0.375,
-      "32": 0.375,
-      "33": 0.375,
-      "34": 0.375,
-      "35": 0.375,
-      "36": 0.375
+      "4": 0.7778,
+      "5": 0.7778,
+      "6": 0.6667,
+      "7": 0.6667,
+      "8": 0.5556,
+      "9": 0.5556,
+      "10": 0.4444,
+      "11": 0.3333,
+      "12": 0.3333,
+      "13": 0.3333,
+      "14": 0.3333,
+      "15": 0.3333,
+      "16": 0.3333,
+      "17": 0.3333,
+      "18": 0.3333,
+      "19": 0.3333,
+      "20": 0.3333,
+      "21": 0.3333,
+      "22": 0.3333,
+      "23": 0.3333,
+      "24": 0.3333,
+      "25": 0.3333,
+      "26": 0.3333,
+      "27": 0.3333,
+      "28": 0.3333,
+      "29": 0.3333,
+      "30": 0.3333,
+      "31": 0.3333,
+      "32": 0.3333,
+      "33": 0.3333,
+      "34": 0.3333,
+      "35": 0.3333,
+      "36": 0.3333
      },
      "post_video_followers": 0
     }
@@ -1848,6 +1923,7 @@
     "id": "2384111959055048",
     "kind": "word",
     "label": "linger",
+    "fb_mode": "scheduled",
     "title": "📖 Word of the Day: linger /ˈlɪŋɡər/ (verb)\n🇻🇳 nán lại, lưu l",
     "published": "2026-11-27T02:25:39+0000",
     "length_s": 39.866,
@@ -1856,11 +1932,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 7533,
+     "post_video_avg_time_watched": 7013,
      "post_video_social_actions": {},
-     "post_video_view_time": 90398,
-     "blue_reels_play_count": 12,
-     "fb_reels_total_plays": 16,
+     "post_video_view_time": 91178,
+     "blue_reels_play_count": 13,
+     "fb_reels_total_plays": 17,
      "fb_reels_replay_count": 4,
      "post_video_retention_graph": {
       "0": 1,
@@ -1912,6 +1988,7 @@
     "id": "1145085268165697",
     "kind": "review-quiz",
     "label": "sip, breeze, unwind, soothing, doze",
+    "fb_mode": "scheduled",
     "title": "🧠 Quick Quiz: Can you get 3/3?\n🇻🇳 Ôn tập từ vựng – bạn được ",
     "published": "2026-11-27T02:48:40+0000",
     "length_s": 30.266,
@@ -1920,11 +1997,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 12540,
+     "post_video_avg_time_watched": 11693,
      "post_video_social_actions": {},
-     "post_video_view_time": 163032,
-     "blue_reels_play_count": 13,
-     "fb_reels_total_plays": 23,
+     "post_video_view_time": 163710,
+     "blue_reels_play_count": 14,
+     "fb_reels_total_plays": 24,
      "fb_reels_replay_count": 10,
      "post_video_retention_graph": {
       "0": 0.8333,
@@ -1968,6 +2045,7 @@
     "id": "1464583232515467",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "",
     "published": "2026-11-27T07:21:40+0000",
     "length_s": 30.4,
@@ -2026,6 +2104,7 @@
     "id": "1885907326167005",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "",
     "published": "2026-11-27T11:49:22+0000",
     "length_s": 40,
@@ -2084,6 +2163,7 @@
     "id": "1468334888023822",
     "kind": "long",
     "label": "stroll, sip, doze, soothing, linger",
+    "fb_mode": "scheduled",
     "title": "5 English Words – Daily English Weekly",
     "published": "2026-11-28T02:17:44+0000",
     "length_s": 232.533,
@@ -2092,11 +2172,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 65697,
+     "post_video_avg_time_watched": 56416,
      "post_video_social_actions": {},
-     "post_video_view_time": 394185,
-     "blue_reels_play_count": 6,
-     "fb_reels_total_plays": 8,
+     "post_video_view_time": 394913,
+     "blue_reels_play_count": 7,
+     "fb_reels_total_plays": 9,
      "fb_reels_replay_count": 2,
      "post_video_retention_graph": {
       "0": 0.8333,
@@ -2148,17 +2228,18 @@
     "id": "1169357642225094",
     "kind": "review-recall",
     "label": "unwind, soothing",
+    "fb_mode": "scheduled",
     "title": "🧠 Daily Review: Do you still remember these words?\n🇻🇳 Ôn tập",
     "published": "2026-11-28T02:40:03+0000",
     "length_s": 33.9,
     "url": "/reel/1169357642225094/",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 10842,
+     "post_video_avg_time_watched": 10548,
      "post_video_social_actions": {},
-     "post_video_view_time": 368653,
-     "blue_reels_play_count": 34,
-     "fb_reels_total_plays": 52,
+     "post_video_view_time": 369184,
+     "blue_reels_play_count": 35,
+     "fb_reels_total_plays": 53,
      "fb_reels_replay_count": 18,
      "post_video_retention_graph": {
       "0": 1,
@@ -2206,6 +2287,7 @@
     "id": "1830059321614404",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "",
     "published": "2026-11-28T07:47:10+0000",
     "length_s": 34.033,
@@ -2264,17 +2346,18 @@
     "id": "1030270383465250",
     "kind": "word",
     "label": "bloom",
+    "fb_mode": "scheduled",
     "title": "📖 Word of the Day: bloom /bluːm/ (verb)\n🇻🇳 nở hoa, nở rộ\n💡 M",
     "published": "2026-11-29T00:50:03+0000",
     "length_s": 37.833,
     "url": "/reel/1030270383465250/",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 15188,
+     "post_video_avg_time_watched": 12820,
      "post_video_social_actions": {},
-     "post_video_view_time": 75943,
-     "blue_reels_play_count": 5,
-     "fb_reels_total_plays": 10,
+     "post_video_view_time": 76921,
+     "blue_reels_play_count": 6,
+     "fb_reels_total_plays": 11,
      "fb_reels_replay_count": 5,
      "post_video_retention_graph": {
       "0": 1,
@@ -2326,6 +2409,7 @@
     "id": "1165156452723028",
     "kind": "review-story",
     "label": "rainy-evening",
+    "fb_mode": "scheduled",
     "title": "📖 Story time: A Rainy Evening\n🇻🇳 Nghe một câu chuyện ngắn và",
     "published": "2026-11-29T01:15:13+0000",
     "length_s": 38.133,
@@ -2334,11 +2418,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 9194,
+     "post_video_avg_time_watched": 8865,
      "post_video_social_actions": {},
-     "post_video_view_time": 229865,
-     "blue_reels_play_count": 25,
-     "fb_reels_total_plays": 37,
+     "post_video_view_time": 230508,
+     "blue_reels_play_count": 26,
+     "fb_reels_total_plays": 38,
      "fb_reels_replay_count": 12,
      "post_video_retention_graph": {
       "0": 1,
@@ -2390,6 +2474,7 @@
     "id": "1469658791804186",
     "kind": "word",
     "label": "gentle",
+    "fb_mode": "scheduled",
     "title": "📖 Word of the Day: gentle /ˈdʒɛntəl/ (adjective)\n🇻🇳 nhẹ nhàn",
     "published": "2026-11-30T01:39:10+0000",
     "length_s": 41.432,
@@ -2398,11 +2483,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 9000,
+     "post_video_avg_time_watched": 8800,
      "post_video_social_actions": {},
-     "post_video_view_time": 270025,
-     "blue_reels_play_count": 30,
-     "fb_reels_total_plays": 56,
+     "post_video_view_time": 272800,
+     "blue_reels_play_count": 31,
+     "fb_reels_total_plays": 57,
      "fb_reels_replay_count": 26,
      "post_video_retention_graph": {
       "0": 1,
@@ -2454,6 +2539,7 @@
     "id": "2605952029928073",
     "kind": "review-recall",
     "label": "doze, bloom",
+    "fb_mode": "scheduled",
     "title": "🧠 Daily Review: Do you still remember these words?\n🇻🇳 Ôn tập",
     "published": "2026-11-30T01:56:18+0000",
     "length_s": 31.633,
@@ -2462,11 +2548,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 10786,
+     "post_video_avg_time_watched": 9104,
      "post_video_social_actions": {},
-     "post_video_view_time": 53931,
-     "blue_reels_play_count": 5,
-     "fb_reels_total_plays": 10,
+     "post_video_view_time": 54629,
+     "blue_reels_play_count": 6,
+     "fb_reels_total_plays": 11,
      "fb_reels_replay_count": 5,
      "post_video_retention_graph": {
       "0": 0.75,
@@ -2510,6 +2596,7 @@
     "id": "1192459906543923",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "",
     "published": "2026-11-30T05:08:39+0000",
     "length_s": 31.766,
@@ -2568,6 +2655,7 @@
     "id": "1204224418598015",
     "kind": "word",
     "label": "drizzle",
+    "fb_mode": "scheduled",
     "title": "📖 Word of the Day: drizzle /ˈdrɪzəl/ (noun)\n🇻🇳 mưa phùn, mưa",
     "published": "2026-12-01T05:23:52+0000",
     "length_s": 38.7,
@@ -2576,54 +2664,54 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 13215,
+     "post_video_avg_time_watched": 11897,
      "post_video_social_actions": {},
-     "post_video_view_time": 132152,
-     "blue_reels_play_count": 11,
-     "fb_reels_total_plays": 18,
-     "fb_reels_replay_count": 7,
+     "post_video_view_time": 202261,
+     "blue_reels_play_count": 17,
+     "fb_reels_total_plays": 25,
+     "fb_reels_replay_count": 8,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.6667,
-      "5": 0.6667,
-      "6": 0.6667,
-      "7": 0.6667,
-      "8": 0.6667,
-      "9": 0.6667,
-      "10": 0.3333,
-      "11": 0.3333,
-      "12": 0.3333,
-      "13": 0.3333,
-      "14": 0.3333,
-      "15": 0.3333,
-      "16": 0.3333,
-      "17": 0.3333,
-      "18": 0.3333,
-      "19": 0.3333,
-      "20": 0.3333,
-      "21": 0.3333,
-      "22": 0.3333,
-      "23": 0.3333,
-      "24": 0.3333,
-      "25": 0.3333,
-      "26": 0.3333,
-      "27": 0.3333,
-      "28": 0.3333,
-      "29": 0.3333,
-      "30": 0.3333,
-      "31": 0.3333,
-      "32": 0.3333,
-      "33": 0.3333,
-      "34": 0.3333,
-      "35": 0.3333,
-      "36": 0.3333,
-      "37": 0.3333,
-      "38": 0.3333,
-      "39": 0.3333,
-      "40": 0.3333
+      "4": 0.6,
+      "5": 0.6,
+      "6": 0.4,
+      "7": 0.4,
+      "8": 0.4,
+      "9": 0.4,
+      "10": 0.2,
+      "11": 0.2,
+      "12": 0.2,
+      "13": 0.2,
+      "14": 0.2,
+      "15": 0.2,
+      "16": 0.2,
+      "17": 0.2,
+      "18": 0.2,
+      "19": 0.2,
+      "20": 0.2,
+      "21": 0.2,
+      "22": 0.2,
+      "23": 0.2,
+      "24": 0.2,
+      "25": 0.2,
+      "26": 0.2,
+      "27": 0.2,
+      "28": 0.2,
+      "29": 0.2,
+      "30": 0.2,
+      "31": 0.2,
+      "32": 0.2,
+      "33": 0.2,
+      "34": 0.2,
+      "35": 0.2,
+      "36": 0.2,
+      "37": 0.2,
+      "38": 0.2,
+      "39": 0.2,
+      "40": 0.2
      },
      "post_video_followers": 0
     }
@@ -2632,6 +2720,7 @@
     "id": "1637841457270534",
     "kind": "review-quiz",
     "label": "linger, sip, gentle, bloom, stroll",
+    "fb_mode": "scheduled",
     "title": "🧠 Quick Quiz: Can you get 3/3?\n🇻🇳 Ôn tập từ vựng – bạn được ",
     "published": "2026-12-01T05:33:33+0000",
     "length_s": 31.6,
@@ -2640,11 +2729,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 11694,
+     "post_video_avg_time_watched": 8170,
      "post_video_social_actions": {},
-     "post_video_view_time": 46776,
-     "blue_reels_play_count": 4,
-     "fb_reels_total_plays": 8,
+     "post_video_view_time": 49021,
+     "blue_reels_play_count": 6,
+     "fb_reels_total_plays": 10,
      "fb_reels_replay_count": 4,
      "post_video_retention_graph": {
       "0": 1,
@@ -2688,6 +2777,7 @@
     "id": "1158039187199013",
     "kind": "manual",
     "label": "",
+    "fb_mode": "by hand",
     "title": "🧠 Quick Quiz: Can you get 3/3?\n🇻🇳 Ôn tập từ vựng – bạn được ",
     "published": "2026-12-01T06:59:46+0000",
     "length_s": 31.6,
@@ -2696,11 +2786,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 1756,
+     "post_video_avg_time_watched": 1761,
      "post_video_social_actions": {},
-     "post_video_view_time": 430238,
-     "blue_reels_play_count": 245,
-     "fb_reels_total_plays": 272,
+     "post_video_view_time": 436880,
+     "blue_reels_play_count": 248,
+     "fb_reels_total_plays": 275,
      "fb_reels_replay_count": 27,
      "post_video_retention_graph": {
       "0": 1,
@@ -2744,6 +2834,7 @@
     "id": "1142876765385914",
     "kind": "review-recall",
     "label": "unwind, drowsy",
+    "fb_mode": "scheduled",
     "title": "🧠 Daily Review: Do you still remember these words?\n🇻🇳 Ôn tập",
     "published": "2026-12-01T18:10:32+0000",
     "length_s": 33.466,
@@ -2752,45 +2843,45 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 22132,
+     "post_video_avg_time_watched": 7599,
      "post_video_social_actions": {},
-     "post_video_view_time": 66398,
-     "blue_reels_play_count": 3,
-     "fb_reels_total_plays": 11,
-     "fb_reels_replay_count": 8,
+     "post_video_view_time": 83599,
+     "blue_reels_play_count": 11,
+     "fb_reels_total_plays": 21,
+     "fb_reels_replay_count": 10,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.6667,
-      "5": 1,
-      "6": 1,
-      "7": 1,
-      "8": 1,
-      "9": 1,
-      "10": 0.6667,
-      "11": 0.6667,
-      "12": 0.6667,
-      "13": 0.6667,
-      "14": 0.6667,
-      "15": 0.3333,
-      "16": 0.3333,
-      "17": 0.3333,
-      "18": 0.3333,
-      "19": 0.3333,
-      "20": 0.3333,
-      "21": 0.3333,
-      "22": 0.3333,
-      "23": 0.3333,
-      "24": 0.3333,
-      "25": 0.3333,
-      "26": 0.6667,
-      "27": 0.6667,
-      "28": 0.3333,
-      "29": 0.3333,
-      "30": 0.3333,
-      "31": 0.3333,
+      "4": 0.6,
+      "5": 0.6,
+      "6": 0.6,
+      "7": 0.6,
+      "8": 0.6,
+      "9": 0.6,
+      "10": 0.4,
+      "11": 0.4,
+      "12": 0.4,
+      "13": 0.4,
+      "14": 0.4,
+      "15": 0.2,
+      "16": 0.2,
+      "17": 0.2,
+      "18": 0.2,
+      "19": 0.2,
+      "20": 0.2,
+      "21": 0.2,
+      "22": 0.2,
+      "23": 0.2,
+      "24": 0.2,
+      "25": 0.2,
+      "26": 0.4,
+      "27": 0.4,
+      "28": 0.2,
+      "29": 0.2,
+      "30": 0.2,
+      "31": 0.2,
       "32": 0,
       "33": 0,
       "34": 0,
@@ -2799,368 +2890,610 @@
      },
      "post_video_followers": 0
     }
+   },
+   {
+    "id": "1516839240309587",
+    "kind": "word",
+    "label": "picnic",
+    "fb_mode": "scheduled",
+    "title": "📖 Word of the Day: picnic /ˈpɪknɪk/ (noun)\n🇻🇳 buổi dã ngoại,",
+    "published": "2026-12-01T19:44:02+0000",
+    "length_s": 40.932,
+    "url": "/reel/1516839240309587/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 2
+     },
+     "post_video_avg_time_watched": 8243,
+     "post_video_social_actions": {},
+     "post_video_view_time": 115407,
+     "blue_reels_play_count": 14,
+     "fb_reels_total_plays": 18,
+     "fb_reels_replay_count": 4,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.5714,
+      "5": 0.5714,
+      "6": 0.4286,
+      "7": 0.4286,
+      "8": 0.4286,
+      "9": 0.4286,
+      "10": 0.4286,
+      "11": 0.4286,
+      "12": 0.2857,
+      "13": 0.2857,
+      "14": 0.2857,
+      "15": 0.2857,
+      "16": 0.2857,
+      "17": 0.2857,
+      "18": 0.2857,
+      "19": 0.2857,
+      "20": 0.2857,
+      "21": 0.2857,
+      "22": 0.2857,
+      "23": 0.2857,
+      "24": 0.2857,
+      "25": 0.2857,
+      "26": 0.2857,
+      "27": 0.2857,
+      "28": 0.2857,
+      "29": 0.2857,
+      "30": 0.2857,
+      "31": 0.2857,
+      "32": 0.2857,
+      "33": 0.2857,
+      "34": 0.1429,
+      "35": 0.1429,
+      "36": 0.1429,
+      "37": 0.1429,
+      "38": 0.1429,
+      "39": 0,
+      "40": 0
+     },
+     "post_video_followers": 0
+    }
+   },
+   {
+    "id": "1502362895328017",
+    "kind": "review-story",
+    "label": "after-work",
+    "fb_mode": "live",
+    "title": "🇻🇳 Nghe một câu chuyện ngắn và tìm những từ bạn đã học!\n📖 St",
+    "published": "2026-12-03T04:49:06+0000",
+    "length_s": 37.2,
+    "url": "/reel/1502362895328017/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 2
+     },
+     "post_video_avg_time_watched": 10771,
+     "post_video_social_actions": {
+      "SHARE": 1
+     },
+     "post_video_view_time": 183115,
+     "blue_reels_play_count": 17,
+     "fb_reels_total_plays": 24,
+     "fb_reels_replay_count": 7,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0.8333,
+      "6": 0.6667,
+      "7": 0.6667,
+      "8": 0.5,
+      "9": 0.5,
+      "10": 0.5,
+      "11": 0.5,
+      "12": 0.5,
+      "13": 0.5,
+      "14": 0.5,
+      "15": 0.5,
+      "16": 0.5,
+      "17": 0.5,
+      "18": 0.5,
+      "19": 0.5,
+      "20": 0.5,
+      "21": 0.5,
+      "22": 0.5,
+      "23": 0.5,
+      "24": 0.5,
+      "25": 0.5,
+      "26": 0.5,
+      "27": 0.5,
+      "28": 0.5,
+      "29": 0.5,
+      "30": 0.5,
+      "31": 0.5,
+      "32": 0.5,
+      "33": 0.5,
+      "34": 0.5,
+      "35": 0.3333,
+      "36": 0.3333,
+      "37": 0.3333,
+      "38": 0.3333,
+      "39": 0.3333,
+      "40": 0.3333
+     },
+     "post_video_followers": 0
+    }
+   },
+   {
+    "id": "2098994080751869",
+    "kind": "word",
+    "label": "wander",
+    "fb_mode": "live",
+    "title": "🇻🇳 wander nghĩa là gì? → đi lang thang, dạo quanh\n📖 Word of ",
+    "published": "2026-12-03T10:49:01+0000",
+    "length_s": 26.5,
+    "url": "/reel/2098994080751869/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 3
+     },
+     "post_video_avg_time_watched": 14151,
+     "post_video_social_actions": {
+      "SHARE": 1
+     },
+     "post_video_view_time": 198123,
+     "blue_reels_play_count": 14,
+     "fb_reels_total_plays": 23,
+     "fb_reels_replay_count": 9,
+     "post_video_retention_graph": {
+      "0": 0.8,
+      "1": 0.8,
+      "2": 0.8,
+      "3": 0.8,
+      "4": 0.6,
+      "5": 0.8,
+      "6": 0.8,
+      "7": 0.7,
+      "8": 0.7,
+      "9": 0.6,
+      "10": 0.6,
+      "11": 0.5,
+      "12": 0.5,
+      "13": 0.4,
+      "14": 0.4,
+      "15": 0.3,
+      "16": 0.2,
+      "17": 0.2,
+      "18": 0.2,
+      "19": 0.2,
+      "20": 0.2,
+      "21": 0.2,
+      "22": 0.2,
+      "23": 0.2,
+      "24": 0.2,
+      "25": 0.2,
+      "26": 0.2,
+      "27": 0.2,
+      "28": 0.2
+     },
+     "post_video_followers": 0
+    }
+   },
+   {
+    "id": "1579979270843031",
+    "kind": "manual",
+    "label": "",
+    "fb_mode": "by hand",
+    "title": "",
+    "published": "2026-12-03T11:06:45+0000",
+    "length_s": 26.633,
+    "url": "/122103849021563932/videos/1579979270843031",
+    "insights": {
+     "total_video_views": 0,
+     "total_video_views_autoplayed": 0,
+     "total_video_views_clicked_to_play": 0,
+     "total_video_views_organic": 0,
+     "total_video_views_paid": 0,
+     "total_video_views_sound_on": 0,
+     "total_video_views_by_distribution_type": {},
+     "total_video_view_time_by_distribution_type": {},
+     "total_video_view_time_by_country_id": {},
+     "total_video_view_time_by_region_id": {},
+     "total_video_view_time_by_age_bucket_and_gender": {},
+     "total_video_play_count": 0,
+     "total_video_complete_views": 0,
+     "total_video_complete_views_unique": 0,
+     "total_video_complete_views_auto_played": 0,
+     "total_video_complete_views_clicked_to_play": 0,
+     "total_video_complete_views_organic": 0,
+     "total_video_complete_views_organic_unique": 0,
+     "total_video_complete_views_paid": 0,
+     "total_video_complete_views_paid_unique": 0,
+     "video_asset_60s_video_view_total_count_by_is_monetizable": {},
+     "total_video_60s_excludes_shorter_views": 0,
+     "total_video_30s_views": 0,
+     "total_video_30s_views_unique": 0,
+     "total_video_30s_views_auto_played": 0,
+     "total_video_30s_views_clicked_to_play": 0,
+     "total_video_30s_views_organic": 0,
+     "total_video_30s_views_paid": 0,
+     "total_video_10s_views": 0,
+     "total_video_10s_views_unique": 0,
+     "total_video_10s_views_auto_played": 0,
+     "total_video_10s_views_clicked_to_play": 0,
+     "total_video_10s_views_organic": 0,
+     "total_video_10s_views_paid": 0,
+     "total_video_10s_views_sound_on": 0,
+     "total_video_15s_views": 0,
+     "total_video_retention_graph": {},
+     "total_video_retention_graph_autoplayed": {},
+     "total_video_retention_graph_clicked_to_play": {},
+     "total_video_retention_graph_gender_male": {},
+     "total_video_retention_graph_gender_female": {},
+     "total_video_avg_time_watched": 0,
+     "total_video_view_total_time": 0,
+     "total_video_view_total_time_organic": 0,
+     "total_video_view_total_time_paid": 0,
+     "total_video_stories_by_action_type": {},
+     "total_video_reactions_by_type_total": {}
+    }
    }
   ],
   "daily": {
    "page_follows": [
     {
-     "day": "2026-09-05",
-     "value": 2
-    },
-    {
      "day": "2026-09-06",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-07",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-08",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-09",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-10",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-11",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-12",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-13",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-14",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-15",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-16",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-17",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-18",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-19",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-20",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-21",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-22",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-23",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-24",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-25",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-26",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-27",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-28",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-29",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-09-30",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-01",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-02",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-03",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-04",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-05",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-06",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-07",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-08",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-09",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-10",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-11",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-12",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-13",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-14",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-15",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-16",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-17",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-18",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-19",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-20",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-21",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-22",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-23",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-24",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-25",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-26",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-27",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-28",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-29",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-30",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-10-31",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-01",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-02",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-03",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-04",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-05",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-06",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-07",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-08",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-09",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-10",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-11",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-12",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-13",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-14",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-15",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-16",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-17",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-18",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-19",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-20",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-21",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-22",
-     "value": 2
+     "value": 3
     },
     {
      "day": "2026-11-23",
-     "value": 4
+     "value": 5
     },
     {
      "day": "2026-11-24",
-     "value": 16
+     "value": 17
     },
     {
      "day": "2026-11-25",
-     "value": 21
+     "value": 22
     },
     {
      "day": "2026-11-26",
-     "value": 263
+     "value": 264
     },
     {
      "day": "2026-11-27",
-     "value": 267
+     "value": 268
     },
     {
      "day": "2026-11-28",
-     "value": 276
+     "value": 277
     },
     {
      "day": "2026-11-29",
-     "value": 279
+     "value": 280
     },
     {
      "day": "2026-11-30",
-     "value": 281
+     "value": 282
     },
     {
      "day": "2026-12-01",
-     "value": 280
+     "value": 281
+    },
+    {
+     "day": "2026-12-02",
+     "value": 281
     }
    ],
    "page_daily_follows_unique": [
-    {
-     "day": "2026-09-05",
-     "value": 0
-    },
     {
      "day": "2026-09-06",
      "value": 0
@@ -3508,13 +3841,13 @@
     {
      "day": "2026-12-01",
      "value": 4
+    },
+    {
+     "day": "2026-12-02",
+     "value": 2
     }
    ],
    "page_post_engagements": [
-    {
-     "day": "2026-09-05",
-     "value": 0
-    },
     {
      "day": "2026-09-06",
      "value": 0
@@ -3862,13 +4195,13 @@
     {
      "day": "2026-12-01",
      "value": 5
+    },
+    {
+     "day": "2026-12-02",
+     "value": 3
     }
    ],
    "page_video_views": [
-    {
-     "day": "2026-09-05",
-     "value": 0
-    },
     {
      "day": "2026-09-06",
      "value": 0
@@ -4216,6 +4549,10 @@
     {
      "day": "2026-12-01",
      "value": 27
+    },
+    {
+     "day": "2026-12-02",
+     "value": 23
     }
    ]
   }
@@ -4224,7 +4561,7 @@
   "account": {
    "username": "daily_english_mn",
    "followers": 8,
-   "posts": 16
+   "posts": 18
   },
   "videos": [
    {
@@ -4496,8 +4833,8 @@
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 6790,
-     "ig_reels_video_view_total_time": 27162
+     "ig_reels_avg_watch_time": 4931,
+     "ig_reels_video_view_total_time": 29590
     }
    },
    {
@@ -4538,8 +4875,8 @@
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3145,
-     "ig_reels_video_view_total_time": 62916
+     "ig_reels_avg_watch_time": 3167,
+     "ig_reels_video_view_total_time": 69684
     }
    },
    {
@@ -4552,15 +4889,57 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 5,
-     "reach": 3,
+     "views": 41,
+     "reach": 38,
      "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
      "total_interactions": 1,
-     "ig_reels_avg_watch_time": 2610,
-     "ig_reels_video_view_total_time": 15660
+     "ig_reels_avg_watch_time": 1787,
+     "ig_reels_video_view_total_time": 76855
+    }
+   },
+   {
+    "id": "18022345913952071",
+    "kind": "review-story",
+    "label": "after-work",
+    "title": "🇻🇳 Nghe một câu chuyện ngắn và tìm những từ bạn đã học!\n📖 St",
+    "published": "2026-12-03T04:48:56+0000",
+    "url": "https://www.instagram.com/reel/DgdMd8iAAIc/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 7,
+     "reach": 6,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 7381,
+     "ig_reels_video_view_total_time": 51668
+    }
+   },
+   {
+    "id": "18123382646003769",
+    "kind": "word",
+    "label": "wander",
+    "title": "🇻🇳 wander nghĩa là gì? → đi lang thang, dạo quanh\n📖 Word of ",
+    "published": "2026-12-03T10:48:51+0000",
+    "url": "https://www.instagram.com/reel/DgdGE_CxRMG/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 6,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 2,
+     "total_interactions": 2,
+     "ig_reels_avg_watch_time": 10486,
+     "ig_reels_video_view_total_time": 52431
     }
    }
   ]
