@@ -1,0 +1,22 @@
+{
+ "posted": [
+  {
+   "card": "tired",
+   "slot": "2026-12-04T15:30:00+07:00",
+   "facebook_id": "122105648727563932",
+   "state": "SCHEDULED"
+  },
+  {
+   "card": "happy",
+   "slot": "2026-12-05T07:00:00+07:00",
+   "facebook_id": "122105648859563932",
+   "state": "SCHEDULED"
+  },
+  {
+   "card": "big",
+   "slot": "2026-12-05T15:30:00+07:00",
+   "facebook_id": "122105648967563932",
+   "state": "SCHEDULED"
+  }
+ ]
+}
