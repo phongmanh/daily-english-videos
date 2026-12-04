@@ -1,7 +1,8 @@
-"""Check cards/cards.json before pushing: the shape of every card, and that it draws without overflowing.
+"""Check the synonym cards before pushing: the shape of every card, and that it draws without overflowing.
+Checks cards/cards.json (backup list) and the "card" field of every words/<word>.json.
 
-  python scripts/check_cards.py          # check every card, draw them into out/cards/
-  python scripts/check_cards.py tired    # check only these cards
+  python scripts/check_cards.py               # check every card, draw them into out/cards/
+  python scripts/check_cards.py tired snuggle # check only these (a base word, or a word file name)
 
 It cannot know if two words really mean the same thing. That is the "fits" test in cards/README.md:
 read the sentence with each word in the blank, and every one must sound natural and keep the meaning.
@@ -13,17 +14,27 @@ sys.path.insert(0, ROOT)
 from engine.card import make_card, CardTooLong, LEVELS  # noqa: E402
 
 cards = json.load(open(os.path.join(ROOT, "cards", "cards.json"), encoding="utf-8"))["cards"]
+word_cards = {}
+for f in sorted(os.listdir(os.path.join(ROOT, "words"))):
+    if f.endswith(".json") and f != "queue.json":
+        c = json.load(open(os.path.join(ROOT, "words", f), encoding="utf-8")).get("card")
+        if c:
+            word_cards[f[:-5]] = c
 only = set(sys.argv[1:])
 errors = []
 seen = set()
 os.makedirs(os.path.join(ROOT, "out", "cards"), exist_ok=True)
 
-for c in cards:
+for owner, c in [(None, c) for c in cards] + [(w, dict(c, show=w)) for w, c in word_cards.items()]:
     b = c.get("base", "?")
-    if b in seen:
-        errors.append(f"{b}: this base word is in the list twice")
-    seen.add(b)
-    if only and b not in only:
+    if owner is None:
+        if b in seen:
+            errors.append(f"{b}: this base word is in cards.json twice")
+        seen.add(b)
+    if only and b not in only and owner not in only:
+        continue
+    if owner and owner not in [w.get("word") for w in c.get("words", [])]:
+        errors.append(f"words/{owner}.json: the card must include the word '{owner}' itself")
         continue
     for k in ("base", "base_vi", "base_strength", "fits", "words"):
         if k not in c:

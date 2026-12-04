@@ -74,7 +74,7 @@ def make_card(card, path):
 
     # top bar
     d.text((PAD, 96), "Daily English", font=inter("SemiBold", 38), fill=CREAM, anchor="lm")
-    pill = "Word upgrade"
+    pill = "Yesterday's word" if card.get("video_word") else "Word upgrade"
     fp = inter("SemiBold", 30)
     pw = d.textlength(pill, font=fp) + 48
     d.rounded_rectangle([W - PAD - pw, 70, W - PAD, 122], 26, fill=YELLOW)
@@ -82,11 +82,21 @@ def make_card(card, path):
 
     # the plain word
     d.text((PAD, 190), "Instead of  ·  Thay vì nói", font=inter("Medium", 40), fill=GREEN_LT)
-    room = W - 2 * PAD - (5 * 24 + 4 * 12) - 40 - 28 - d.textlength(card["base_vi"], font=inter("Medium", 42))
-    fb = _fit_font(d, card["base"], lambda s: gel(s, b"Bold"), range(150, 70, -6), room)
+    fv0 = inter("Medium", 42)
+    dots_w = 5 * 24 + 4 * 12
+    room = W - 2 * PAD - dots_w - 40 - 28 - d.textlength(card["base_vi"], font=fv0)
+    try:
+        fb = _fit_font(d, card["base"], lambda s: gel(s, b"Bold"), range(150, 86, -6), room)
+        below = False
+    except CardTooLong:   # long base ("get comfortable"): Vietnamese goes under it
+        fb = _fit_font(d, card["base"], lambda s: gel(s, b"Bold"), range(110, 56, -6), W - 2 * PAD - dots_w - 40)
+        below = True
     d.text((PAD, 250), card["base"], font=fb, fill=(255, 255, 255))
     bw = d.textlength(card["base"], font=fb)
-    d.text((PAD + bw + 28, 250 + fb.size * 0.62), card["base_vi"], font=inter("Medium", 42), fill=GREEN_LT, anchor="ls")
+    if below:
+        d.text((PAD + 4, 250 + fb.size * 1.22), card["base_vi"], font=fv0, fill=GREEN_LT)
+    else:
+        d.text((PAD + bw + 28, 250 + fb.size * 0.62), card["base_vi"], font=fv0, fill=GREEN_LT, anchor="ls")
     _dots(d, W - PAD, 250 + fb.size * 0.45, card["base_strength"], GREEN_LT, (60, 105, 88))
 
     # word rows
@@ -131,7 +141,7 @@ def make_card(card, path):
     lines = _wrap(d, toks, W - 2 * PAD)
     if len(lines) > 2:
         raise CardTooLong("example sentence is longer than 2 lines")
-    y = 1150
+    y = 1150 if len(lines) == 1 else 1124
     for line in lines:
         x = PAD
         for j, (t, f, c) in enumerate(line):
