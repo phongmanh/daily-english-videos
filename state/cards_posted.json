@@ -12,6 +12,12 @@
    "facebook_id": "122105684559563932",
    "state": "SCHEDULED",
    "word": "snuggle"
+  },
+  {
+   "card": "happy",
+   "slot": "2026-12-06T07:00:00+07:00",
+   "facebook_id": "122106516771563932",
+   "state": "SCHEDULED"
   }
  ]
 }
