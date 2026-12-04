@@ -1,0 +1,199 @@
+{
+ "cards": [
+  {"base": "tired", "base_vi": "mệt", "base_strength": 2,
+   "fits": "After the long trip, I felt ___.",
+   "words": [
+    {"word": "worn out", "vi": "mệt rã rời", "level": "casual", "strength": 4},
+    {"word": "exhausted", "vi": "kiệt sức", "level": "everyday", "strength": 5},
+    {"word": "fatigued", "vi": "mệt mỏi", "level": "formal", "strength": 4}]},
+
+  {"base": "happy", "base_vi": "vui", "base_strength": 2,
+   "fits": "I was ___ when I heard the news.",
+   "words": [
+    {"word": "thrilled", "vi": "vui sướng", "level": "casual", "strength": 5},
+    {"word": "delighted", "vi": "rất vui mừng", "level": "everyday", "strength": 4},
+    {"word": "pleased", "vi": "hài lòng, vui", "level": "formal", "strength": 2}]},
+
+  {"base": "big", "base_vi": "to, lớn", "base_strength": 2,
+   "fits": "They live in a ___ house.",
+   "words": [
+    {"word": "huge", "vi": "rất to", "level": "casual", "strength": 4},
+    {"word": "large", "vi": "lớn", "level": "everyday", "strength": 2},
+    {"word": "spacious", "vi": "rộng rãi", "level": "formal", "strength": 3}]},
+
+  {"base": "sad", "base_vi": "buồn", "base_strength": 2,
+   "fits": "She felt ___ after the movie ended.",
+   "words": [
+    {"word": "down", "vi": "buồn, chán", "level": "casual", "strength": 2},
+    {"word": "heartbroken", "vi": "đau lòng", "level": "everyday", "strength": 5},
+    {"word": "sorrowful", "vi": "đau buồn", "level": "formal", "strength": 4}]},
+
+  {"base": "good", "base_vi": "tốt, ngon, hay", "base_strength": 2,
+   "fits": "The food here is ___.",
+   "words": [
+    {"word": "awesome", "vi": "tuyệt cú mèo", "level": "casual", "strength": 5},
+    {"word": "great", "vi": "tuyệt vời", "level": "everyday", "strength": 4},
+    {"word": "excellent", "vi": "xuất sắc", "level": "formal", "strength": 4}]},
+
+  {"base": "small", "base_vi": "nhỏ", "base_strength": 2,
+   "fits": "It's a ___ room.",
+   "words": [
+    {"word": "tiny", "vi": "tí hon, bé xíu", "level": "casual", "strength": 4},
+    {"word": "little", "vi": "nhỏ", "level": "everyday", "strength": 2},
+    {"word": "compact", "vi": "nhỏ gọn", "level": "formal", "strength": 3}]},
+
+  {"base": "angry", "base_vi": "tức giận", "base_strength": 3,
+   "fits": "He was ___ about the late bus.",
+   "words": [
+    {"word": "mad", "vi": "bực, giận", "level": "casual", "strength": 3},
+    {"word": "furious", "vi": "giận điên người", "level": "everyday", "strength": 5},
+    {"word": "irritated", "vi": "bực bội", "level": "formal", "strength": 2}]},
+
+  {"base": "bad", "base_vi": "tệ, xấu", "base_strength": 2,
+   "fits": "The weather today is ___.",
+   "words": [
+    {"word": "awful", "vi": "tệ hại", "level": "casual", "strength": 4},
+    {"word": "terrible", "vi": "kinh khủng", "level": "everyday", "strength": 5},
+    {"word": "unpleasant", "vi": "khó chịu", "level": "formal", "strength": 2}]},
+
+  {"base": "beautiful", "base_vi": "đẹp", "base_strength": 3,
+   "fits": "What a ___ view!",
+   "words": [
+    {"word": "pretty", "vi": "xinh, đẹp", "level": "casual", "strength": 2},
+    {"word": "stunning", "vi": "đẹp lộng lẫy", "level": "everyday", "strength": 5},
+    {"word": "picturesque", "vi": "đẹp như tranh", "level": "formal", "strength": 4}]},
+
+  {"base": "hungry", "base_vi": "đói", "base_strength": 2,
+   "fits": "I'm ___. Let's eat!",
+   "words": [
+    {"word": "peckish", "vi": "hơi đói", "level": "casual", "strength": 1},
+    {"word": "starving", "vi": "đói meo", "level": "casual", "strength": 5},
+    {"word": "famished", "vi": "đói cồn cào", "level": "formal", "strength": 5}]},
+
+  {"base": "scared", "base_vi": "sợ", "base_strength": 3,
+   "fits": "The little boy was ___ of the dark.",
+   "words": [
+    {"word": "afraid", "vi": "sợ", "level": "everyday", "strength": 3},
+    {"word": "terrified", "vi": "sợ hãi tột độ", "level": "everyday", "strength": 5},
+    {"word": "frightened", "vi": "hoảng sợ", "level": "formal", "strength": 3}]},
+
+  {"base": "funny", "base_vi": "buồn cười", "base_strength": 3,
+   "fits": "His story was really ___.",
+   "words": [
+    {"word": "hilarious", "vi": "cực kỳ buồn cười", "level": "casual", "strength": 5},
+    {"word": "amusing", "vi": "thú vị, vui", "level": "everyday", "strength": 2},
+    {"word": "comical", "vi": "hài hước", "level": "formal", "strength": 3}]},
+
+  {"base": "cold", "base_vi": "lạnh", "base_strength": 2,
+   "fits": "It's ___ outside today.",
+   "words": [
+    {"word": "chilly", "vi": "se lạnh", "level": "everyday", "strength": 1},
+    {"word": "freezing", "vi": "lạnh cóng", "level": "casual", "strength": 5},
+    {"word": "frigid", "vi": "lạnh giá", "level": "formal", "strength": 5}]},
+
+  {"base": "hot", "base_vi": "nóng", "base_strength": 2,
+   "fits": "It's ___ today.",
+   "words": [
+    {"word": "boiling", "vi": "nóng như đổ lửa", "level": "casual", "strength": 5},
+    {"word": "scorching", "vi": "nóng như thiêu", "level": "everyday", "strength": 5},
+    {"word": "sweltering", "vi": "nóng oi bức", "level": "formal", "strength": 4}]},
+
+  {"base": "easy", "base_vi": "dễ", "base_strength": 2,
+   "fits": "The test was ___.",
+   "words": [
+    {"word": "a piece of cake", "vi": "dễ ợt", "level": "casual", "strength": 5},
+    {"word": "simple", "vi": "đơn giản", "level": "everyday", "strength": 2},
+    {"word": "straightforward", "vi": "dễ hiểu, rõ ràng", "level": "formal", "strength": 2}]},
+
+  {"base": "hard", "base_vi": "khó", "base_strength": 3,
+   "fits": "The exam was really ___.",
+   "words": [
+    {"word": "tough", "vi": "khó nhằn", "level": "casual", "strength": 3},
+    {"word": "difficult", "vi": "khó", "level": "everyday", "strength": 3},
+    {"word": "challenging", "vi": "đầy thử thách", "level": "formal", "strength": 3}]},
+
+  {"base": "tasty", "base_vi": "ngon", "base_strength": 3,
+   "fits": "This soup is ___.",
+   "words": [
+    {"word": "yummy", "vi": "ngon", "level": "casual", "strength": 3},
+    {"word": "delicious", "vi": "ngon tuyệt", "level": "everyday", "strength": 4},
+    {"word": "flavorful", "vi": "đậm đà", "level": "formal", "strength": 3}]},
+
+  {"base": "quiet", "base_vi": "yên tĩnh", "base_strength": 2,
+   "fits": "The library was ___.",
+   "words": [
+    {"word": "silent", "vi": "im lặng", "level": "everyday", "strength": 5},
+    {"word": "peaceful", "vi": "yên bình", "level": "everyday", "strength": 3},
+    {"word": "tranquil", "vi": "tĩnh lặng", "level": "formal", "strength": 4}]},
+
+  {"base": "like", "base_vi": "thích", "base_strength": 2,
+   "fits": "I really ___ this song.",
+   "words": [
+    {"word": "love", "vi": "rất thích, mê", "level": "casual", "strength": 5},
+    {"word": "enjoy", "vi": "thích thú", "level": "everyday", "strength": 3},
+    {"word": "appreciate", "vi": "trân trọng, đánh giá cao", "level": "formal", "strength": 3}]},
+
+  {"base": "clean", "base_vi": "sạch", "base_strength": 2,
+   "fits": "Her kitchen is always ___.",
+   "words": [
+    {"word": "squeaky clean", "vi": "sạch bóng", "level": "casual", "strength": 5},
+    {"word": "spotless", "vi": "sạch bong", "level": "everyday", "strength": 5},
+    {"word": "immaculate", "vi": "sạch tinh tươm", "level": "formal", "strength": 5}]},
+
+  {"base": "dirty", "base_vi": "bẩn", "base_strength": 2,
+   "fits": "His shoes were ___.",
+   "words": [
+    {"word": "grubby", "vi": "lem luốc", "level": "casual", "strength": 3},
+    {"word": "filthy", "vi": "bẩn thỉu", "level": "everyday", "strength": 5},
+    {"word": "soiled", "vi": "bị vấy bẩn", "level": "formal", "strength": 3}]},
+
+  {"base": "fast", "base_vi": "nhanh", "base_strength": 3,
+   "fits": "She is a ___ runner.",
+   "words": [
+    {"word": "speedy", "vi": "nhanh nhẹn", "level": "casual", "strength": 3},
+    {"word": "quick", "vi": "nhanh", "level": "everyday", "strength": 3},
+    {"word": "swift", "vi": "nhanh, mau lẹ", "level": "formal", "strength": 4}]},
+
+  {"base": "smart", "base_vi": "thông minh", "base_strength": 3,
+   "fits": "She's a ___ student.",
+   "words": [
+    {"word": "clever", "vi": "lanh lợi", "level": "everyday", "strength": 3},
+    {"word": "brilliant", "vi": "xuất sắc", "level": "everyday", "strength": 5},
+    {"word": "intelligent", "vi": "thông minh", "level": "formal", "strength": 3}]},
+
+  {"base": "boring", "base_vi": "chán", "base_strength": 3,
+   "fits": "The meeting was so ___.",
+   "words": [
+    {"word": "mind-numbing", "vi": "chán phát ngán", "level": "casual", "strength": 5},
+    {"word": "dull", "vi": "tẻ nhạt", "level": "everyday", "strength": 3},
+    {"word": "tedious", "vi": "dài dòng, chán ngắt", "level": "formal", "strength": 4}]},
+
+  {"base": "interesting", "base_vi": "thú vị", "base_strength": 3,
+   "fits": "That book was really ___.",
+   "words": [
+    {"word": "gripping", "vi": "lôi cuốn", "level": "casual", "strength": 5},
+    {"word": "fascinating", "vi": "cuốn hút", "level": "everyday", "strength": 5},
+    {"word": "intriguing", "vi": "gây tò mò", "level": "formal", "strength": 3}]},
+
+  {"base": "surprised", "base_vi": "ngạc nhiên", "base_strength": 3,
+   "fits": "I was ___ by the news.",
+   "words": [
+    {"word": "shocked", "vi": "sốc", "level": "casual", "strength": 5},
+    {"word": "amazed", "vi": "kinh ngạc", "level": "everyday", "strength": 4},
+    {"word": "astonished", "vi": "sửng sốt", "level": "formal", "strength": 5}]},
+
+  {"base": "worried", "base_vi": "lo lắng", "base_strength": 3,
+   "fits": "Mom was ___ about the exam.",
+   "words": [
+    {"word": "stressed", "vi": "căng thẳng", "level": "casual", "strength": 4},
+    {"word": "anxious", "vi": "lo âu", "level": "everyday", "strength": 4},
+    {"word": "uneasy", "vi": "bất an", "level": "formal", "strength": 2}]},
+
+  {"base": "rich", "base_vi": "giàu", "base_strength": 3,
+   "fits": "His family is ___.",
+   "words": [
+    {"word": "loaded", "vi": "lắm tiền", "level": "casual", "strength": 5},
+    {"word": "wealthy", "vi": "giàu có", "level": "everyday", "strength": 3},
+    {"word": "affluent", "vi": "sung túc", "level": "formal", "strength": 3}]}
+ ]
+}

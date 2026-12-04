@@ -1,0 +1,65 @@
+name: Photo card
+
+# "Word upgrade" synonym photo posts on the Facebook Page (cards/cards.json), at 08:30 and 20:30 Vietnam time.
+# Facebook schedules them itself, so each run books the free slots for today and tomorrow.
+# GitHub cron runs late, so there are three tries; a run with nothing to book does nothing.
+on:
+  schedule:
+    - cron: "13 14 * * *"   # 21:13 VN
+    - cron: "37 17 * * *"   # 00:37 VN (backup)
+    - cron: "19 21 * * *"   # 04:19 VN (second backup)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "schedule = book the next slots; now = post one card right away"
+        type: choice
+        options: [schedule, now]
+        default: schedule
+      card:
+        description: "For mode=now: the base word of the card (empty = next one)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: photo-card
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install pillow numpy requests
+
+      - name: Post or book the photo cards
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python scripts/photo_card.py ${{ inputs.mode || 'schedule' }} ${{ inputs.card }}
+
+      - name: Keep the card pictures
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: cards
+          path: out/cards/
+          if-no-files-found: ignore
+
+      - name: Save state
+        if: ${{ always() }}
+        run: |
+          git config user.name "daily-english-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/cards_posted.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Photo cards booked"
+          git pull --rebase --quiet && git push
