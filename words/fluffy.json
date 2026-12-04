@@ -46,5 +46,31 @@
   104,
   170
  ],
- "scene": "Big fluffy white clouds floating slowly across a soft blue sky over gentle hills, with a fluffy sheep grazing below and a kite bobbing in the wind."
+ "scene": "Big fluffy white clouds floating slowly across a soft blue sky over gentle hills, with a fluffy sheep grazing below and a kite bobbing in the wind.",
+ "card": {
+  "base": "soft",
+  "base_vi": "mềm",
+  "base_strength": 2,
+  "fits": "The kitten has ___ fur.",
+  "words": [
+   {
+    "word": "fuzzy",
+    "vi": "có lông tơ mềm",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "fluffy",
+    "vi": "mềm xốp, bông",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "downy",
+    "vi": "mịn như lông tơ",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
 }

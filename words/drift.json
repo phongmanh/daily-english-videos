@@ -41,5 +41,31 @@
   116,
   128
  ],
- "scene": "A small rowing boat drifting across a calm lake at golden hour, with lily pads, floating leaves and soft ripples moving on the water."
+ "scene": "A small rowing boat drifting across a calm lake at golden hour, with lily pads, floating leaves and soft ripples moving on the water.",
+ "card": {
+  "base": "float",
+  "base_vi": "trôi",
+  "base_strength": 2,
+  "fits": "Dry leaves ___ on the quiet lake.",
+  "words": [
+   {
+    "word": "bob",
+    "vi": "nhấp nhô",
+    "level": "casual",
+    "strength": 2
+   },
+   {
+    "word": "drift",
+    "vi": "trôi dạt, trôi lững lờ",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "glide",
+    "vi": "lướt nhẹ",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
 }

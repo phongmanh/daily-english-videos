@@ -1,7 +1,9 @@
 # Word upgrade cards (Facebook photo posts)
 
-`cards/cards.json` is the list, posted in order, two a day (07:00 and 15:30 Vietnam time)
-by `.github/workflows/photo-card.yml`. Already posted cards are in `state/cards_posted.json`.
+One photo post a day at 07:00 Vietnam time (`.github/workflows/photo-card.yml`). It uses the card of
+**yesterday's word of the day** (the `card` field in `words/<word>.json`, see `words/README.md`), with
+that word highlighted and a link to its video. When that word has no card, the next card in
+`cards/cards.json` (the backup list) goes out instead. Already posted cards are in `state/cards_posted.json`.
 
 ## One card
 

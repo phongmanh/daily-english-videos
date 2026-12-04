@@ -47,5 +47,31 @@
   64,
   98
  ],
- "scene": "A sleeping cat curled up in a knitted blanket by a window at night, with snow softly falling outside and a candle flickering."
+ "scene": "A sleeping cat curled up in a knitted blanket by a window at night, with snow softly falling outside and a candle flickering.",
+ "card": {
+  "base": "get comfortable",
+  "base_vi": "nằm thoải mái",
+  "base_strength": 2,
+  "fits": "On cold nights, I love to ___ under a blanket.",
+  "words": [
+   {
+    "word": "curl up",
+    "vi": "cuộn tròn",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "snuggle",
+    "vi": "rúc vào, nằm ấm áp",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "nestle",
+    "vi": "nằm nép, rúc gọn",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
 }

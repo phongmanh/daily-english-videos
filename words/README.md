@@ -7,7 +7,8 @@ and adds 5 words when `python scripts/check_words.py` says `low=yes`. One word =
 2. `engine/art/auto_<word>.py`: its animated picture
 3. the word appended to `words/queue.json`
 
-Then check: `python scripts/check_words.py --check <word> ...` until it prints **All good.**
+Then check: `python scripts/check_words.py --check <word> ...` until it prints **All good.**,
+and `python scripts/check_cards.py <word> ...` for the photo cards.
 Look at the previews in `out/new_art_<word>.png`.
 
 ## Choosing words
@@ -39,6 +40,17 @@ Look at the previews in `out/new_art_<word>.png`.
 | `bg` | light pastel background `[r, g, b]` (each 190–250) that suits the word's mood |
 | `accent` | darker matching color `[r, g, b]` (each 30–200), readable on `bg` |
 | `scene` | one sentence describing the picture and what gently moves |
+| `card` | the synonym photo card posted the next morning at 07:00 (see below). Leave it out only when the word has no real synonyms (nouns like `lantern`, `meadow`) |
+
+### The `card` field (next morning's photo post)
+
+The card starts from the plain word that this word "upgrades" (stroll → walk, sip → drink, cozy → comfortable)
+and lists 3 words with the same meaning, **including this word**. Same shape as a card in `cards/cards.json`
+(see `cards/README.md`): `base`, `base_vi`, `base_strength`, `fits`, `words` (each with `word`, `vi`,
+`level` casual/everyday/formal, `strength` 1–5). Copy `words/fluffy.json`.
+
+Every word must fit the `fits` sentence naturally **and keep the meaning**. Check with
+`python scripts/check_cards.py <word>` and look at `out/cards/<base>.png`.
 
 ## The picture (`engine/art/auto_<word>.py`)
 
