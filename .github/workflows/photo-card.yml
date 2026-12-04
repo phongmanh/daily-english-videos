@@ -1,6 +1,6 @@
 name: Photo card
 
-# "Word upgrade" synonym photo posts on the Facebook Page (cards/cards.json), at 08:30 and 20:30 Vietnam time.
+# "Word upgrade" synonym photo posts on the Facebook Page (cards/cards.json), at 07:00 and 15:30 Vietnam time.
 # Facebook schedules them itself, so each run books the free slots for today and tomorrow.
 # GitHub cron runs late, so there are three tries; a run with nothing to book does nothing.
 on:

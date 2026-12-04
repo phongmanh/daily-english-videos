@@ -1,6 +1,6 @@
 # Word upgrade cards (Facebook photo posts)
 
-`cards/cards.json` is the list, posted in order, two a day (08:30 and 20:30 Vietnam time)
+`cards/cards.json` is the list, posted in order, two a day (07:00 and 15:30 Vietnam time)
 by `.github/workflows/photo-card.yml`. Already posted cards are in `state/cards_posted.json`.
 
 ## One card

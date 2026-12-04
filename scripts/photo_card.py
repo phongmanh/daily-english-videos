@@ -1,7 +1,7 @@
 """Synonym "word upgrade" photo posts for the Facebook Page (cards/cards.json).
 
 Facebook schedules them itself, so a late GitHub run does not matter:
-  python scripts/photo_card.py schedule   # book the next free slots (08:30 and 20:30 Vietnam time) for today/tomorrow
+  python scripts/photo_card.py schedule   # book the next free slots (07:00 and 15:30 Vietnam time) for today/tomorrow
   python scripts/photo_card.py now [base] # post one card right away (the next one, or the card for <base>)
   python scripts/photo_card.py render     # only draw every card into out/cards/ (no posting)
 
@@ -19,7 +19,7 @@ CARDS = os.path.join(ROOT, "cards", "cards.json")
 STATE = os.path.join(ROOT, "state", "cards_posted.json")
 OUT = os.path.join(ROOT, "out", "cards")
 VN = timezone(timedelta(hours=7))
-SLOTS = [(8, 30), (20, 30)]          # Vietnam time; the videos go out at 12:00 and 18:00
+SLOTS = [(7, 0), (15, 30)]           # Vietnam time; the videos go out at 12:00 and 18:00
 API = "https://graph.facebook.com/v25.0"
 HASHTAGS = "#DailyEnglish #LearnEnglish #EnglishVocabulary #HocTiengAnh #TuVungTiengAnh #Synonyms"
 
