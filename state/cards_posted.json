@@ -18,6 +18,13 @@
    "slot": "2026-12-06T07:00:00+07:00",
    "facebook_id": "122106516771563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "soft",
+   "slot": "2026-12-07T07:00:00+07:00",
+   "facebook_id": "122107536639563932",
+   "state": "SCHEDULED",
+   "word": "fluffy"
   }
  ]
 }
