@@ -9,20 +9,5 @@
   "video": "meadow.mp4",
   "publish_at": "2026-12-05T18:00:00+07:00",
   "created": 1796413441
- },
- {
-  "run_id": "47411512631",
-  "artifact": "review-wander-picnic-gentle-sip-linger",
-  "kind": "review",
-  "words": [
-   "wander",
-   "picnic",
-   "gentle",
-   "sip",
-   "linger"
-  ],
-  "video": "review.mp4",
-  "publish_at": "2026-12-05T12:00:00+07:00",
-  "created": 1796413587
  }
 ]
