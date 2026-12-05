@@ -368,6 +368,16 @@
    ],
    "style": "quiz",
    "fb_mode": "live"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "Fgd5FmqDkek",
+   "facebook_id": "3559951067497857",
+   "instagram_id": "",
+   "publish_at": "2026-12-06T18:00:00+07:00",
+   "made_at": "2026-12-05T19:44:23+00:00",
+   "word": "fluffy",
+   "fb_mode": "scheduled"
   }
  ]
 }
