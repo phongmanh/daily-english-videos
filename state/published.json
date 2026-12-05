@@ -378,6 +378,23 @@
    "made_at": "2026-12-05T19:44:23+00:00",
    "word": "fluffy",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "i15DlYimOBo",
+   "facebook_id": "1062657386863414",
+   "instagram_id": "",
+   "publish_at": "2026-12-06T12:00:00+07:00",
+   "made_at": "2026-12-05T19:47:49+00:00",
+   "words": [
+    "drizzle",
+    "linger",
+    "gentle",
+    "doze"
+   ],
+   "style": "story",
+   "story": "slow-afternoon",
+   "fb_mode": "scheduled"
   }
  ]
 }
