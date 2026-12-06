@@ -395,6 +395,16 @@
    "style": "story",
    "story": "slow-afternoon",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "TBo2nxa6PT4",
+   "facebook_id": "",
+   "instagram_id": "",
+   "publish_at": "2026-12-07T18:00:00+07:00",
+   "made_at": "2026-12-06T19:43:51+00:00",
+   "word": "drift",
+   "fb_mode": "live"
   }
  ]
 }
