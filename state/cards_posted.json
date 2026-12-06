@@ -25,6 +25,13 @@
    "facebook_id": "122107536639563932",
    "state": "SCHEDULED",
    "word": "fluffy"
+  },
+  {
+   "card": "float",
+   "slot": "2026-12-08T07:00:00+07:00",
+   "facebook_id": "122108676213563932",
+   "state": "SCHEDULED",
+   "word": "drift"
   }
  ]
 }
