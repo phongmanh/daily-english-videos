@@ -432,6 +432,23 @@
    "made_at": "2026-12-07T19:44:35+00:00",
    "word": "lantern",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "B9A_NGO6kMo",
+   "facebook_id": "1241100805144390",
+   "instagram_id": "",
+   "publish_at": "2026-12-08T12:00:00+07:00",
+   "made_at": "2026-12-07T19:47:35+00:00",
+   "words": [
+    "stroll",
+    "breeze",
+    "bloom",
+    "picnic"
+   ],
+   "style": "story",
+   "story": "sunday-park",
+   "fb_mode": "scheduled"
   }
  ]
 }
