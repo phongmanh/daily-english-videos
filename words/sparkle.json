@@ -1,0 +1,77 @@
+{
+ "word": "sparkle",
+ "ipa": "/ˈspɑrkəl/",
+ "pos": "verb",
+ "vi": "lấp lánh, long lanh",
+ "meaning": "To shine with lots of small, bright flashes of light.",
+ "mean_say": "to shine with lots of small, bright flashes of light.",
+ "example": "The lake sparkled in the morning sun.",
+ "ex_say": "The lake sparkled in the morning sun.",
+ "forms": [
+  "sparkled",
+  "sparkle"
+ ],
+ "ph": "spˈɑːɹkəl",
+ "syl": [
+  "spˈɑːɹ",
+  "kəl"
+ ],
+ "chips": [
+  "spar",
+  "kle"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SPAR",
+   true
+  ],
+  [
+   "-kul",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. The end sounds like \"-kul\".",
+ "note_say": "The stress is on the first syllable. The end sounds like kul, with a soft L.",
+ "tip": "Eyes can sparkle too: \"Her eyes sparkled with joy.\"",
+ "tip_say": "Eyes can sparkle too. Her eyes sparkled with joy.",
+ "vn_tip": "Đừng bỏ âm /s/ ở đầu và âm /l/ ở cuối: nói “SPAR-kồl”, không phải “pác-cồ”.",
+ "vn_tip_say": "Don't drop the S at the start or the L at the end. Say sparkle, not parko.",
+ "bg": [
+  206,
+  226,
+  244
+ ],
+ "accent": [
+  40,
+  96,
+  160
+ ],
+ "scene": "A calm blue lake in the morning with tiny bright flashes of sunlight sparkling on the water, a little rowboat gently bobbing and pine hills behind.",
+ "card": {
+  "base": "shine",
+  "base_vi": "chiếu sáng, tỏa sáng",
+  "base_strength": 2,
+  "fits": "Tiny waves ___ in the morning sun.",
+  "words": [
+   {
+    "word": "glitter",
+    "vi": "lóng lánh",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "sparkle",
+    "vi": "lấp lánh",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "shimmer",
+    "vi": "lung linh, lấp loáng",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}

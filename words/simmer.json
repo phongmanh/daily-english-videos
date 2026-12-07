@@ -1,0 +1,77 @@
+{
+ "word": "simmer",
+ "ipa": "/ˈsɪmər/",
+ "pos": "verb",
+ "vi": "ninh, đun liu riu",
+ "meaning": "To cook slowly in liquid that is almost boiling.",
+ "mean_say": "to cook slowly in liquid that is almost boiling.",
+ "example": "The soup simmered on the stove all afternoon.",
+ "ex_say": "The soup simmered on the stove all afternoon.",
+ "forms": [
+  "simmered",
+  "simmer"
+ ],
+ "ph": "sˈɪmɚ",
+ "syl": [
+  "sˈɪ",
+  "mɚ"
+ ],
+ "chips": [
+  "sim",
+  "mer"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SIM",
+   true
+  ],
+  [
+   "-er",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. End with a soft American \"r\".",
+ "note_say": "The stress is on the first syllable. End with a soft American R.",
+ "tip": "\"Simmer down\" means calm down: \"Simmer down, kids!\"",
+ "tip_say": "Simmer down means calm down. Simmer down, kids!",
+ "vn_tip": "Âm /ɪ/ ngắn và nhanh như trong “sit”: nói “SIM-mơ”, đừng kéo dài thành “xiiim-mơ”.",
+ "vn_tip_say": "Keep the i short and quick, like in sit. Say simmer, not seemer.",
+ "bg": [
+  246,
+  228,
+  200
+ ],
+ "accent": [
+  176,
+  86,
+  40
+ ],
+ "scene": "A cozy kitchen at dusk with a pot of soup simmering on the stove, small bubbles popping and curls of steam rising past hanging herbs and a warm window.",
+ "card": {
+  "base": "cook",
+  "base_vi": "nấu",
+  "base_strength": 2,
+  "fits": "Let the beef ___ slowly for two hours.",
+  "words": [
+   {
+    "word": "stew",
+    "vi": "hầm",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "simmer",
+    "vi": "ninh, đun liu riu",
+    "level": "everyday",
+    "strength": 2
+   },
+   {
+    "word": "braise",
+    "vi": "om, hầm nhỏ lửa",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}

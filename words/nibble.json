@@ -1,0 +1,77 @@
+{
+ "word": "nibble",
+ "ipa": "/ˈnɪbəl/",
+ "pos": "verb",
+ "vi": "gặm, nhấm nháp",
+ "meaning": "To eat something in very small bites.",
+ "mean_say": "to eat something in very small bites.",
+ "example": "The rabbit nibbled on a fresh carrot.",
+ "ex_say": "The rabbit nibbled on a fresh carrot.",
+ "forms": [
+  "nibbled",
+  "nibble"
+ ],
+ "ph": "nˈɪbəl",
+ "syl": [
+  "nˈɪ",
+  "bəl"
+ ],
+ "chips": [
+  "nib",
+  "ble"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "NIB",
+   true
+  ],
+  [
+   "-bul",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. The end sounds like \"-bul\".",
+ "note_say": "The stress is on the first syllable. The end sounds like bul.",
+ "tip": "People nibble too: \"She nibbled a cookie\" means she ate it slowly, bit by bit.",
+ "tip_say": "People nibble too. She nibbled a cookie means she ate it slowly, bit by bit.",
+ "vn_tip": "Kết thúc bằng âm /l/ nhẹ: “NÍP-bồl”, đừng nói “ni-bô”.",
+ "vn_tip_say": "End with a soft L. Say nibble, not nibbo.",
+ "bg": [
+  224,
+  236,
+  206
+ ],
+ "accent": [
+  66,
+  126,
+  58
+ ],
+ "scene": "A soft brown rabbit in a vegetable garden nibbling a carrot, ears twitching, with rows of lettuce, a little wooden fence and butterflies fluttering by.",
+ "card": {
+  "base": "eat",
+  "base_vi": "ăn",
+  "base_strength": 2,
+  "fits": "The rabbits ___ on carrots in the garden.",
+  "words": [
+   {
+    "word": "chomp",
+    "vi": "nhai ngấu nghiến",
+    "level": "casual",
+    "strength": 4
+   },
+   {
+    "word": "munch",
+    "vi": "nhai ngon lành",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "nibble",
+    "vi": "gặm, nhấm nháp",
+    "level": "everyday",
+    "strength": 2
+   }
+  ]
+ }
+}

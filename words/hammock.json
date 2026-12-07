@@ -1,0 +1,50 @@
+{
+ "word": "hammock",
+ "ipa": "/ˈhæmək/",
+ "pos": "noun",
+ "vi": "cái võng",
+ "meaning": "A bed of cloth or rope that hangs between two trees or posts.",
+ "mean_say": "a bed of cloth or rope that hangs between two trees or posts.",
+ "example": "Dad took a nap in the hammock.",
+ "ex_say": "Dad took a nap in the hammock.",
+ "forms": [
+  "hammock"
+ ],
+ "ph": "hˈæmək",
+ "syl": [
+  "hˈæ",
+  "mək"
+ ],
+ "chips": [
+  "ham",
+  "mock"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "HAM",
+   true
+  ],
+  [
+   "-uk",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"a\" is wide open, like in \"cat\".",
+ "note_say": "The stress is on the first syllable. The a is wide open, like in cat.",
+ "tip": "We usually say \"lie in a hammock\", not \"on\" it.",
+ "tip_say": "We usually say lie in a hammock, not on it.",
+ "vn_tip": "Âm /æ/ mở miệng rộng, giữa “a” và “e”: “HÆ-mợk”, và nhớ giữ âm /k/ ở cuối.",
+ "vn_tip_say": "Open your mouth wide for the A, like in cat, and keep the K at the end: hammock.",
+ "bg": [
+  212,
+  236,
+  226
+ ],
+ "accent": [
+  30,
+  118,
+  108
+ ],
+ "scene": "A striped hammock swaying gently between two palm trees on a quiet beach, with soft waves rolling in, palm leaves moving and a seagull gliding by."
+}

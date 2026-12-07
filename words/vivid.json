@@ -1,0 +1,76 @@
+{
+ "word": "vivid",
+ "ipa": "/ˈvɪvɪd/",
+ "pos": "adjective",
+ "vi": "rực rỡ, sống động",
+ "meaning": "Very bright and strong in color.",
+ "mean_say": "very bright and strong in color.",
+ "example": "The market was full of vivid flowers.",
+ "ex_say": "The market was full of vivid flowers.",
+ "forms": [
+  "vivid"
+ ],
+ "ph": "vˈɪvɪd",
+ "syl": [
+  "vˈɪ",
+  "vɪd"
+ ],
+ "chips": [
+  "viv",
+  "id"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "VIV",
+   true
+  ],
+  [
+   "-id",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. Both \"i\" sounds are short, like in \"sit\".",
+ "note_say": "The stress is on the first syllable. Both i sounds are short, like in sit.",
+ "tip": "Use it for memories and dreams too: \"a vivid memory\" is very clear.",
+ "tip_say": "You can use it for memories and dreams too. A vivid memory is very clear.",
+ "vn_tip": "Âm /v/: chạm răng trên vào môi dưới và rung nhẹ. Nói “VIV-id”, đừng nói “bi-bít” hay “di-dít”.",
+ "vn_tip_say": "For the V, touch your top teeth to your bottom lip. Say vivid, not bibid.",
+ "bg": [
+  248,
+  226,
+  214
+ ],
+ "accent": [
+  190,
+  60,
+  92
+ ],
+ "scene": "Hot air balloons in vivid red, yellow, blue and pink rising slowly over a flower farm with bright rows of tulips, while small birds fly past.",
+ "card": {
+  "base": "bright",
+  "base_vi": "sáng, tươi",
+  "base_strength": 2,
+  "fits": "She painted the wall in ___ colors.",
+  "words": [
+   {
+    "word": "bold",
+    "vi": "đậm, nổi bật",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "vivid",
+    "vi": "rực rỡ, sống động",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "vibrant",
+    "vi": "tươi sáng, rực rỡ",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}
