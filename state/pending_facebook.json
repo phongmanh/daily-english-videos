@@ -9,20 +9,5 @@
   "video": "drift.mp4",
   "publish_at": "2026-12-07T18:00:00+07:00",
   "created": 1796586208
- },
- {
-  "run_id": "47693275937",
-  "artifact": "review-picnic-fluffy-bloom-soothing-linger",
-  "kind": "review",
-  "words": [
-   "picnic",
-   "fluffy",
-   "bloom",
-   "soothing",
-   "linger"
-  ],
-  "video": "review.mp4",
-  "publish_at": "2026-12-07T12:00:00+07:00",
-  "created": 1796586369
  }
 ]
