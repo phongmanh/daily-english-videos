@@ -32,6 +32,12 @@
    "facebook_id": "122108676213563932",
    "state": "SCHEDULED",
    "word": "drift"
+  },
+  {
+   "card": "big",
+   "slot": "2026-12-09T07:00:00+07:00",
+   "facebook_id": "122109625275563932",
+   "state": "SCHEDULED"
   }
  ]
 }
