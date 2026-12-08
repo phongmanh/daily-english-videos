@@ -24,9 +24,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 BATCH = 5
-# Weekly long video: back on (Dec 2026), YouTube only - Facebook/Instagram/TikTok skip it
-# (see .github/workflows/daily-video.yml). Set LONG_VIDEO=off to pause it again.
-LONG_VIDEO = os.environ.get("LONG_VIDEO", "on").lower() == "on"
+# Weekly long video: paused again (Dec 2026) while the listening-video test runs (2-3 weeks of stats).
+# Set LONG_VIDEO=on to bring it back; it then posts to YouTube only (Facebook/Instagram/TikTok skip it).
+LONG_VIDEO = os.environ.get("LONG_VIDEO", "off").lower() == "on"
 # 12:00 slot: a story on these weekdays (Mon=0 ... Sun=6) when one is ready; other days recall/quiz.
 STORY_DAYS = {1, 3, 6}      # Tue, Thu, Sun
 from scripts.captions import word_meta, quiz_meta, long_meta, review_meta, story_meta, listen_meta
