@@ -4,7 +4,8 @@ name: Daily video
 #   18:00  a new word Short every day
 #   12:00  review Short: 3 words already posted ("Do you remember?" or an A/B/C quiz, alternating);
 #          on Tue/Thu/Sun, the next story from stories/queue.json instead (when all its words are posted)
-#   The weekly long video is paused (LONG_VIDEO=off in scripts/make_video.py).
+#   Every 6th day the 18:00 slot is the weekly long video instead, on YouTube only
+#   (Facebook, Instagram and TikTok skip that day). LONG_VIDEO=off in scripts/make_video.py pauses it.
 # Runs at night (off the hour, so GitHub delays don't matter); the videos are scheduled to go public later.
 # Each slot has backups in case GitHub drops a scheduled run; only one run per slot posts each day.
 on:
@@ -151,7 +152,7 @@ jobs:
 
       - name: Upload to Facebook
         id: fb
-        if: ${{ !cancelled() && !inputs.dry_run && env.KIND != '' && (inputs.platforms == '' || inputs.platforms == 'all' || inputs.platforms == 'facebook') }}
+        if: ${{ !cancelled() && !inputs.dry_run && env.KIND != '' && env.KIND != 'long' && (inputs.platforms == '' || inputs.platforms == 'all' || inputs.platforms == 'facebook') }}
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
@@ -169,7 +170,7 @@ jobs:
 
       - name: Upload to Instagram (published by the 11:47 / 17:47 run)
         id: ig
-        if: ${{ !cancelled() && !inputs.dry_run && env.KIND != '' && (inputs.platforms == '' || inputs.platforms == 'all' || inputs.platforms == 'instagram') }}
+        if: ${{ !cancelled() && !inputs.dry_run && env.KIND != '' && env.KIND != 'long' && (inputs.platforms == '' || inputs.platforms == 'all' || inputs.platforms == 'instagram') }}
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
@@ -179,7 +180,7 @@ jobs:
 
       - name: Send to TikTok inbox (you post it in the TikTok app)
         id: tt
-        if: ${{ !cancelled() && !inputs.dry_run && env.KIND != '' && (inputs.platforms == '' || inputs.platforms == 'all' || inputs.platforms == 'tiktok') }}
+        if: ${{ !cancelled() && !inputs.dry_run && env.KIND != '' && env.KIND != 'long' && (inputs.platforms == '' || inputs.platforms == 'all' || inputs.platforms == 'tiktok') }}
         continue-on-error: true
         env:
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}

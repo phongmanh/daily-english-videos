@@ -24,9 +24,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 BATCH = 5
-# Weekly long video: paused (Dec 2026) - it got ~1-6 views and takes 10-15 min to build.
-# Set LONG_VIDEO=on (env or workflow) to bring it back.
-LONG_VIDEO = os.environ.get("LONG_VIDEO", "off").lower() == "on"
+# Weekly long video: back on (Dec 2026), YouTube only - Facebook/Instagram/TikTok skip it
+# (see .github/workflows/daily-video.yml). Set LONG_VIDEO=off to pause it again.
+LONG_VIDEO = os.environ.get("LONG_VIDEO", "on").lower() == "on"
 # 12:00 slot: a story on these weekdays (Mon=0 ... Sun=6) when one is ready; other days recall/quiz.
 STORY_DAYS = {1, 3, 6}      # Tue, Thu, Sun
 from scripts.captions import word_meta, quiz_meta, long_meta, review_meta, story_meta, listen_meta
@@ -55,7 +55,7 @@ def plan():
         if len(batch) >= 3:          # queue ran dry: still finish the cycle with what we have
             return "long", batch
         return None, "Queue is empty: add words to words/queue.json"
-    return "long", batch[:BATCH]
+    return "long", batch[-BATCH:]     # the newest 5 (older ones from the paused weeks are skipped)
 
 def public_words(now=None):
     """Words already public (in the order they were posted). A word scheduled for later today is left out."""
