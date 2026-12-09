@@ -476,6 +476,16 @@
    ],
    "style": "quiz",
    "fb_mode": "live"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "RHBvIdCydzc",
+   "facebook_id": "1867833124226462",
+   "instagram_id": "",
+   "publish_at": "2026-12-10T18:00:00+07:00",
+   "made_at": "2026-12-09T19:44:07+00:00",
+   "word": "vivid",
+   "fb_mode": "scheduled"
   }
  ]
 }
