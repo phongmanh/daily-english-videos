@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily English · Đoán từ mỗi ngày</title>
+<meta name="description" content="Mỗi ngày một câu đố từ vựng tiếng Anh. Đoán từ hôm qua trong 6 lượt.">
+<meta property="og:title" content="Daily English · Đoán từ mỗi ngày">
+<meta property="og:description" content="Mỗi ngày một câu đố từ vựng tiếng Anh. Bạn đoán được trong mấy lượt?">
+<style>
+  :root {
+    --paper: #f4ecde; --card: #fffcf5; --ink: #22202c; --soft: #605c6c;
+    --accent: #ba4e2e; --tint: #f8d6de;
+    --green: #4f9a6a; --yellow: #d9a93a; --gray: #8f8a99; --line: #d9cfbd;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  body { background-image: radial-gradient(#00000012 1px, transparent 1px); background-size: 22px 22px; }
+  main { max-width: 480px; margin: 0 auto; padding: 16px 16px 24px; min-height: 100vh; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .02em; }
+  .logo b { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+    background: #23463a; color: #fff6dc; font: 700 15px Georgia, serif; }
+  .num { color: var(--soft); font-weight: 600; font-size: 14px; }
+  .iconbtn { border: 2px solid var(--ink); background: var(--card); border-radius: 10px; width: 38px; height: 38px;
+    font-size: 18px; cursor: pointer; box-shadow: 2px 2px 0 var(--ink); }
+  .card { background: var(--card); border: 3px solid var(--ink); border-radius: 18px;
+    box-shadow: 5px 5px 0 var(--ink); padding: 14px 16px; margin: 14px 0 0; }
+  .vi { font-size: 22px; font-weight: 800; line-height: 1.25; }
+  .meta { color: var(--soft); font-size: 14px; margin-top: 2px; }
+  .clues { list-style: none; padding: 0; margin: 10px 0 0; }
+  .clues li { border-top: 2px dashed var(--line); padding: 8px 0 2px; font-size: 15px; animation: pop .35s ease; }
+  .clues li span { display: inline-block; min-width: 26px; font-weight: 700; color: var(--accent); }
+  .clues .locked { color: var(--soft); opacity: .7; animation: none; }
+  @keyframes pop { from { transform: translateY(-4px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .grid { display: grid; gap: 6px; margin: 16px auto 0; }
+  .row { display: grid; gap: 6px; }
+  .tile { width: var(--ts); height: var(--ts); border: 2px solid var(--line); border-radius: 8px; background: var(--card);
+    display: grid; place-items: center; font: 800 calc(var(--ts) * .5) system-ui, sans-serif; text-transform: uppercase; }
+  .tile.typed { border-color: var(--ink); }
+  .tile.g { background: var(--green); border-color: var(--green); color: #fff; }
+  .tile.y { background: var(--yellow); border-color: var(--yellow); color: #fff; }
+  .tile.x { background: var(--gray); border-color: var(--gray); color: #fff; }
+  .tile.hint { color: var(--accent); }
+  .row.shake { animation: shake .35s; }
+  @keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+  .msg { text-align: center; min-height: 24px; margin-top: 10px; font-weight: 600; color: var(--accent); }
+  .kb { margin-top: auto; padding-top: 12px; display: grid; gap: 6px; user-select: none; }
+  .kr { display: flex; gap: 5px; justify-content: center; }
+  .key { flex: 1; max-width: 42px; height: 52px; border: 0; border-radius: 8px; background: #e6dccb; color: var(--ink);
+    font: 700 15px system-ui, sans-serif; text-transform: uppercase; cursor: pointer; touch-action: manipulation; }
+  .key.wide { max-width: 66px; flex: 1.5; font-size: 12px; }
+  .key.g { background: var(--green); color: #fff; } .key.y { background: var(--yellow); color: #fff; } .key.x { background: var(--gray); color: #fff; }
+  .end { display: none; }
+  .end.show { display: block; animation: pop .4s ease; }
+  .word { font: 800 34px Georgia, serif; letter-spacing: .01em; }
+  .ipa { color: var(--soft); }
+  .btn { display: inline-flex; align-items: center; gap: 6px; border: 3px solid var(--ink); border-radius: 12px; background: var(--card);
+    font: 700 15px system-ui, sans-serif; padding: 10px 14px; cursor: pointer; box-shadow: 3px 3px 0 var(--ink); color: var(--ink); text-decoration: none; }
+  .btn.main { background: var(--ink); color: #fffcf5; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; margin-top: 12px; }
+  .stats b { display: block; font-size: 24px; }
+  .stats small { color: var(--soft); font-size: 12px; }
+  .next { color: var(--soft); font-size: 14px; margin-top: 10px; }
+  dialog { border: 3px solid var(--ink); border-radius: 18px; background: var(--card); max-width: 420px; padding: 18px 20px; box-shadow: 6px 6px 0 var(--ink); }
+  dialog::backdrop { background: #22202c66; }
+  .ex { display: inline-flex; gap: 4px; }
+  .ex i { width: 22px; height: 22px; border-radius: 5px; display: grid; place-items: center; font: 800 12px system-ui; color: #fff; font-style: normal; }
+  .loading { text-align: center; color: var(--soft); margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo"><b>Aa</b><div>DAILY ENGLISH<div class="num" id="num">Đoán từ mỗi ngày</div></div></div>
+    <button class="iconbtn" id="helpBtn" aria-label="Cách chơi">?</button>
+  </header>
+
+  <div id="loading" class="loading">Đang tải câu đố…</div>
+
+  <section id="game" hidden>
+    <div class="card">
+      <div class="meta" id="pos"></div>
+      <div class="vi" id="viText"></div>
+      <ul class="clues" id="clues"></ul>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="msg" id="msg"></div>
+
+    <div class="card end" id="end">
+      <div class="meta" id="endTitle"></div>
+      <div class="word" id="endWord"></div>
+      <div class="ipa" id="endIpa"></div>
+      <p id="endMeaning" style="margin:8px 0 4px"></p>
+      <p id="endExample" style="margin:0;font-style:italic"></p>
+      <p id="endTip" class="meta"></p>
+      <div class="btns">
+        <button class="btn" id="speakBtn">🔊 Nghe</button>
+        <button class="btn main" id="shareBtn">Chia sẻ kết quả</button>
+        <a class="btn" href="https://www.youtube.com/@DailyEnglish-mn/shorts" target="_blank" rel="noopener">▶ Từ mới hôm nay</a>
+      </div>
+      <p class="meta" style="margin-top:12px">Bây giờ hãy nói to từ này 3 lần. Đọc thành tiếng giúp nhớ lâu hơn.</p>
+      <div class="stats">
+        <div><b id="sPlayed">0</b><small>Đã chơi</small></div>
+        <div><b id="sWin">0%</b><small>Thắng</small></div>
+        <div><b id="sStreak">0</b><small>🔥 Chuỗi</small></div>
+        <div><b id="sMax">0</b><small>Kỷ lục</small></div>
+      </div>
+      <div class="next" id="next"></div>
+    </div>
+
+    <div class="kb" id="kb"></div>
+  </section>
+</main>
+
+<dialog id="help">
+  <h3 style="margin-top:0">Cách chơi</h3>
+  <p>Đoán <b>từ tiếng Anh</b> của hôm qua (từ trong video Daily English) trong <b>6 lượt</b>.</p>
+  <p>Gợi ý đầu tiên là nghĩa tiếng Việt. Mỗi lần đoán sai, bạn được thêm một gợi ý mới.</p>
+  <p>Màu ô sau mỗi lần đoán:</p>
+  <p><span class="ex"><i style="background:var(--green)">A</i></span> đúng chữ, đúng chỗ<br>
+     <span class="ex"><i style="background:var(--yellow)">A</i></span> có chữ này, sai chỗ<br>
+     <span class="ex"><i style="background:var(--gray)">A</i></span> không có chữ này</p>
+  <p>Mỗi ngày một câu đố mới lúc 0:00 (giờ Việt Nam). Chơi mỗi ngày để giữ chuỗi 🔥.</p>
+  <button class="btn main" onclick="document.getElementById('help').close()">Chơi thôi!</button>
+</dialog>
+
+<script>
+(() => {
+  // ---- settings ----
+  const REPO = 'https://raw.githubusercontent.com/phongmanh/daily-english-videos/master/';
+  const LAUNCH = '2026-12-10';           // puzzle #1
+  const TRIES = 6;
+  const GOATCOUNTER = '';                // e.g. 'dailyenglish' -> counts plays at dailyenglish.goatcounter.com (empty = off)
+  const PAGE_URL = location.origin + location.pathname;
+
+  // ---- small helpers ----
+  const $ = id => document.getElementById(id);
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('de.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem('de.' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+  const vnDate = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Ho_Chi_Minh' }).format(d); // YYYY-MM-DD
+  const dayNum = s => Math.round(Date.parse(s + 'T00:00:00Z') / 864e5);
+  const addDays = (s, n) => new Date((dayNum(s) + n) * 864e5).toISOString().slice(0, 10);
+  const POS_VI = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ' };
+
+  function track(name) {
+    if (!GOATCOUNTER) return;
+    const send = () => window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: name, title: name, event: true });
+    if (window.goatcounter && window.goatcounter.count) send(); else window.addEventListener('load', () => setTimeout(send, 500));
+  }
+  if (GOATCOUNTER) {
+    const s = document.createElement('script');
+    s.async = true; s.src = '//gc.zgo.at/count.js';
+    s.dataset.goatcounter = 'https://' + GOATCOUNTER + '.goatcounter.com/count';
+    document.head.appendChild(s);
+  }
+
+  // ---- load today's puzzle ----
+  const params = new URLSearchParams(location.search);
+  const today = params.get('d') || vnDate();
+  const puzzleNo = dayNum(today) - dayNum(LAUNCH) + 1;
+
+  async function load() {
+    const pub = await (await fetch(REPO + 'state/published.json', { cache: 'no-cache' })).json();
+    const words = pub.published
+      .filter(e => e.kind === 'word' && e.word && e.publish_at)
+      .map(e => ({ word: e.word, date: e.publish_at.slice(0, 10) }))
+      .sort((a, b) => a.date < b.date ? -1 : 1);
+    // the puzzle is the newest word that went out BEFORE today (normally yesterday's word)
+    const past = words.filter(w => w.date < today);
+    const pick = past[past.length - 1];
+    if (!pick) throw new Error('no word');
+    const w = await (await fetch(REPO + 'words/' + pick.word + '.json', { cache: 'no-cache' })).json();
+    return w;
+  }
+
+  // ---- game ----
+  let W, answer, L, guesses = [], cur = '', done = false, won = false;
+
+  function blankExample(w) {
+    const forms = [...new Set([...(w.forms || []), w.word])].sort((a, b) => b.length - a.length);
+    let ex = w.example || '';
+    for (const f of forms) ex = ex.replace(new RegExp('\\b' + f + '\\b', 'ig'), '_____');
+    return ex;
+  }
+  function clues() {
+    return [
+      ['📝', 'Câu ví dụ: “' + blankExample(W) + '”'],
+      ['🇬🇧', 'Nghĩa tiếng Anh: ' + (W.meaning || '')],
+      ['🔊', 'Phát âm: ' + (W.ipa || '') + (W.like ? '  ·  đọc giống “' + W.like.map(p => { const s = String(p[0]).replace(/^-+/, ''); return p[1] ? s.toUpperCase() : s.toLowerCase(); }).join('-') + '”' : '')],
+      ['🔤', 'Chữ cái đầu: ' + answer[0].toUpperCase()],
+      ['🔚', 'Chữ cái cuối: ' + answer[L - 1].toUpperCase()],
+    ];
+  }
+
+  function score(g) {
+    const res = Array(L).fill('x'), left = {};
+    for (let i = 0; i < L; i++) { if (g[i] === answer[i]) res[i] = 'g'; else left[answer[i]] = (left[answer[i]] || 0) + 1; }
+    for (let i = 0; i < L; i++) if (res[i] !== 'g' && left[g[i]]) { res[i] = 'y'; left[g[i]]--; }
+    return res;
+  }
+
+  function render() {
+    // clues: one more after each wrong guess
+    const shown = done ? 5 : Math.min(guesses.length, 5);
+    const cs = clues();
+    // only rebuild the clue list when a new clue opens, so old clues don't fade in again on every key
+    if (render.shown !== shown) $('clues').innerHTML = cs.map((c, i) => i < shown
+      ? `<li><span>${c[0]}</span>${esc(c[1])}</li>`
+      : (i === shown ? `<li class="locked"><span>🔒</span>Gợi ý tiếp theo mở sau lượt đoán sai</li>` : '')).join('');
+    render.shown = shown;
+
+    const ts = Math.min(56, Math.floor((Math.min(window.innerWidth, 480) - 32 - (L - 1) * 6) / L));
+    const grid = $('grid'); grid.style.setProperty('--ts', ts + 'px');
+    let html = '';
+    for (let r = 0; r < TRIES; r++) {
+      html += `<div class="row" id="r${r}" style="grid-template-columns:repeat(${L},${ts}px)">`;
+      for (let i = 0; i < L; i++) {
+        let ch = '', cls = 'tile';
+        if (r < guesses.length) { ch = guesses[r][i]; cls += ' ' + score(guesses[r])[i]; }
+        else if (r === guesses.length && !done) {
+          ch = cur[i] || '';
+          if (ch) cls += ' typed';
+          else if ((guesses.length >= 4 && i === 0) || (guesses.length >= 5 && i === L - 1)) { ch = answer[i]; cls += ' hint'; }
+        }
+        html += `<div class="${cls}">${esc(ch)}</div>`;
+      }
+      html += '</div>';
+    }
+    grid.innerHTML = html;
+
+    // keyboard colours
+    const best = {};
+    guesses.forEach(g => score(g).forEach((s, i) => {
+      const k = g[i], rank = { g: 3, y: 2, x: 1 };
+      if (!best[k] || rank[s] > rank[best[k]]) best[k] = s;
+    }));
+    document.querySelectorAll('.key[data-k]').forEach(b => { b.className = 'key' + (b.dataset.k.length > 1 ? ' wide' : '') + (best[b.dataset.k] ? ' ' + best[b.dataset.k] : ''); });
+
+    if (done) showEnd();
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+  function flash(t) { $('msg').textContent = t; clearTimeout(flash.t); flash.t = setTimeout(() => $('msg').textContent = '', 1800); }
+
+  function press(k) {
+    if (done) return;
+    if (k === 'enter') return submit();
+    if (k === 'back') { cur = cur.slice(0, -1); return render(); }
+    if (/^[a-z]$/.test(k) && cur.length < L) { cur += k; render(); }
+  }
+
+  function submit() {
+    if (cur.length < L) {
+      const r = $('r' + guesses.length); r.classList.remove('shake'); void r.offsetWidth; r.classList.add('shake');
+      return flash('Cần đủ ' + L + ' chữ cái');
+    }
+    if (guesses.length === 0) track('start');
+    guesses.push(cur); cur = '';
+    if (guesses[guesses.length - 1] === answer) { done = true; won = true; }
+    else if (guesses.length >= TRIES) { done = true; }
+    else flash(['Chưa đúng, xem gợi ý mới nhé!', 'Gần rồi! Thêm một gợi ý.', 'Cố lên!'][Math.min(guesses.length - 1, 2)]);
+    if (done) finish();
+    save(); render();
+  }
+
+  function finish() {
+    const st = store.get('stats', { played: 0, wins: 0, streak: 0, max: 0, last: null, lastWin: null });
+    if (st.last !== today) {
+      st.played++;
+      if (won) { st.wins++; st.streak = st.lastWin === addDays(today, -1) ? st.streak + 1 : 1; st.lastWin = today; st.max = Math.max(st.max, st.streak); }
+      else st.streak = 0;
+      st.last = today;
+      store.set('stats', st);
+    }
+    track(won ? 'win-' + guesses.length : 'lose');
+    flash(won ? ['Thiên tài! 🤯', 'Xuất sắc! 🎉', 'Tuyệt vời! ✨', 'Giỏi lắm! 👏', 'Tốt lắm! 👍', 'Phù, kịp rồi! 😅'][guesses.length - 1] : 'Lần sau nhé! Từ hôm nay là:');
+    if (won) speak();
+  }
+
+  function save() { store.set('game.' + today, { guesses, done, won }); }
+
+  function showEnd() {
+    const st = store.get('stats', { played: 0, wins: 0, streak: 0, max: 0 });
+    $('end').classList.add('show');
+    $('endTitle').textContent = won ? `Bạn đoán đúng sau ${guesses.length}/${TRIES} lượt` : 'Đáp án là';
+    $('endWord').textContent = W.word;
+    $('endIpa').textContent = (W.ipa || '') + '  ·  ' + (POS_VI[W.pos] || W.pos || '') + '  ·  ' + (W.vi || '');
+    $('endMeaning').textContent = W.meaning || '';
+    $('endExample').textContent = W.example || '';
+    $('endTip').textContent = W.vn_tip || W.tip || '';
+    $('sPlayed').textContent = st.played; $('sWin').textContent = (st.played ? Math.round(100 * st.wins / st.played) : 0) + '%';
+    $('sStreak').textContent = st.streak; $('sMax').textContent = st.max;
+    $('kb').style.display = 'none';
+    tick();
+  }
+
+  function tick() {
+    const now = new Date(), vn = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Ho_Chi_Minh' }));
+    const left = 86400 - (vn.getHours() * 3600 + vn.getMinutes() * 60 + vn.getSeconds());
+    const h = Math.floor(left / 3600), m = Math.floor(left % 3600 / 60);
+    $('next').textContent = `Câu đố mới sau ${h} giờ ${m} phút.`;
+    clearTimeout(tick.t); tick.t = setTimeout(tick, 30000);
+  }
+
+  function speak() {
+    try {
+      const u = new SpeechSynthesisUtterance(W.word + '. ' + (W.example || ''));
+      u.lang = 'en-US'; u.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+
+  async function share() {
+    const st = store.get('stats', { streak: 0 });
+    const rows = guesses.map(g => score(g).map(s => ({ g: '🟩', y: '🟨', x: '⬜' }[s])).join('')).join('\n');
+    const text = `Daily English #${puzzleNo} ${won ? guesses.length : 'X'}/${TRIES}` + (st.streak > 1 ? `  🔥${st.streak}` : '') + `\n${rows}\n${PAGE_URL}`;
+    track('share');
+    try { if (navigator.share) { await navigator.share({ text }); return; } } catch (e) { return; }
+    try { await navigator.clipboard.writeText(text); flash('Đã chép kết quả, dán vào Zalo hoặc Facebook nhé!'); }
+    catch (e) { prompt('Chép kết quả:', text); }
+  }
+
+  function buildKeyboard() {
+    const rows = ['qwertyuiop', 'asdfghjkl', ['enter', ...'zxcvbnm', 'back']];
+    $('kb').innerHTML = rows.map(r => `<div class="kr">${[...r].map(k =>
+      `<button class="key${k.length > 1 ? ' wide' : ''}" data-k="${k}">${k === 'enter' ? 'ĐOÁN' : k === 'back' ? '⌫' : k}</button>`).join('')}</div>`).join('');
+    $('kb').addEventListener('click', e => { const b = e.target.closest('.key'); if (b) press(b.dataset.k); });
+    document.addEventListener('keydown', e => {
+      if (e.ctrlKey || e.metaKey || e.altKey || $('help').open) return;
+      const k = e.key === 'Enter' ? 'enter' : e.key === 'Backspace' ? 'back' : e.key.toLowerCase();
+      press(k);
+    });
+  }
+
+  $('helpBtn').onclick = () => $('help').showModal();
+  $('speakBtn').onclick = speak;
+  $('shareBtn').onclick = share;
+  window.addEventListener('resize', () => W && render());
+
+  load().then(w => {
+    W = w; answer = w.word.toLowerCase().replace(/[^a-z]/g, ''); L = answer.length;
+    if (W.accent) document.documentElement.style.setProperty('--accent', `rgb(${W.accent.join(',')})`);
+    $('num').textContent = puzzleNo > 0 ? 'Câu đố #' + puzzleNo : 'Đoán từ mỗi ngày';
+    $('pos').textContent = `${L} chữ cái · ${POS_VI[W.pos] || W.pos || ''}`;
+    $('viText').textContent = W.vi || '';
+    const saved = store.get('game.' + today, null);
+    if (saved) { guesses = saved.guesses || []; done = !!saved.done; won = !!saved.won; }
+    // came back the day after playing? (the Phase 0 gate metric)
+    const st = store.get('stats', {});
+    if (st.last && st.last === addDays(today, -1)) track('return-next-day');
+    track('open');
+    $('loading').hidden = true; $('game').hidden = false;
+    buildKeyboard(); render();
+    if (!store.get('seenHelp', false)) { store.set('seenHelp', true); $('help').showModal(); }
+  }).catch(() => { $('loading').textContent = 'Không tải được câu đố. Hãy thử lại sau nhé.'; });
+})();
+</script>
+</body>
+</html>
