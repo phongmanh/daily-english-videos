@@ -307,7 +307,16 @@
     clearTimeout(tick.t); tick.t = setTimeout(tick, 30000);
   }
 
+  // the same voice as the videos (docs/play/audio/<word>.mp3, made by scripts/puzzle_audio.py);
+  // falls back to the phone's own voice if the clip is missing
   function speak() {
+    let fell = false;
+    const fallback = () => { if (!fell) { fell = true; phoneVoice(); } };
+    const a = new Audio('audio/' + encodeURIComponent(W.word) + '.mp3');
+    a.onerror = fallback;
+    a.play().catch(e => { if (e && e.name !== 'NotAllowedError') fallback(); });
+  }
+  function phoneVoice() {
     try {
       const u = new SpeechSynthesisUtterance(W.word + '. ' + (W.example || ''));
       u.lang = 'en-US'; u.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(u);

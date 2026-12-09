@@ -203,6 +203,8 @@ jobs:
           [ -f state/pending_instagram.json ] && git add state/pending_instagram.json
           [ -f state/pending_facebook.json ] && git add state/pending_facebook.json
           for f in docs/tiktok.json state/tiktok_token.enc; do [ -f "$f" ] && git add "$f"; done
+          # voice clips for the web puzzle (docs/play), same Kokoro voice; never blocks the post
+          python scripts/puzzle_audio.py && git add docs/play/audio || echo "::warning::puzzle audio not made"
           git commit -m "Posted $KIND: $LABEL (public $PUBLISH_AT)"
           git pull --rebase --quiet && git push
 
