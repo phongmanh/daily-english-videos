@@ -38,6 +38,13 @@
    "slot": "2026-12-09T07:00:00+07:00",
    "facebook_id": "122109625275563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "shine",
+   "slot": "2026-12-10T07:00:00+07:00",
+   "facebook_id": "122110224729563932",
+   "state": "SCHEDULED",
+   "word": "sparkle"
   }
  ]
 }
