@@ -9,6 +9,7 @@ YouTube gets title + body (+ #shorts for Shorts). Facebook/Instagram get the bod
 BRAND = "Daily English"
 CTA = "🔁 Listen, repeat out loud, and write your own sentence in the comments!"
 SCHEDULE = "📅 New word every day at 6 PM, review at 12 PM · Từ mới lúc 18:00, ôn tập lúc 12:00"
+PLAY = "🧩 Đố bạn đoán được từ hôm qua! Daily word puzzle: https://phongmanh.github.io/daily-english-videos/play/"
 HASHTAGS = "#DailyEnglish #LearnEnglish #EnglishVocabulary #EnglishPronunciation #HocTiengAnh #TuVungTiengAnh"
 TAGS = ["daily english", "learn english", "english vocabulary", "english pronunciation",
         "học tiếng anh", "từ vựng tiếng anh", "phát âm tiếng anh"]
@@ -24,7 +25,7 @@ def _fit(title, limit=100):
 
 def _body(lines, shorts):
     tags = HASHTAGS + (" #shorts" if shorts else "")
-    return "\n".join(lines + ["", CTA, SCHEDULE, "", tags])
+    return "\n".join(lines + ["", PLAY, CTA, SCHEDULE, "", tags])
 
 def word_meta(wd):
     w = wd["word"]
