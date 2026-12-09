@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-08 20:25",
+ "collected_at": "2026-12-09 22:04",
  "days": 90,
  "youtube": {
   "channel": {
    "subscribers": 3,
-   "views": 1696
+   "views": 1975
   },
   "videos": [
    {
@@ -373,7 +373,7 @@
     "label": "14 words (serene … picnic)",
     "title": "youtu.be/vagTthVA9Ik",
     "published": "2026-12-03T11:07:00+07:00",
-    "views": 29,
+    "views": 30,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -388,7 +388,7 @@
     "label": "after-work",
     "title": "youtu.be/vXgV2Cmw81Q",
     "published": "2026-12-03T12:00:00+07:00",
-    "views": 41,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -403,7 +403,7 @@
     "label": "wander",
     "title": "youtu.be/IQ0zyXogMIk",
     "published": "2026-12-03T18:00:00+07:00",
-    "views": 56,
+    "views": 54,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -418,11 +418,11 @@
     "label": "linger, stroll",
     "title": "youtu.be/1BXiaxumps4",
     "published": "2026-12-04T12:00:00+07:00",
-    "views": 47,
+    "views": 43,
     "likes": 2,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 3,
+    "watch_minutes": 2,
     "avg_view_seconds": 24,
     "avg_view_percent": 72.3,
     "subs_gained": 0
@@ -448,7 +448,7 @@
     "label": "wander, picnic, gentle, sip, linger",
     "title": "youtu.be/X2fPn_bbRpU",
     "published": "2026-12-05T12:00:00+07:00",
-    "views": 71,
+    "views": 69,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -463,13 +463,13 @@
     "label": "meadow",
     "title": "youtu.be/14759jLiJmI",
     "published": "2026-12-05T18:00:00+07:00",
-    "views": 56,
+    "views": 68,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "watch_minutes": 2,
-    "avg_view_seconds": 9,
-    "avg_view_percent": 38.0,
+    "avg_view_seconds": 8,
+    "avg_view_percent": 34.5,
     "subs_gained": 0
    },
    {
@@ -478,24 +478,47 @@
     "label": "slow-afternoon",
     "title": "youtu.be/i15DlYimOBo",
     "published": "2026-12-06T12:00:00+07:00",
-    "views": 14,
+    "views": 43,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 0,
-    "avg_view_seconds": 8,
-    "avg_view_percent": 22.8,
+    "watch_minutes": 1,
+    "avg_view_seconds": 7,
+    "avg_view_percent": 20.6,
+    "subs_gained": 0
+   },
+   {
+    "id": "Fgd5FmqDkek",
+    "kind": "word",
+    "label": "fluffy",
+    "title": "youtu.be/Fgd5FmqDkek",
+    "published": "2026-12-06T18:00:00+07:00",
+    "views": 222,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 9,
+    "avg_view_seconds": 9,
+    "avg_view_percent": 36.6,
+    "subs_gained": 0
+   },
+   {
+    "id": "l6mkmoK5kxY",
+    "kind": "review-quiz",
+    "label": "picnic, fluffy, bloom, soothing, linger",
+    "title": "youtu.be/l6mkmoK5kxY",
+    "published": "2026-12-07T12:00:00+07:00",
+    "views": 21,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 1,
+    "avg_view_seconds": 10,
+    "avg_view_percent": 31.1,
     "subs_gained": 0
    }
   ],
   "daily": [
-   {
-    "day": "2026-09-09",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
    {
     "day": "2026-09-10",
     "views": 0,
@@ -1093,8 +1116,8 @@
    },
    {
     "day": "2026-12-04",
-    "views": 128,
-    "estimatedMinutesWatched": 7,
+    "views": 121,
+    "estimatedMinutesWatched": 6,
     "subscribersGained": 0,
     "subscribersLost": 0
    },
@@ -1104,14 +1127,21 @@
     "estimatedMinutesWatched": 9,
     "subscribersGained": 0,
     "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-06",
+    "views": 286,
+    "estimatedMinutesWatched": 12,
+    "subscribersGained": 0,
+    "subscribersLost": 0
    }
   ],
   "traffic_sources": {
-   "SHORTS": 1481,
-   "YT_SEARCH": 105,
-   "SUBSCRIBER": 36,
-   "YT_OTHER_PAGE": 28,
-   "YT_CHANNEL": 18,
+   "SHORTS": 1755,
+   "YT_SEARCH": 116,
+   "SUBSCRIBER": 35,
+   "YT_OTHER_PAGE": 25,
+   "YT_CHANNEL": 17,
    "RELATED_VIDEO": 12,
    "NOTIFICATION": 6,
    "PLAYLIST": 2,
@@ -1121,14 +1151,15 @@
    "VN": 583,
    "IN": 54,
    "GB": 0,
-   "IQ": 0
+   "IQ": 0,
+   "US": 0
   }
  },
  "facebook": {
   "page": {
    "name": "Daily English",
-   "followers": 365,
-   "likes": 365
+   "followers": 366,
+   "likes": 366
   },
   "videos": [
    {
@@ -3578,13 +3609,13 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 2553,
+     "post_video_avg_time_watched": 2548,
      "post_video_social_actions": {
       "SHARE": 1
      },
-     "post_video_view_time": 727860,
-     "blue_reels_play_count": 285,
-     "fb_reels_total_plays": 314,
+     "post_video_view_time": 728745,
+     "blue_reels_play_count": 286,
+     "fb_reels_total_plays": 315,
      "fb_reels_replay_count": 29,
      "post_video_retention_graph": {
       "0": 1,
@@ -3757,14 +3788,14 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 6
      },
-     "post_video_avg_time_watched": 3312,
+     "post_video_avg_time_watched": 3308,
      "post_video_social_actions": {
       "SHARE": 1
      },
-     "post_video_view_time": 847946,
-     "blue_reels_play_count": 256,
-     "fb_reels_total_plays": 295,
-     "fb_reels_replay_count": 39,
+     "post_video_view_time": 853640,
+     "blue_reels_play_count": 258,
+     "fb_reels_total_plays": 298,
+     "fb_reels_replay_count": 40,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
@@ -3867,46 +3898,46 @@
     "url": "/reel/2333496950828009/",
     "insights": {
      "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 2
+      "REACTION_LIKE": 4
      },
-     "post_video_avg_time_watched": 2505,
+     "post_video_avg_time_watched": 3421,
      "post_video_social_actions": {},
-     "post_video_view_time": 200452,
-     "blue_reels_play_count": 128,
-     "fb_reels_total_plays": 139,
-     "fb_reels_replay_count": 11,
+     "post_video_view_time": 780057,
+     "blue_reels_play_count": 228,
+     "fb_reels_total_plays": 254,
+     "fb_reels_replay_count": 26,
      "post_video_retention_graph": {
-      "0": 0.9167,
-      "1": 0.9167,
-      "2": 0.9167,
-      "3": 0.9167,
-      "4": 0.75,
-      "5": 0.75,
-      "6": 0.6667,
-      "7": 0.5833,
-      "8": 0.5833,
-      "9": 0.5,
-      "10": 0.25,
-      "11": 0.1667,
-      "12": 0.1667,
-      "13": 0.1667,
-      "14": 0.1667,
-      "15": 0.1667,
-      "16": 0.1667,
-      "17": 0.1667,
-      "18": 0.1667,
-      "19": 0.1667,
-      "20": 0.1667,
-      "21": 0.1667,
-      "22": 0.1667,
-      "23": 0.1667,
-      "24": 0.1667,
-      "25": 0.1667,
-      "26": 0.1667,
-      "27": 0.1667,
-      "28": 0.1667
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.8222,
+      "5": 0.7556,
+      "6": 0.6222,
+      "7": 0.5778,
+      "8": 0.5556,
+      "9": 0.4444,
+      "10": 0.3556,
+      "11": 0.2889,
+      "12": 0.2889,
+      "13": 0.2889,
+      "14": 0.2667,
+      "15": 0.2444,
+      "16": 0.2222,
+      "17": 0.2222,
+      "18": 0.2222,
+      "19": 0.2222,
+      "20": 0.2222,
+      "21": 0.2,
+      "22": 0.2,
+      "23": 0.2,
+      "24": 0.2,
+      "25": 0.2,
+      "26": 0.2,
+      "27": 0.2,
+      "28": 0.1111
      },
-     "post_video_followers": 0
+     "post_video_followers": 1
     }
    },
    {
@@ -3922,54 +3953,54 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 6
      },
-     "post_video_avg_time_watched": 3371,
+     "post_video_avg_time_watched": 3765,
      "post_video_social_actions": {},
-     "post_video_view_time": 802344,
-     "blue_reels_play_count": 238,
-     "fb_reels_total_plays": 258,
-     "fb_reels_replay_count": 20,
+     "post_video_view_time": 948932,
+     "blue_reels_play_count": 252,
+     "fb_reels_total_plays": 280,
+     "fb_reels_replay_count": 28,
      "post_video_retention_graph": {
-      "0": 0.9756,
-      "1": 0.9756,
-      "2": 0.9756,
-      "3": 0.9756,
-      "4": 0.7317,
-      "5": 0.5854,
-      "6": 0.5122,
-      "7": 0.4878,
-      "8": 0.439,
-      "9": 0.439,
-      "10": 0.4146,
-      "11": 0.3659,
-      "12": 0.3415,
-      "13": 0.3171,
-      "14": 0.2927,
-      "15": 0.2683,
-      "16": 0.2683,
-      "17": 0.2439,
-      "18": 0.2439,
-      "19": 0.2195,
-      "20": 0.2195,
-      "21": 0.2195,
-      "22": 0.2195,
-      "23": 0.2195,
-      "24": 0.2195,
-      "25": 0.2195,
-      "26": 0.1707,
-      "27": 0.1707,
-      "28": 0.1707,
-      "29": 0.1707,
-      "30": 0.1707,
-      "31": 0.1707,
-      "32": 0.1707,
-      "33": 0.1707,
-      "34": 0.1463,
-      "35": 0.1463,
-      "36": 0.1463,
-      "37": 0.1463,
-      "38": 0.1463,
-      "39": 0.122,
-      "40": 0.122
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.7556,
+      "5": 0.6222,
+      "6": 0.4889,
+      "7": 0.4667,
+      "8": 0.4222,
+      "9": 0.4222,
+      "10": 0.4,
+      "11": 0.3556,
+      "12": 0.3333,
+      "13": 0.3111,
+      "14": 0.2889,
+      "15": 0.2667,
+      "16": 0.2667,
+      "17": 0.2444,
+      "18": 0.2444,
+      "19": 0.2222,
+      "20": 0.2222,
+      "21": 0.2222,
+      "22": 0.2222,
+      "23": 0.2222,
+      "24": 0.2222,
+      "25": 0.2222,
+      "26": 0.1778,
+      "27": 0.1778,
+      "28": 0.1778,
+      "29": 0.1778,
+      "30": 0.1778,
+      "31": 0.1778,
+      "32": 0.1778,
+      "33": 0.1778,
+      "34": 0.1556,
+      "35": 0.1556,
+      "36": 0.1556,
+      "37": 0.1556,
+      "38": 0.1556,
+      "39": 0.1333,
+      "40": 0.1333
      },
      "post_video_followers": 4
     }
@@ -4091,368 +4122,537 @@
      "total_video_stories_by_action_type": {},
      "total_video_reactions_by_type_total": {}
     }
+   },
+   {
+    "id": "1454533953508803",
+    "kind": "review-quiz",
+    "label": "bloom, gentle, fluffy, snuggle, drizzle",
+    "fb_mode": "live",
+    "title": "🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?\n🧠 Quick Qui",
+    "published": "2026-12-09T04:48:12+0000",
+    "length_s": 32.266,
+    "url": "/reel/1454533953508803/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 4
+     },
+     "post_video_avg_time_watched": 2550,
+     "post_video_social_actions": {},
+     "post_video_view_time": 530454,
+     "blue_reels_play_count": 208,
+     "fb_reels_total_plays": 226,
+     "fb_reels_replay_count": 18,
+     "post_video_retention_graph": {
+      "0": 0.9565,
+      "1": 0.9565,
+      "2": 0.9565,
+      "3": 0.9565,
+      "4": 0.913,
+      "5": 0.8261,
+      "6": 0.7391,
+      "7": 0.6087,
+      "8": 0.5652,
+      "9": 0.5217,
+      "10": 0.4783,
+      "11": 0.4348,
+      "12": 0.4348,
+      "13": 0.4348,
+      "14": 0.4348,
+      "15": 0.4348,
+      "16": 0.3913,
+      "17": 0.3913,
+      "18": 0.3913,
+      "19": 0.3913,
+      "20": 0.3478,
+      "21": 0.3478,
+      "22": 0.3043,
+      "23": 0.3043,
+      "24": 0.3043,
+      "25": 0.3043,
+      "26": 0.3043,
+      "27": 0.2609,
+      "28": 0.2609,
+      "29": 0.2609,
+      "30": 0.2609,
+      "31": 0.2609,
+      "32": 0.2609,
+      "33": 0.2174,
+      "34": 0.2174,
+      "35": 0.087,
+      "36": 0.0435
+     },
+     "post_video_followers": 0
+    }
+   },
+   {
+    "id": "2339469900180554",
+    "kind": "manual",
+    "label": "",
+    "fb_mode": "by hand",
+    "title": "",
+    "published": "2026-12-09T04:58:51+0000",
+    "length_s": 32.266,
+    "url": "/122103849021563932/videos/2339469900180554",
+    "insights": {
+     "total_video_views": 0,
+     "total_video_views_autoplayed": 0,
+     "total_video_views_clicked_to_play": 0,
+     "total_video_views_organic": 0,
+     "total_video_views_paid": 0,
+     "total_video_views_sound_on": 0,
+     "total_video_views_by_distribution_type": {},
+     "total_video_view_time_by_distribution_type": {},
+     "total_video_view_time_by_country_id": {},
+     "total_video_view_time_by_region_id": {},
+     "total_video_view_time_by_age_bucket_and_gender": {},
+     "total_video_play_count": 0,
+     "total_video_complete_views": 0,
+     "total_video_complete_views_unique": 0,
+     "total_video_complete_views_auto_played": 0,
+     "total_video_complete_views_clicked_to_play": 0,
+     "total_video_complete_views_organic": 0,
+     "total_video_complete_views_organic_unique": 0,
+     "total_video_complete_views_paid": 0,
+     "total_video_complete_views_paid_unique": 0,
+     "video_asset_60s_video_view_total_count_by_is_monetizable": {},
+     "total_video_60s_excludes_shorter_views": 0,
+     "total_video_30s_views": 0,
+     "total_video_30s_views_unique": 0,
+     "total_video_30s_views_auto_played": 0,
+     "total_video_30s_views_clicked_to_play": 0,
+     "total_video_30s_views_organic": 0,
+     "total_video_30s_views_paid": 0,
+     "total_video_10s_views": 0,
+     "total_video_10s_views_unique": 0,
+     "total_video_10s_views_auto_played": 0,
+     "total_video_10s_views_clicked_to_play": 0,
+     "total_video_10s_views_organic": 0,
+     "total_video_10s_views_paid": 0,
+     "total_video_10s_views_sound_on": 0,
+     "total_video_15s_views": 0,
+     "total_video_retention_graph": {},
+     "total_video_retention_graph_autoplayed": {},
+     "total_video_retention_graph_clicked_to_play": {},
+     "total_video_retention_graph_gender_male": {},
+     "total_video_retention_graph_gender_female": {},
+     "total_video_avg_time_watched": 0,
+     "total_video_view_total_time": 0,
+     "total_video_view_total_time_organic": 0,
+     "total_video_view_total_time_paid": 0,
+     "total_video_stories_by_action_type": {},
+     "total_video_reactions_by_type_total": {}
+    }
+   },
+   {
+    "id": "1479450220837012",
+    "kind": "word",
+    "label": "sparkle",
+    "fb_mode": "live",
+    "title": "🇻🇳 sparkle nghĩa là gì? → lấp lánh, long lanh\n📖 Word of the ",
+    "published": "2026-12-09T10:48:19+0000",
+    "length_s": 26.566,
+    "url": "/reel/1479450220837012/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 4
+     },
+     "post_video_avg_time_watched": 2757,
+     "post_video_social_actions": {},
+     "post_video_view_time": 581930,
+     "blue_reels_play_count": 212,
+     "fb_reels_total_plays": 231,
+     "fb_reels_replay_count": 19,
+     "post_video_retention_graph": {
+      "0": 0.9722,
+      "1": 0.9722,
+      "2": 0.9722,
+      "3": 0.9722,
+      "4": 0.8611,
+      "5": 0.6667,
+      "6": 0.5833,
+      "7": 0.5556,
+      "8": 0.4444,
+      "9": 0.3889,
+      "10": 0.2778,
+      "11": 0.2778,
+      "12": 0.2778,
+      "13": 0.2778,
+      "14": 0.25,
+      "15": 0.2222,
+      "16": 0.2222,
+      "17": 0.2222,
+      "18": 0.2222,
+      "19": 0.2222,
+      "20": 0.1944,
+      "21": 0.1667,
+      "22": 0.1389,
+      "23": 0.1389,
+      "24": 0.1389,
+      "25": 0.1389,
+      "26": 0.1389,
+      "27": 0.1111,
+      "28": 0.1111
+     },
+     "post_video_followers": 0
+    }
    }
   ],
   "daily": {
    "page_follows": [
     {
-     "day": "2026-09-11",
-     "value": 7
-    },
-    {
      "day": "2026-09-12",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-13",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-14",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-15",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-16",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-17",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-18",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-19",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-20",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-21",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-22",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-23",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-24",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-25",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-26",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-27",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-28",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-29",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-09-30",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-01",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-02",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-03",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-04",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-05",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-06",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-07",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-08",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-09",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-10",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-11",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-12",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-13",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-14",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-15",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-16",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-17",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-18",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-19",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-20",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-21",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-22",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-23",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-24",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-25",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-26",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-27",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-28",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-29",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-30",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-10-31",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-01",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-02",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-03",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-04",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-05",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-06",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-07",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-08",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-09",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-10",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-11",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-12",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-13",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-14",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-15",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-16",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-17",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-18",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-19",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-20",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-21",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-22",
-     "value": 7
+     "value": 6
     },
     {
      "day": "2026-11-23",
-     "value": 9
+     "value": 8
     },
     {
      "day": "2026-11-24",
-     "value": 21
+     "value": 20
     },
     {
      "day": "2026-11-25",
-     "value": 26
+     "value": 25
     },
     {
      "day": "2026-11-26",
-     "value": 268
+     "value": 267
     },
     {
      "day": "2026-11-27",
-     "value": 272
+     "value": 271
     },
     {
      "day": "2026-11-28",
-     "value": 281
+     "value": 280
     },
     {
      "day": "2026-11-29",
-     "value": 284
+     "value": 283
     },
     {
      "day": "2026-11-30",
-     "value": 286
+     "value": 285
     },
     {
      "day": "2026-12-01",
-     "value": 285
+     "value": 284
     },
     {
      "day": "2026-12-02",
-     "value": 285
+     "value": 284
     },
     {
      "day": "2026-12-03",
-     "value": 281
+     "value": 280
     },
     {
      "day": "2026-12-04",
-     "value": 282
+     "value": 281
     },
     {
      "day": "2026-12-05",
-     "value": 316
+     "value": 315
     },
     {
      "day": "2026-12-06",
-     "value": 341
+     "value": 340
     },
     {
      "day": "2026-12-07",
-     "value": 349
+     "value": 348
+    },
+    {
+     "day": "2026-12-08",
+     "value": 361
     }
    ],
    "page_daily_follows_unique": [
-    {
-     "day": "2026-09-11",
-     "value": 0
-    },
     {
      "day": "2026-09-12",
      "value": 0
@@ -4800,13 +5000,13 @@
     {
      "day": "2026-12-07",
      "value": 15
+    },
+    {
+     "day": "2026-12-08",
+     "value": 19
     }
    ],
    "page_post_engagements": [
-    {
-     "day": "2026-09-11",
-     "value": 0
-    },
     {
      "day": "2026-09-12",
      "value": 0
@@ -5154,13 +5354,13 @@
     {
      "day": "2026-12-07",
      "value": 10
+    },
+    {
+     "day": "2026-12-08",
+     "value": 21
     }
    ],
    "page_video_views": [
-    {
-     "day": "2026-09-11",
-     "value": 0
-    },
     {
      "day": "2026-09-12",
      "value": 0
@@ -5508,6 +5708,10 @@
     {
      "day": "2026-12-07",
      "value": 69
+    },
+    {
+     "day": "2026-12-08",
+     "value": 93
     }
    ]
   }
@@ -5516,7 +5720,7 @@
   "account": {
    "username": "daily_english_mn",
    "followers": 8,
-   "posts": 28
+   "posts": 30
   },
   "videos": [
    {
@@ -6075,15 +6279,15 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 8,
-     "reach": 8,
+     "views": 9,
+     "reach": 10,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 1102,
-     "ig_reels_video_view_total_time": 7720
+     "ig_reels_avg_watch_time": 1234,
+     "ig_reels_video_view_total_time": 12340
     }
    },
    {
@@ -6096,15 +6300,57 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 5,
-     "reach": 4,
+     "views": 7,
+     "reach": 7,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3121,
-     "ig_reels_video_view_total_time": 12484
+     "ig_reels_avg_watch_time": 2551,
+     "ig_reels_video_view_total_time": 20411
+    }
+   },
+   {
+    "id": "18019084793968487",
+    "kind": "review-quiz",
+    "label": "bloom, gentle, fluffy, snuggle, drizzle",
+    "title": "🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?\n🧠 Quick Qui",
+    "published": "2026-12-09T04:48:02+0000",
+    "url": "https://www.instagram.com/reel/DgsyVLmh-tL/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 10,
+     "reach": 8,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1,
+     "ig_reels_avg_watch_time": 2405,
+     "ig_reels_video_view_total_time": 24058
+    }
+   },
+   {
+    "id": "18017598701764870",
+    "kind": "word",
+    "label": "sparkle",
+    "title": "🇻🇳 sparkle nghĩa là gì? → lấp lánh, long lanh\n📖 Word of the ",
+    "published": "2026-12-09T10:48:14+0000",
+    "url": "https://www.instagram.com/reel/DgsyEYoBbnB/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "ig_reels_video_view_total_time": 0
     }
    }
   ]
