@@ -486,6 +486,20 @@
    "made_at": "2026-12-09T19:44:07+00:00",
    "word": "vivid",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "vxz5Sp5-tyU",
+   "facebook_id": "1714449010384587",
+   "instagram_id": "",
+   "publish_at": "2026-12-10T12:00:00+07:00",
+   "made_at": "2026-12-09T19:47:18+00:00",
+   "words": [
+    "gentle",
+    "snuggle"
+   ],
+   "style": "recall",
+   "fb_mode": "scheduled"
   }
  ]
 }
