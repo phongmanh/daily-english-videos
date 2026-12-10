@@ -500,6 +500,16 @@
    ],
    "style": "recall",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "cRgVx3FkaBs",
+   "facebook_id": "",
+   "instagram_id": "",
+   "publish_at": "2026-12-11T18:00:00+07:00",
+   "made_at": "2026-12-10T19:44:06+00:00",
+   "word": "nibble",
+   "fb_mode": "live"
   }
  ]
 }
