@@ -1,12 +1,12 @@
 # Daily English stats
-Updated 2026-12-09 22:04 (Vietnam time). Last 90 days.
+Updated 2026-12-10 23:59 (Vietnam time). Last 90 days.
 
 ## Followers
 | Platform | Followers | Total views |
 |---|---|---|
-| YouTube | 3 | 1,975 |
-| Facebook | 366 | |
-| Instagram | 8 | |
+| YouTube | 3 | 2,081 |
+| Facebook | 367 | |
+| Instagram | 9 | |
 
 ## YouTube videos
 (YouTube Analytics is 1-3 days behind.)
@@ -16,8 +16,8 @@ Updated 2026-12-09 22:04 (Vietnam time). Last 90 days.
 |  | manual | youtu.be/lL90ESfumRI | 109 | 1 | 0 | 12 | 38.8 | 0 |
 |  | manual | youtu.be/Q8g9TqI3MCo | 81 | 1 | 0 | 12 | 36.7 | 0 |
 |  | manual | youtu.be/Cj6NCXcmH84 | 73 | 1 | 0 | 25 | 69.5 | 1 |
-|  | manual | youtu.be/OTQ4Nfp6AsA | 32 | 1 | 0 | 10 | 31.4 | 0 |
-|  | manual | youtu.be/wFxGrIO0o2Q | 17 | 0 | 0 | 20 | 55.7 | 0 |
+|  | manual | youtu.be/OTQ4Nfp6AsA | 35 | 1 | 0 | 9 | 29.7 | 0 |
+|  | manual | youtu.be/wFxGrIO0o2Q | 18 | 0 | 0 | 19 | 54.2 | 0 |
 |  | manual | youtu.be/-3AUN7G0u7I | 9 | 0 | 0 | 35 | 14.4 | 0 |
 | 2026-11-24 | word | stroll | 8 | 0 | 0 | 25 | 81.3 | 0 |
 | 2026-11-25 | review-quiz | serene, cozy, stroll, drowsy, breeze | 3 | 1 | 0 | 18 | 28.9 | 0 |
@@ -37,18 +37,21 @@ Updated 2026-12-09 22:04 (Vietnam time). Last 90 days.
 | 2026-12-01 | word | drizzle | 48 | 3 | 0 | 35 | 90.1 | 0 |
 | 2026-12-02 | review-recall | unwind, drowsy | 328 | 2 | 0 | 18 | 54.0 | 0 |
 | 2026-12-02 | word | picnic | 113 | 0 | 0 | 10 | 26.5 | 0 |
-| 2026-12-03 | listen | 14 words (serene … picnic) | 30 | 2 | 0 | 30 | 2.9 | 0 |
+| 2026-12-03 | listen | 14 words (serene … picnic) | 29 | 2 | 0 | 20 | 1.9 | 0 |
 | 2026-12-03 | review-story | after-work | 39 | 0 | 0 | 22 | 57.9 | 0 |
 | 2026-12-03 | word | wander | 54 | 0 | 0 | 19 | 71.5 | 0 |
-| 2026-12-04 | review-recall | linger, stroll | 43 | 2 | 0 | 24 | 72.3 | 0 |
-| 2026-12-04 | word | snuggle | 64 | 1 | 0 | 9 | 37.5 | 0 |
-| 2026-12-05 | review-quiz | wander, picnic, gentle, sip, linger | 69 | 0 | 0 | 20 | 62.6 | 0 |
-| 2026-12-05 | word | meadow | 68 | 1 | 0 | 8 | 34.5 | 0 |
-| 2026-12-06 | review-story | slow-afternoon | 43 | 0 | 0 | 7 | 20.6 | 0 |
+| 2026-12-04 | review-recall | linger, stroll | 41 | 2 | 0 | 20 | 58.9 | 0 |
+| 2026-12-04 | word | snuggle | 66 | 1 | 0 | 9 | 37.5 | 0 |
+| 2026-12-05 | review-quiz | wander, picnic, gentle, sip, linger | 68 | 0 | 0 | 21 | 66.4 | 0 |
+| 2026-12-05 | word | meadow | 64 | 1 | 0 | 7 | 27.2 | 0 |
+| 2026-12-06 | review-story | slow-afternoon | 46 | 1 | 0 | 11 | 30.6 | 0 |
 | 2026-12-06 | word | fluffy | 222 | 1 | 0 | 9 | 36.6 | 0 |
-| 2026-12-07 | review-quiz | picnic, fluffy, bloom, soothing, linger | 21 | 0 | 0 | 10 | 31.1 | 0 |
+| 2026-12-07 | review-quiz | picnic, fluffy, bloom, soothing, linger | 85 | 0 | 0 | 12 | 36.8 | 0 |
+| 2026-12-07 | word | drift | 17 | 0 | 0 | 9 | 41.3 | 0 |
+| 2026-12-08 | review-story | sunday-park | 24 | 0 | 0 | 6 | 18.9 | 0 |
+| 2026-12-08 | word | lantern | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Where YouTube views come from: SHORTS 1,755, YT_SEARCH 116, SUBSCRIBER 35, YT_OTHER_PAGE 25, YT_CHANNEL 17, RELATED_VIDEO 12, NOTIFICATION 6, PLAYLIST 2, NO_LINK_OTHER 1
+Where YouTube views come from: SHORTS 1,848, YT_SEARCH 124, SUBSCRIBER 35, YT_OTHER_PAGE 26, YT_CHANNEL 20, RELATED_VIDEO 12, NOTIFICATION 8, PLAYLIST 2, NO_LINK_OTHER 1
 
 ## Facebook videos
 | Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |
@@ -77,7 +80,7 @@ Where YouTube views come from: SHORTS 1,755, YT_SEARCH 116, SUBSCRIBER 35, YT_OT
 | 2026-12-01 | review-quiz | linger, sip, gentle, bloom, stroll | scheduled | 8 | 6.4 | 1 | 0 | 0 |
 | 2026-12-01 | manual | 🧠 Quick Quiz: Can you get 3/3? | by hand | 253 | 1.9 | 3 | 0 | 0 |
 | 2026-12-01 | review-recall | unwind, drowsy | scheduled | 14 | 6.3 | 1 | 0 | 0 |
-| 2026-12-01 | word | picnic | scheduled | 19 | 6.4 | 2 | 0 | 0 |
+| 2026-12-01 | word | picnic | scheduled | 20 | 7.1 | 2 | 0 | 0 |
 | 2026-12-03 | review-story | after-work | live | 27 | 10.1 | 2 | 0 | 1 |
 | 2026-12-03 | word | wander | live | 31 | 9.4 | 5 | 0 | 1 |
 | 2026-12-03 | word | snuggle | scheduled | 18 | 8.1 | 1 | 0 | 0 |
@@ -90,8 +93,10 @@ Where YouTube views come from: SHORTS 1,755, YT_SEARCH 116, SUBSCRIBER 35, YT_OT
 | 2026-12-07 | word | drift | live | 229 | 3.0 | 5 | 0 | 0 |
 | 2026-12-07 | word | lantern | scheduled | 228 | 3.4 | 4 | 0 | 0 |
 | 2026-12-07 | review-story | sunday-park | scheduled | 252 | 3.8 | 6 | 0 | 0 |
-| 2026-12-09 | review-quiz | bloom, gentle, fluffy, snuggle, drizzle | live | 208 | 2.5 | 4 | 0 | 0 |
-| 2026-12-09 | word | sparkle | live | 212 | 2.8 | 4 | 0 | 0 |
+| 2026-12-09 | review-quiz | bloom, gentle, fluffy, snuggle, drizzle | live | 215 | 2.5 | 4 | 0 | 0 |
+| 2026-12-09 | word | sparkle | live | 222 | 2.7 | 4 | 0 | 0 |
+| 2026-12-09 | word | vivid | scheduled | 169 | 3.0 | 4 | 0 | 0 |
+| 2026-12-09 | review-recall | gentle, snuggle | scheduled | 206 | 3.4 | 3 | 0 | 0 |
 
 (13 Facebook videos with no plays are not shown.)
 
@@ -124,7 +129,9 @@ Where YouTube views come from: SHORTS 1,755, YT_SEARCH 116, SUBSCRIBER 35, YT_OT
 | 2026-12-06 | word | fluffy | 14 | 11 | 0 | 0 | 0 | 2.9 |
 | 2026-12-07 | review-quiz | picnic, fluffy, bloom, soothing, linger | 106 | 102 | 1 | 0 | 0 | 2.7 |
 | 2026-12-07 | word | drift | 35 | 33 | 1 | 2 | 0 | 3.9 |
-| 2026-12-08 | review-story | sunday-park | 9 | 10 | 0 | 0 | 0 | 1.2 |
+| 2026-12-08 | review-story | sunday-park | 9 | 11 | 0 | 0 | 0 | 1.2 |
 | 2026-12-08 | word | lantern | 7 | 7 | 0 | 0 | 0 | 2.6 |
-| 2026-12-09 | review-quiz | bloom, gentle, fluffy, snuggle, drizzle | 10 | 8 | 1 | 0 | 0 | 2.4 |
+| 2026-12-09 | review-quiz | bloom, gentle, fluffy, snuggle, drizzle | 12 | 10 | 1 | 0 | 0 | 3.9 |
 | 2026-12-09 | word | sparkle | 0 | 0 | 0 | 0 | 0 |  |
+| 2026-12-10 | review-recall | gentle, snuggle | 15 | 13 | 0 | 0 | 0 | 4.8 |
+| 2026-12-10 | word | vivid | 12 | 11 | 1 | 1 | 0 | 3.5 |
