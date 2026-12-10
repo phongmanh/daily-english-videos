@@ -45,6 +45,13 @@
    "facebook_id": "122110224729563932",
    "state": "SCHEDULED",
    "word": "sparkle"
+  },
+  {
+   "card": "bright",
+   "slot": "2026-12-11T07:00:00+07:00",
+   "facebook_id": "122111100549563932",
+   "state": "SCHEDULED",
+   "word": "vivid"
   }
  ]
 }
