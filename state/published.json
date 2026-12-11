@@ -541,6 +541,16 @@
    ],
    "style": "recall",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "sqRFbwglT_8",
+   "facebook_id": "2101734713827300",
+   "instagram_id": "",
+   "publish_at": "2026-12-12T18:00:00+07:00",
+   "made_at": "2026-12-11T19:44:23+00:00",
+   "word": "simmer",
+   "fb_mode": "scheduled"
   }
  ]
 }
