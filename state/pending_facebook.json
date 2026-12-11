@@ -9,20 +9,5 @@
   "video": "nibble.mp4",
   "publish_at": "2026-12-11T18:00:00+07:00",
   "created": 1796931821
- },
- {
-  "run_id": "48631755127",
-  "artifact": "review-vivid-snuggle-meadow-fluffy-lantern",
-  "kind": "review",
-  "words": [
-   "vivid",
-   "snuggle",
-   "meadow",
-   "fluffy",
-   "lantern"
-  ],
-  "video": "review.mp4",
-  "publish_at": "2026-12-11T12:00:00+07:00",
-  "created": 1796932103
  }
 ]
