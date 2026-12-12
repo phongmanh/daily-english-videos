@@ -59,6 +59,13 @@
    "facebook_id": "122111677365563932",
    "state": "SCHEDULED",
    "word": "nibble"
+  },
+  {
+   "card": "cook",
+   "slot": "2026-12-13T07:00:00+07:00",
+   "facebook_id": "122112110493563932",
+   "state": "SCHEDULED",
+   "word": "simmer"
   }
  ]
 }
