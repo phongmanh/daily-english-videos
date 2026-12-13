@@ -1,0 +1,76 @@
+{
+ "word": "sturdy",
+ "ipa": "/ˈstɜrdi/",
+ "pos": "adjective",
+ "vi": "chắc chắn, vững chãi",
+ "meaning": "Strong and solid, so it won't break or fall easily.",
+ "mean_say": "strong and solid, so it won't break or fall easily.",
+ "example": "Grandpa made a sturdy wooden table.",
+ "ex_say": "Grandpa made a sturdy wooden table.",
+ "forms": [
+  "sturdy"
+ ],
+ "ph": "stˈɜːdi",
+ "syl": [
+  "stˈɜː",
+  "di"
+ ],
+ "chips": [
+  "stur",
+  "dy"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "STUR",
+   true
+  ],
+  [
+   "-dee",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"ur\" sounds like in \"bird\".",
+ "note_say": "The stress is on the first syllable. U R sounds like in bird.",
+ "tip": "Good shoes for walking are \"sturdy shoes\": strong and safe.",
+ "tip_say": "Good shoes for walking are sturdy shoes. They are strong and safe.",
+ "vn_tip": "Nói liền cụm “st” và cong lưỡi cho âm “ur”: “STƠR-đi”, đừng nói “xờ-tu-đi”.",
+ "vn_tip_say": "Say S T together, and curl your tongue for the U R, like in bird. Sturdy.",
+ "bg": [
+  236,
+  226,
+  206
+ ],
+ "accent": [
+  120,
+  82,
+  44
+ ],
+ "scene": "A sturdy wooden table under a big old oak tree in a sunny garden, with a teapot and cups on top, leaves swaying and a wooden swing gently moving from a branch.",
+ "card": {
+  "base": "strong",
+  "base_vi": "chắc, bền",
+  "base_strength": 2,
+  "fits": "We need a ___ table for the garden.",
+  "words": [
+   {
+    "word": "solid",
+    "vi": "chắc, đặc",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "sturdy",
+    "vi": "chắc chắn, vững chãi",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "robust",
+    "vi": "bền chắc",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

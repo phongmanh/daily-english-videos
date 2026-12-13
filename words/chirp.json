@@ -1,0 +1,71 @@
+{
+ "word": "chirp",
+ "ipa": "/tʃɜrp/",
+ "pos": "verb",
+ "vi": "kêu líu lo, hót ríu rít",
+ "meaning": "To make short, high sounds, like a small bird.",
+ "mean_say": "to make short, high sounds, like a small bird.",
+ "example": "Little birds chirped outside my window.",
+ "ex_say": "Little birds chirped outside my window.",
+ "forms": [
+  "chirped",
+  "chirp"
+ ],
+ "ph": "tʃˈɜːp",
+ "syl": [
+  "tʃˈɜːp"
+ ],
+ "chips": [
+  "chirp"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "CHURP",
+   true
+  ]
+ ],
+ "note": "One syllable. \"ir\" sounds like in \"bird\".",
+ "note_say": "It's just one syllable. I R sounds like in bird.",
+ "tip": "Crickets chirp too, especially on warm summer nights.",
+ "tip_say": "Crickets chirp too, especially on warm summer nights.",
+ "vn_tip": "Giữ âm /p/ cuối, khép môi lại: nói “CHƠRP”, đừng nói “chơ”.",
+ "vn_tip_say": "Keep the P at the end and close your lips. Say chirp, not cher.",
+ "bg": [
+  222,
+  236,
+  206
+ ],
+ "accent": [
+  70,
+  128,
+  60
+ ],
+ "scene": "Three little round birds on a blossoming branch in spring, hopping and opening their beaks to chirp, with tiny music notes floating up, falling petals and a soft sunny sky.",
+ "card": {
+  "base": "sing",
+  "base_vi": "hót",
+  "base_strength": 2,
+  "fits": "The little birds ___ in the trees every morning.",
+  "words": [
+   {
+    "word": "tweet",
+    "vi": "kêu chiêm chiếp",
+    "level": "casual",
+    "strength": 2
+   },
+   {
+    "word": "chirp",
+    "vi": "kêu líu lo",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "warble",
+    "vi": "hót véo von",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "word": "crisp",
+ "ipa": "/krɪsp/",
+ "pos": "adjective",
+ "vi": "trong lành, mát lạnh dễ chịu",
+ "meaning": "Cool, fresh and dry, in a pleasant way (about air or weather).",
+ "mean_say": "cool, fresh and dry, in a pleasant way (about air or weather).",
+ "example": "We went for a walk on a crisp autumn morning.",
+ "ex_say": "We went for a walk on a crisp autumn morning.",
+ "forms": [
+  "crisp"
+ ],
+ "ph": "kɹˈɪsp",
+ "syl": [
+  "kɹˈɪsp"
+ ],
+ "chips": [
+  "crisp"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "KRISP",
+   true
+  ]
+ ],
+ "note": "One syllable. Say both sounds at the end: \"s\" + \"p\".",
+ "note_say": "It's just one syllable. Say both sounds at the end, S and P.",
+ "tip": "Crisp also means crunchy: \"crisp apples\", \"crisp toast\".",
+ "tip_say": "Crisp also means crunchy. Crisp apples. Crisp toast.",
+ "vn_tip": "Đừng bỏ cụm âm cuối /sp/: nói “crisp”, không phải “cris” hay “crít”.",
+ "vn_tip_say": "Don't drop the S P at the end. Say crisp, not cris.",
+ "bg": [
+  246,
+  226,
+  200
+ ],
+ "accent": [
+  178,
+  90,
+  40
+ ],
+ "scene": "A crisp autumn morning in a park, with orange and red leaves drifting down from maple trees, a low golden sun, a wooden bench and soft puffs of morning mist.",
+ "card": {
+  "base": "cool",
+  "base_vi": "mát",
+  "base_strength": 2,
+  "fits": "It was a ___ autumn morning.",
+  "words": [
+   {
+    "word": "nippy",
+    "vi": "se lạnh",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "crisp",
+    "vi": "trong lành, mát lạnh",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "brisk",
+    "vi": "mát lạnh, sảng khoái",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "word": "pebble",
+ "ipa": "/ˈpɛbəl/",
+ "pos": "noun",
+ "vi": "viên sỏi, đá cuội",
+ "meaning": "A small, smooth, round stone, often found near water.",
+ "mean_say": "a small, smooth, round stone, often found near water.",
+ "example": "She picked up a smooth pebble from the river.",
+ "ex_say": "She picked up a smooth pebble from the river.",
+ "forms": [
+  "pebble"
+ ],
+ "ph": "pˈɛbəl",
+ "syl": [
+  "pˈɛ",
+  "bəl"
+ ],
+ "chips": [
+  "peb",
+  "ble"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "PEB",
+   true
+  ],
+  [
+   "-ul",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. End with a soft \"l\".",
+ "note_say": "The stress is on the first syllable. End with a soft L.",
+ "tip": "A \"pebble beach\" is covered with small stones, not sand.",
+ "tip_say": "A pebble beach is covered with small stones, not sand.",
+ "vn_tip": "Đừng bỏ âm /l/ cuối: nói “PEB-bồl”, không phải “pép”.",
+ "vn_tip_say": "Don't drop the soft L at the end. Say pebble, not peb.",
+ "bg": [
+  208,
+  230,
+  226
+ ],
+ "accent": [
+  44,
+  112,
+  110
+ ],
+ "scene": "A clear stream flowing over smooth, colorful pebbles, with gentle ripples, reeds swaying on the bank and a small leaf floating by."
+}

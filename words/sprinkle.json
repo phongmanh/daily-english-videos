@@ -1,0 +1,77 @@
+{
+ "word": "sprinkle",
+ "ipa": "/ˈsprɪŋkəl/",
+ "pos": "verb",
+ "vi": "rắc, rải",
+ "meaning": "To drop small bits of something, like sugar or salt, over something.",
+ "mean_say": "to drop small bits of something, like sugar or salt, over something.",
+ "example": "She sprinkled sugar on the warm pancakes.",
+ "ex_say": "She sprinkled sugar on the warm pancakes.",
+ "forms": [
+  "sprinkled",
+  "sprinkle"
+ ],
+ "ph": "spɹˈɪŋkəl",
+ "syl": [
+  "spɹˈɪŋ",
+  "kəl"
+ ],
+ "chips": [
+  "sprin",
+  "kle"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SPRING",
+   true
+  ],
+  [
+   "-kul",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. Say \"spr\" together.",
+ "note_say": "The stress is on the first syllable. Say S P R together, with no vowel between.",
+ "tip": "\"Sprinkles\" are also the tiny colorful sugar bits on cakes.",
+ "tip_say": "Sprinkles are also the tiny colorful sugar bits on cakes and ice cream.",
+ "vn_tip": "Nói liền cụm “spr” ở đầu, không chèn âm “xờ”: “SPRING-kồl”, không phải “xờ-prin-cồ”.",
+ "vn_tip_say": "Say S P R together at the start, with no extra sound between. Sprinkle.",
+ "bg": [
+  250,
+  222,
+  226
+ ],
+ "accent": [
+  190,
+  70,
+  100
+ ],
+ "scene": "A pink frosted cake on a kitchen table, with colorful sprinkles falling from a little shaker above it, a bowl of berries beside it and sunlight from the window.",
+ "card": {
+  "base": "put",
+  "base_vi": "cho, bỏ (lên)",
+  "base_strength": 2,
+  "fits": "Just ___ some nuts on top of the cake.",
+  "words": [
+   {
+    "word": "throw",
+    "vi": "bỏ, thả (nhanh)",
+    "level": "casual",
+    "strength": 2
+   },
+   {
+    "word": "sprinkle",
+    "vi": "rắc, rải",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "scatter",
+    "vi": "rải đều",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}
