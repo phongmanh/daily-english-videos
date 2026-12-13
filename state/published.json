@@ -578,6 +578,20 @@
    ],
    "style": "quiz",
    "fb_mode": "live"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "riIRr1kJtGk",
+   "facebook_id": "4883899725178009",
+   "instagram_id": "",
+   "publish_at": "2026-12-14T12:00:00+07:00",
+   "made_at": "2026-12-13T19:44:51+00:00",
+   "words": [
+    "fluffy",
+    "simmer"
+   ],
+   "style": "recall",
+   "fb_mode": "scheduled"
   }
  ]
 }
