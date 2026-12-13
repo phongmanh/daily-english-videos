@@ -66,6 +66,12 @@
    "facebook_id": "122112110493563932",
    "state": "SCHEDULED",
    "word": "simmer"
+  },
+  {
+   "card": "sad",
+   "slot": "2026-12-14T07:00:00+07:00",
+   "facebook_id": "122112556659563932",
+   "state": "SCHEDULED"
   }
  ]
 }
