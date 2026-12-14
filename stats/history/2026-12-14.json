@@ -1,0 +1,300 @@
+{
+ "collected_at": "2026-12-14 12:07",
+ "days": 3,
+ "youtube": {
+  "channel": {
+   "subscribers": 3,
+   "views": 2380
+  },
+  "videos": [
+   {
+    "id": "Q8g9TqI3MCo",
+    "kind": "manual",
+    "label": "",
+    "title": "youtu.be/Q8g9TqI3MCo",
+    "published": "",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 0,
+    "avg_view_seconds": 0,
+    "avg_view_percent": 0,
+    "subs_gained": 0
+   },
+   {
+    "id": "vxz5Sp5-tyU",
+    "kind": "review-recall",
+    "label": "gentle, snuggle",
+    "title": "youtu.be/vxz5Sp5-tyU",
+    "published": "2026-12-10T12:00:00+07:00",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 0,
+    "avg_view_seconds": 0,
+    "avg_view_percent": 0,
+    "subs_gained": 0
+   },
+   {
+    "id": "RHBvIdCydzc",
+    "kind": "word",
+    "label": "vivid",
+    "title": "youtu.be/RHBvIdCydzc",
+    "published": "2026-12-10T18:00:00+07:00",
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 0,
+    "avg_view_seconds": 8,
+    "avg_view_percent": 33.3,
+    "subs_gained": 0
+   },
+   {
+    "id": "mohXX_r2Bqs",
+    "kind": "review-quiz",
+    "label": "vivid, snuggle, meadow, fluffy, lantern",
+    "title": "youtu.be/mohXX_r2Bqs",
+    "published": "2026-12-11T12:00:00+07:00",
+    "views": 26,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 2,
+    "avg_view_seconds": 22,
+    "avg_view_percent": 67.1,
+    "subs_gained": 0
+   },
+   {
+    "id": "cRgVx3FkaBs",
+    "kind": "word",
+    "label": "nibble",
+    "title": "youtu.be/cRgVx3FkaBs",
+    "published": "2026-12-11T18:00:00+07:00",
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 0,
+    "avg_view_seconds": 4,
+    "avg_view_percent": 21.3,
+    "subs_gained": 0
+   },
+   {
+    "id": "iXdkr-MivxM",
+    "kind": "review-recall",
+    "label": "nibble, sparkle",
+    "title": "youtu.be/iXdkr-MivxM",
+    "published": "2026-12-12T12:00:00+07:00",
+    "views": 39,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 3,
+    "avg_view_seconds": 21,
+    "avg_view_percent": 64.7,
+    "subs_gained": 0
+   }
+  ],
+  "daily": [
+   {
+    "day": "2026-12-11",
+    "views": 79,
+    "estimatedMinutesWatched": 7,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
+  ],
+  "traffic_sources": {
+   "SHORTS": 75,
+   "YT_SEARCH": 3,
+   "YT_OTHER_PAGE": 1
+  },
+  "top_countries": {
+   "US": 0
+  }
+ },
+ "facebook": {
+  "page": {
+   "name": "Daily English",
+   "followers": 364,
+   "likes": 364
+  },
+  "videos": [
+   {
+    "id": "1155505897273779",
+    "kind": "word",
+    "label": "nibble",
+    "fb_mode": "live",
+    "title": "🇻🇳 nibble nghĩa là gì? → gặm, nhấm nháp\n📖 Word of the Day: n",
+    "published": "2026-12-11T10:49:18+0000",
+    "length_s": 21.333,
+    "url": "/reel/1155505897273779/"
+   },
+   {
+    "id": "1830362888237492",
+    "kind": "review-recall",
+    "label": "nibble, sparkle",
+    "fb_mode": "scheduled",
+    "title": "🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?\n🧠 Daily",
+    "published": "2026-12-11T17:14:15+0000",
+    "length_s": 32.299,
+    "url": "/reel/1830362888237492/"
+   },
+   {
+    "id": "2101734713827300",
+    "kind": "word",
+    "label": "simmer",
+    "fb_mode": "scheduled",
+    "title": "🇻🇳 simmer nghĩa là gì? → ninh, đun liu riu\n📖 Word of the Day",
+    "published": "2026-12-11T19:43:53+0000",
+    "length_s": 24.433,
+    "url": "/reel/2101734713827300/"
+   },
+   {
+    "id": "1042580914790651",
+    "kind": "review-quiz",
+    "label": "meadow, simmer, drift, nibble, sparkle",
+    "fb_mode": "live",
+    "title": "🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?\n🧠 Quick Qui",
+    "published": "2026-12-13T04:49:22+0000",
+    "length_s": 33.432,
+    "url": "/reel/1042580914790651/"
+   },
+   {
+    "id": "1755959909281294",
+    "kind": "word",
+    "label": "hammock",
+    "fb_mode": "live",
+    "title": "🇻🇳 hammock nghĩa là gì? → cái võng\n📖 Word of the Day: hammoc",
+    "published": "2026-12-13T10:49:18+0000",
+    "length_s": 25.233,
+    "url": "/reel/1755959909281294/"
+   }
+  ],
+  "daily": {
+   "page_post_engagements": [
+    {
+     "day": "2026-12-12",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "instagram": {
+  "account": {
+   "username": "daily_english_mn",
+   "followers": 10,
+   "posts": 38
+  },
+  "videos": [
+   {
+    "id": "18130302865915306",
+    "kind": "word",
+    "label": "nibble",
+    "title": "🇻🇳 nibble nghĩa là gì? → gặm, nhấm nháp\n📖 Word of the Day: n",
+    "published": "2026-12-11T10:49:08+0000",
+    "url": "https://www.instagram.com/reel/Dgx7srrhiD0/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 0,
+     "reach": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "ig_reels_video_view_total_time": 0
+    }
+   },
+   {
+    "id": "17915926167307173",
+    "kind": "review-recall",
+    "label": "nibble, sparkle",
+    "title": "🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?\n🧠 Daily",
+    "published": "2026-12-12T04:49:06+0000",
+    "url": "https://www.instagram.com/reel/Dg0PaCcKycq/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "ig_reels_video_view_total_time": 0
+    }
+   },
+   {
+    "id": "18075133358784237",
+    "kind": "word",
+    "label": "simmer",
+    "title": "🇻🇳 simmer nghĩa là gì? → ninh, đun liu riu\n📖 Word of the Day",
+    "published": "2026-12-12T10:49:11+0000",
+    "url": "https://www.instagram.com/reel/Dg0ghzApJAI/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 32,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 1,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "ig_reels_video_view_total_time": 0
+    }
+   },
+   {
+    "id": "18142022611649262",
+    "kind": "review-quiz",
+    "label": "meadow, simmer, drift, nibble, sparkle",
+    "title": "🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?\n🧠 Quick Qui",
+    "published": "2026-12-13T04:49:14+0000",
+    "url": "https://www.instagram.com/reel/Dg3FmWGC58o/",
+    "likes": 2,
+    "comments": 0,
+    "insights": {
+     "views": 0,
+     "reach": 95,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saved": 1,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "ig_reels_video_view_total_time": 0
+    }
+   },
+   {
+    "id": "18102360527120639",
+    "kind": "word",
+    "label": "hammock",
+    "title": "🇻🇳 hammock nghĩa là gì? → cái võng\n📖 Word of the Day: hammoc",
+    "published": "2026-12-13T10:49:10+0000",
+    "url": "https://www.instagram.com/reel/Dg3FUDbocf4/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 0,
+     "ig_reels_video_view_total_time": 0
+    }
+   }
+  ]
+ }
+}
