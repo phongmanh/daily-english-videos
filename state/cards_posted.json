@@ -72,6 +72,13 @@
    "slot": "2026-12-14T07:00:00+07:00",
    "facebook_id": "122112556659563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "cool",
+   "slot": "2026-12-15T07:00:00+07:00",
+   "facebook_id": "122113082529563932",
+   "state": "SCHEDULED",
+   "word": "crisp"
   }
  ]
 }
