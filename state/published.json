@@ -652,6 +652,20 @@
    "made_at": "2026-12-15T19:43:48+00:00",
    "word": "pebble",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "brX8Yl-rMJs",
+   "facebook_id": "2252145912406083",
+   "instagram_id": "",
+   "publish_at": "2026-12-16T12:00:00+07:00",
+   "made_at": "2026-12-15T19:46:26+00:00",
+   "words": [
+    "chirp",
+    "sparkle"
+   ],
+   "style": "recall",
+   "fb_mode": "scheduled"
   }
  ]
 }
