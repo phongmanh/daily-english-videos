@@ -642,6 +642,16 @@
    ],
    "style": "quiz",
    "fb_mode": "live"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "OHxzwl-LZs0",
+   "facebook_id": "1931198031654408",
+   "instagram_id": "",
+   "publish_at": "2026-12-16T18:00:00+07:00",
+   "made_at": "2026-12-15T19:43:48+00:00",
+   "word": "pebble",
+   "fb_mode": "scheduled"
   }
  ]
 }
