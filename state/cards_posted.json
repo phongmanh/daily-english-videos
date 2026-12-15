@@ -79,6 +79,13 @@
    "facebook_id": "122113082529563932",
    "state": "SCHEDULED",
    "word": "crisp"
+  },
+  {
+   "card": "sing",
+   "slot": "2026-12-16T07:00:00+07:00",
+   "facebook_id": "122113617063563932",
+   "state": "SCHEDULED",
+   "word": "chirp"
   }
  ]
 }
