@@ -92,6 +92,13 @@
    "slot": "2026-12-17T07:00:00+07:00",
    "facebook_id": "122113993671563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "strong",
+   "slot": "2026-12-18T07:00:00+07:00",
+   "facebook_id": "122114321499563932",
+   "state": "SCHEDULED",
+   "word": "sturdy"
   }
  ]
 }
