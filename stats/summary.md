@@ -1,11 +1,11 @@
 # Daily English stats
-Updated 2026-12-16 04:51 (Vietnam time). Last 90 days.
+Updated 2026-12-16 20:35 (Vietnam time). Last 90 days.
 
 ## Followers
 | Platform | Followers | Total views |
 |---|---|---|
 | YouTube | 4 | 2,725 |
-| Facebook | 360 | |
+| Facebook | 359 | |
 | Instagram | 11 | |
 
 ## YouTube videos
@@ -54,15 +54,15 @@ Updated 2026-12-16 04:51 (Vietnam time). Last 90 days.
 | 2026-12-09 | word | sparkle | 13 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-10 | review-recall | gentle, snuggle | 31 | 1 | 1 | 20 | 61.4 | 0 |
 | 2026-12-10 | word | vivid | 47 | 2 | 0 | 9 | 39.9 | 0 |
-| 2026-12-11 | review-quiz | vivid, snuggle, meadow, fluffy, lantern | 48 | 1 | 0 | 20 | 60.8 | 0 |
+| 2026-12-11 | review-quiz | vivid, snuggle, meadow, fluffy, lantern | 47 | 1 | 0 | 20 | 60.8 | 0 |
 | 2026-12-11 | word | nibble | 27 | 0 | 0 | 7 | 32.5 | 0 |
-| 2026-12-12 | review-recall | nibble, sparkle | 108 | 0 | 0 | 21 | 63.9 | 1 |
+| 2026-12-12 | review-recall | nibble, sparkle | 105 | 0 | 0 | 21 | 63.9 | 1 |
 | 2026-12-12 | word | simmer | 39 | 0 | 0 | 18 | 73.3 | 1 |
 | 2026-12-13 | review-quiz | meadow, simmer, drift, nibble, sparkle | 71 | 1 | 0 | 14 | 41.5 | 0 |
 | 2026-12-13 | word | hammock | 133 | 1 | 0 | 13 | 50.0 | 0 |
 | 2026-12-14 | review-recall | fluffy, simmer | 3 | 0 | 0 | 6 | 18.5 | 0 |
 
-Where YouTube views come from: SHORTS 2,442, YT_SEARCH 172, SUBSCRIBER 41, YT_OTHER_PAGE 26, YT_CHANNEL 17, RELATED_VIDEO 12, NOTIFICATION 12, PLAYLIST 2, NO_LINK_OTHER 1
+Where YouTube views come from: SHORTS 2,437, YT_SEARCH 173, SUBSCRIBER 41, YT_OTHER_PAGE 26, YT_CHANNEL 17, RELATED_VIDEO 12, NOTIFICATION 12, PLAYLIST 2, NO_LINK_OTHER 1
 
 ## Facebook videos
 | Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |
@@ -107,7 +107,7 @@ Where YouTube views come from: SHORTS 2,442, YT_SEARCH 172, SUBSCRIBER 41, YT_OT
 | 2026-12-09 | review-quiz | bloom, gentle, fluffy, snuggle, drizzle | live | 215 | 2.5 | 4 | 0 | 0 |
 | 2026-12-09 | word | sparkle | live | 223 | 2.7 | 4 | 0 | 0 |
 | 2026-12-09 | word | vivid | scheduled | 227 | 3.1 | 5 | 0 | 0 |
-| 2026-12-09 | review-recall | gentle, snuggle | scheduled | 217 | 3.4 | 3 | 0 | 0 |
+| 2026-12-09 | review-recall | gentle, snuggle | scheduled | 218 | 3.4 | 3 | 0 | 0 |
 | 2026-12-11 | review-quiz | vivid, snuggle, meadow, fluffy, lantern | live | 227 | 7.4 | 2 | 0 | 0 |
 | 2026-12-11 | word | nibble | live | 202 | 3.3 | 4 | 0 | 0 |
 | 2026-12-11 | review-recall | nibble, sparkle | scheduled | 287 | 3.3 | 2 | 0 | 0 |
@@ -115,8 +115,10 @@ Where YouTube views come from: SHORTS 2,442, YT_SEARCH 172, SUBSCRIBER 41, YT_OT
 | 2026-12-13 | review-quiz | meadow, simmer, drift, nibble, sparkle | live | 214 | 2.7 | 2 | 0 | 0 |
 | 2026-12-13 | word | hammock | live | 222 | 2.8 | 3 | 0 | 0 |
 | 2026-12-14 | word | crisp | scheduled | 259 | 3.0 | 3 | 0 | 0 |
-| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | live | 225 | 3.1 | 1 | 0 | 0 |
-| 2026-12-15 | word | chirp | live | 101 | 3.6 | 0 | 0 | 0 |
+| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | live | 227 | 3.1 | 1 | 0 | 0 |
+| 2026-12-15 | word | chirp | live | 119 | 3.8 | 0 | 0 | 0 |
+| 2026-12-15 | word | pebble | scheduled | 131 | 3.3 | 0 | 0 | 0 |
+| 2026-12-15 | review-recall | chirp, sparkle | scheduled | 238 | 2.9 | 1 | 0 | 0 |
 
 (14 Facebook videos with no plays are not shown.)
 
@@ -163,5 +165,7 @@ Where YouTube views come from: SHORTS 2,442, YT_SEARCH 172, SUBSCRIBER 41, YT_OT
 | 2026-12-13 | word | hammock | 30 | 27 | 0 | 0 | 0 | 1.4 |
 | 2026-12-14 | review-recall | fluffy, simmer | 10 | 4 | 0 | 0 | 0 | 1.5 |
 | 2026-12-14 | word | crisp | 16 | 13 | 1 | 2 | 0 | 4.8 |
-| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | 20 | 17 | 0 | 0 | 0 | 3.4 |
-| 2026-12-15 | word | chirp | 23 | 21 | 0 | 0 | 0 | 2.1 |
+| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | 20 | 17 | 0 | 0 | 0 | 3.3 |
+| 2026-12-15 | word | chirp | 23 | 21 | 0 | 0 | 0 | 2.3 |
+| 2026-12-16 | review-recall | chirp, sparkle | 7 | 6 | 0 | 0 | 0 | 2.5 |
+| 2026-12-16 | word | pebble | 13 | 11 | 0 | 0 | 0 | 1.2 |

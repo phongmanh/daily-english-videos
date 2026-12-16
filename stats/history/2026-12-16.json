@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-16 04:51",
+ "collected_at": "2026-12-16 20:35",
  "days": 90,
  "youtube": {
   "channel": {
@@ -628,7 +628,7 @@
     "label": "vivid, snuggle, meadow, fluffy, lantern",
     "title": "youtu.be/mohXX_r2Bqs",
     "published": "2026-12-11T12:00:00+07:00",
-    "views": 48,
+    "views": 47,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -658,7 +658,7 @@
     "label": "nibble, sparkle",
     "title": "youtu.be/iXdkr-MivxM",
     "published": "2026-12-12T12:00:00+07:00",
-    "views": 108,
+    "views": 105,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -1347,8 +1347,8 @@
    }
   ],
   "traffic_sources": {
-   "SHORTS": 2442,
-   "YT_SEARCH": 172,
+   "SHORTS": 2437,
+   "YT_SEARCH": 173,
    "SUBSCRIBER": 41,
    "YT_OTHER_PAGE": 26,
    "YT_CHANNEL": 17,
@@ -1371,8 +1371,8 @@
  "facebook": {
   "page": {
    "name": "Daily English",
-   "followers": 360,
-   "likes": 360
+   "followers": 359,
+   "likes": 359
   },
   "videos": [
    {
@@ -4575,11 +4575,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 3
      },
-     "post_video_avg_time_watched": 3363,
+     "post_video_avg_time_watched": 3352,
      "post_video_social_actions": {},
-     "post_video_view_time": 729789,
-     "blue_reels_play_count": 217,
-     "fb_reels_total_plays": 235,
+     "post_video_view_time": 730736,
+     "blue_reels_play_count": 218,
+     "fb_reels_total_plays": 236,
      "fb_reels_replay_count": 18,
      "post_video_retention_graph": {
       "0": 0.9697,
@@ -5023,50 +5023,50 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 3132,
+     "post_video_avg_time_watched": 3138,
      "post_video_social_actions": {},
-     "post_video_view_time": 704841,
-     "blue_reels_play_count": 225,
-     "fb_reels_total_plays": 249,
-     "fb_reels_replay_count": 24,
+     "post_video_view_time": 712373,
+     "blue_reels_play_count": 227,
+     "fb_reels_total_plays": 252,
+     "fb_reels_replay_count": 25,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.9231,
-      "5": 0.6923,
-      "6": 0.6923,
-      "7": 0.6923,
-      "8": 0.6154,
-      "9": 0.6154,
-      "10": 0.5769,
-      "11": 0.4615,
-      "12": 0.4231,
-      "13": 0.3846,
-      "14": 0.3846,
-      "15": 0.3846,
-      "16": 0.3462,
-      "17": 0.3462,
-      "18": 0.3462,
-      "19": 0.3462,
-      "20": 0.3462,
-      "21": 0.3462,
-      "22": 0.3077,
-      "23": 0.3077,
-      "24": 0.2692,
-      "25": 0.2692,
-      "26": 0.2692,
-      "27": 0.2692,
-      "28": 0.2692,
-      "29": 0.2692,
-      "30": 0.2692,
-      "31": 0.2692,
-      "32": 0.2692,
-      "33": 0.2692,
-      "34": 0.2692,
-      "35": 0.2692,
-      "36": 0.1923
+      "4": 0.8889,
+      "5": 0.6667,
+      "6": 0.6667,
+      "7": 0.6667,
+      "8": 0.5926,
+      "9": 0.5926,
+      "10": 0.5556,
+      "11": 0.4444,
+      "12": 0.4074,
+      "13": 0.3704,
+      "14": 0.3704,
+      "15": 0.3704,
+      "16": 0.3333,
+      "17": 0.3333,
+      "18": 0.3333,
+      "19": 0.3333,
+      "20": 0.3333,
+      "21": 0.3333,
+      "22": 0.2963,
+      "23": 0.2963,
+      "24": 0.2593,
+      "25": 0.2593,
+      "26": 0.2593,
+      "27": 0.2593,
+      "28": 0.2593,
+      "29": 0.2593,
+      "30": 0.2593,
+      "31": 0.2593,
+      "32": 0.2593,
+      "33": 0.2593,
+      "34": 0.2593,
+      "35": 0.2593,
+      "36": 0.1852
      },
      "post_video_followers": 0
     }
@@ -5141,38 +5141,150 @@
     "url": "/reel/2340127496529557/",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 3629,
+     "post_video_avg_time_watched": 3802,
      "post_video_social_actions": {},
-     "post_video_view_time": 366572,
-     "blue_reels_play_count": 101,
-     "fb_reels_total_plays": 113,
+     "post_video_view_time": 452464,
+     "blue_reels_play_count": 119,
+     "fb_reels_total_plays": 136,
+     "fb_reels_replay_count": 17,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.8947,
+      "5": 0.8421,
+      "6": 0.8421,
+      "7": 0.7895,
+      "8": 0.7368,
+      "9": 0.6316,
+      "10": 0.6316,
+      "11": 0.5263,
+      "12": 0.5263,
+      "13": 0.4211,
+      "14": 0.4211,
+      "15": 0.3158,
+      "16": 0.3158,
+      "17": 0.3158,
+      "18": 0.3158,
+      "19": 0.3158,
+      "20": 0.3158,
+      "21": 0.3158,
+      "22": 0.3158,
+      "23": 0.3158,
+      "24": 0.3158
+     },
+     "post_video_followers": 0
+    }
+   },
+   {
+    "id": "1931198031654408",
+    "kind": "word",
+    "label": "pebble",
+    "fb_mode": "scheduled",
+    "title": "🇻🇳 pebble nghĩa là gì? → viên sỏi, đá cuội\n📖 Word of the Day",
+    "published": "2026-12-15T19:43:17+0000",
+    "length_s": 25.166,
+    "url": "/reel/1931198031654408/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 3279,
+     "post_video_social_actions": {},
+     "post_video_view_time": 429635,
+     "blue_reels_play_count": 131,
+     "fb_reels_total_plays": 140,
+     "fb_reels_replay_count": 9,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.84,
+      "5": 0.72,
+      "6": 0.6,
+      "7": 0.56,
+      "8": 0.48,
+      "9": 0.48,
+      "10": 0.48,
+      "11": 0.48,
+      "12": 0.44,
+      "13": 0.44,
+      "14": 0.4,
+      "15": 0.36,
+      "16": 0.36,
+      "17": 0.36,
+      "18": 0.36,
+      "19": 0.32,
+      "20": 0.24,
+      "21": 0.2,
+      "22": 0.2,
+      "23": 0.16,
+      "24": 0.16,
+      "25": 0.16,
+      "26": 0.12,
+      "27": 0.12,
+      "28": 0.12
+     },
+     "post_video_followers": 0
+    }
+   },
+   {
+    "id": "2252145912406083",
+    "kind": "review-recall",
+    "label": "chirp, sparkle",
+    "fb_mode": "scheduled",
+    "title": "🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?\n🧠 Daily",
+    "published": "2026-12-15T19:45:53+0000",
+    "length_s": 33.2,
+    "url": "/reel/2252145912406083/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 1
+     },
+     "post_video_avg_time_watched": 2948,
+     "post_video_social_actions": {},
+     "post_video_view_time": 698806,
+     "blue_reels_play_count": 238,
+     "fb_reels_total_plays": 250,
      "fb_reels_replay_count": 12,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.8571,
-      "5": 0.8571,
-      "6": 0.8571,
-      "7": 0.7857,
+      "4": 0.9714,
+      "5": 0.9143,
+      "6": 0.8286,
+      "7": 0.7714,
       "8": 0.7143,
-      "9": 0.5714,
-      "10": 0.5714,
-      "11": 0.5,
-      "12": 0.5,
+      "9": 0.6857,
+      "10": 0.6571,
+      "11": 0.6286,
+      "12": 0.5143,
       "13": 0.4286,
-      "14": 0.4286,
-      "15": 0.3571,
-      "16": 0.3571,
-      "17": 0.3571,
-      "18": 0.3571,
-      "19": 0.3571,
-      "20": 0.3571,
-      "21": 0.3571,
-      "22": 0.3571,
-      "23": 0.3571,
-      "24": 0.3571
+      "14": 0.4,
+      "15": 0.3429,
+      "16": 0.3429,
+      "17": 0.3429,
+      "18": 0.3714,
+      "19": 0.3714,
+      "20": 0.2857,
+      "21": 0.2857,
+      "22": 0.2857,
+      "23": 0.2857,
+      "24": 0.2571,
+      "25": 0.2571,
+      "26": 0.2286,
+      "27": 0.2,
+      "28": 0.1429,
+      "29": 0.1429,
+      "30": 0.1143,
+      "31": 0.1429,
+      "32": 0.1143,
+      "33": 0.0857,
+      "34": 0.0857,
+      "35": 0.1143,
+      "36": 0.1143
      },
      "post_video_followers": 0
     }
@@ -5180,10 +5292,6 @@
   ],
   "daily": {
    "page_follows": [
-    {
-     "day": "2026-09-18",
-     "value": 6
-    },
     {
      "day": "2026-09-19",
      "value": 6
@@ -5531,13 +5639,13 @@
     {
      "day": "2026-12-14",
      "value": 364
+    },
+    {
+     "day": "2026-12-15",
+     "value": 362
     }
    ],
    "page_daily_follows_unique": [
-    {
-     "day": "2026-09-18",
-     "value": 0
-    },
     {
      "day": "2026-09-19",
      "value": 0
@@ -5885,13 +5993,13 @@
     {
      "day": "2026-12-14",
      "value": 3
+    },
+    {
+     "day": "2026-12-15",
+     "value": 0
     }
    ],
    "page_post_engagements": [
-    {
-     "day": "2026-09-18",
-     "value": 0
-    },
     {
      "day": "2026-09-19",
      "value": 0
@@ -6239,13 +6347,13 @@
     {
      "day": "2026-12-14",
      "value": 7
+    },
+    {
+     "day": "2026-12-15",
+     "value": 6
     }
    ],
    "page_video_views": [
-    {
-     "day": "2026-09-18",
-     "value": 0
-    },
     {
      "day": "2026-09-19",
      "value": 0
@@ -6593,6 +6701,10 @@
     {
      "day": "2026-12-14",
      "value": 63
+    },
+    {
+     "day": "2026-12-15",
+     "value": 67
     }
    ]
   }
@@ -6601,7 +6713,7 @@
   "account": {
    "username": "daily_english_mn",
    "followers": 11,
-   "posts": 42
+   "posts": 44
   },
   "videos": [
    {
@@ -7461,8 +7573,8 @@
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3351,
-     "ig_reels_video_view_total_time": 53626
+     "ig_reels_avg_watch_time": 3293,
+     "ig_reels_video_view_total_time": 55997
     }
    },
    {
@@ -7482,8 +7594,50 @@
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 2099,
-     "ig_reels_video_view_total_time": 48283
+     "ig_reels_avg_watch_time": 2276,
+     "ig_reels_video_view_total_time": 54644
+    }
+   },
+   {
+    "id": "18133394494881003",
+    "kind": "review-recall",
+    "label": "chirp, sparkle",
+    "title": "🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?\n🧠 Daily",
+    "published": "2026-12-16T04:49:14+0000",
+    "url": "https://www.instagram.com/reel/Dg-z8MKT5BA/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 7,
+     "reach": 6,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2502,
+     "ig_reels_video_view_total_time": 17517
+    }
+   },
+   {
+    "id": "17965208622083162",
+    "kind": "word",
+    "label": "pebble",
+    "title": "🇻🇳 pebble nghĩa là gì? → viên sỏi, đá cuội\n📖 Word of the Day",
+    "published": "2026-12-16T10:49:09+0000",
+    "url": "https://www.instagram.com/reel/Dg-zo8yzR44/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 13,
+     "reach": 11,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 1175,
+     "ig_reels_video_view_total_time": 15281
     }
    }
   ]
