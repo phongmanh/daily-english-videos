@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-16 20:35",
+ "collected_at": "2026-12-17 15:36",
  "days": 90,
  "youtube": {
   "channel": {
    "subscribers": 4,
-   "views": 2725
+   "views": 2783
   },
   "videos": [
    {
@@ -628,7 +628,7 @@
     "label": "vivid, snuggle, meadow, fluffy, lantern",
     "title": "youtu.be/mohXX_r2Bqs",
     "published": "2026-12-11T12:00:00+07:00",
-    "views": 47,
+    "views": 48,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -658,7 +658,7 @@
     "label": "nibble, sparkle",
     "title": "youtu.be/iXdkr-MivxM",
     "published": "2026-12-12T12:00:00+07:00",
-    "views": 105,
+    "views": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -673,13 +673,13 @@
     "label": "simmer",
     "title": "youtu.be/sqRFbwglT_8",
     "published": "2026-12-12T18:00:00+07:00",
-    "views": 39,
+    "views": 42,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "watch_minutes": 1,
-    "avg_view_seconds": 18,
-    "avg_view_percent": 73.3,
+    "avg_view_seconds": 14,
+    "avg_view_percent": 60.0,
     "subs_gained": 1
    },
    {
@@ -688,7 +688,7 @@
     "label": "meadow, simmer, drift, nibble, sparkle",
     "title": "youtu.be/H9t7h83Yc6Q",
     "published": "2026-12-13T12:00:00+07:00",
-    "views": 71,
+    "views": 73,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -718,24 +718,47 @@
     "label": "fluffy, simmer",
     "title": "youtu.be/riIRr1kJtGk",
     "published": "2026-12-14T12:00:00+07:00",
-    "views": 3,
+    "views": 29,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 6,
+    "avg_view_seconds": 46,
+    "avg_view_percent": 135.6,
+    "subs_gained": 0
+   },
+   {
+    "id": "ubhep5-r_tI",
+    "kind": "word",
+    "label": "crisp",
+    "title": "youtu.be/ubhep5-r_tI",
+    "published": "2026-12-14T18:00:00+07:00",
+    "views": 23,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 1,
+    "avg_view_seconds": 8,
+    "avg_view_percent": 35.3,
+    "subs_gained": 0
+   },
+   {
+    "id": "Keh2uyDooSo",
+    "kind": "review-quiz",
+    "label": "vivid, hammock, crisp, meadow, lantern",
+    "title": "youtu.be/Keh2uyDooSo",
+    "published": "2026-12-15T12:00:00+07:00",
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "watch_minutes": 0,
-    "avg_view_seconds": 6,
-    "avg_view_percent": 18.5,
+    "avg_view_seconds": 0,
+    "avg_view_percent": 0,
     "subs_gained": 0
    }
   ],
   "daily": [
-   {
-    "day": "2026-09-17",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
    {
     "day": "2026-09-18",
     "views": 0,
@@ -1333,7 +1356,7 @@
    },
    {
     "day": "2026-12-12",
-    "views": 163,
+    "views": 159,
     "estimatedMinutesWatched": 13,
     "subscribersGained": 2,
     "subscribersLost": 1
@@ -1344,11 +1367,18 @@
     "estimatedMinutesWatched": 9,
     "subscribersGained": 0,
     "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-14",
+    "views": 62,
+    "estimatedMinutesWatched": 7,
+    "subscribersGained": 0,
+    "subscribersLost": 0
    }
   ],
   "traffic_sources": {
-   "SHORTS": 2437,
-   "YT_SEARCH": 173,
+   "SHORTS": 2494,
+   "YT_SEARCH": 176,
    "SUBSCRIBER": 41,
    "YT_OTHER_PAGE": 26,
    "YT_CHANNEL": 17,
@@ -4697,11 +4727,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 4
      },
-     "post_video_avg_time_watched": 3272,
+     "post_video_avg_time_watched": 3243,
      "post_video_social_actions": {},
-     "post_video_view_time": 661076,
-     "blue_reels_play_count": 202,
-     "fb_reels_total_plays": 225,
+     "post_video_view_time": 661672,
+     "blue_reels_play_count": 204,
+     "fb_reels_total_plays": 227,
      "fb_reels_replay_count": 23,
      "post_video_retention_graph": {
       "0": 1,
@@ -5023,11 +5053,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 3138,
+     "post_video_avg_time_watched": 3132,
      "post_video_social_actions": {},
-     "post_video_view_time": 712373,
-     "blue_reels_play_count": 227,
-     "fb_reels_total_plays": 252,
+     "post_video_view_time": 714170,
+     "blue_reels_play_count": 228,
+     "fb_reels_total_plays": 253,
      "fb_reels_replay_count": 25,
      "post_video_retention_graph": {
       "0": 1,
@@ -5188,44 +5218,44 @@
     "url": "/reel/1931198031654408/",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 3279,
+     "post_video_avg_time_watched": 3095,
      "post_video_social_actions": {},
-     "post_video_view_time": 429635,
-     "blue_reels_play_count": 131,
-     "fb_reels_total_plays": 140,
-     "fb_reels_replay_count": 9,
+     "post_video_view_time": 609716,
+     "blue_reels_play_count": 197,
+     "fb_reels_total_plays": 212,
+     "fb_reels_replay_count": 15,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.84,
-      "5": 0.72,
-      "6": 0.6,
-      "7": 0.56,
-      "8": 0.48,
-      "9": 0.48,
-      "10": 0.48,
-      "11": 0.48,
-      "12": 0.44,
-      "13": 0.44,
-      "14": 0.4,
-      "15": 0.36,
-      "16": 0.36,
-      "17": 0.36,
-      "18": 0.36,
-      "19": 0.32,
-      "20": 0.24,
-      "21": 0.2,
-      "22": 0.2,
-      "23": 0.16,
-      "24": 0.16,
-      "25": 0.16,
-      "26": 0.12,
-      "27": 0.12,
-      "28": 0.12
+      "4": 0.8205,
+      "5": 0.6154,
+      "6": 0.5385,
+      "7": 0.5128,
+      "8": 0.4359,
+      "9": 0.4359,
+      "10": 0.4359,
+      "11": 0.4359,
+      "12": 0.4103,
+      "13": 0.359,
+      "14": 0.3333,
+      "15": 0.2821,
+      "16": 0.2821,
+      "17": 0.2821,
+      "18": 0.2821,
+      "19": 0.2308,
+      "20": 0.1795,
+      "21": 0.1538,
+      "22": 0.1538,
+      "23": 0.1282,
+      "24": 0.1282,
+      "25": 0.1282,
+      "26": 0.1026,
+      "27": 0.1026,
+      "28": 0.1026
      },
-     "post_video_followers": 0
+     "post_video_followers": 1
     }
    },
    {
@@ -5241,50 +5271,109 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 2948,
+     "post_video_avg_time_watched": 2834,
      "post_video_social_actions": {},
-     "post_video_view_time": 698806,
-     "blue_reels_play_count": 238,
-     "fb_reels_total_plays": 250,
-     "fb_reels_replay_count": 12,
+     "post_video_view_time": 768266,
+     "blue_reels_play_count": 271,
+     "fb_reels_total_plays": 284,
+     "fb_reels_replay_count": 13,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.9714,
-      "5": 0.9143,
-      "6": 0.8286,
-      "7": 0.7714,
-      "8": 0.7143,
-      "9": 0.6857,
-      "10": 0.6571,
-      "11": 0.6286,
-      "12": 0.5143,
-      "13": 0.4286,
-      "14": 0.4,
-      "15": 0.3429,
-      "16": 0.3429,
-      "17": 0.3429,
-      "18": 0.3714,
-      "19": 0.3714,
-      "20": 0.2857,
-      "21": 0.2857,
-      "22": 0.2857,
-      "23": 0.2857,
-      "24": 0.2571,
-      "25": 0.2571,
-      "26": 0.2286,
-      "27": 0.2,
-      "28": 0.1429,
-      "29": 0.1429,
-      "30": 0.1143,
-      "31": 0.1429,
-      "32": 0.1143,
-      "33": 0.0857,
-      "34": 0.0857,
-      "35": 0.1143,
-      "36": 0.1143
+      "4": 0.9744,
+      "5": 0.8974,
+      "6": 0.7436,
+      "7": 0.6923,
+      "8": 0.641,
+      "9": 0.6154,
+      "10": 0.5897,
+      "11": 0.5641,
+      "12": 0.4615,
+      "13": 0.3846,
+      "14": 0.359,
+      "15": 0.3077,
+      "16": 0.3077,
+      "17": 0.3077,
+      "18": 0.3333,
+      "19": 0.3333,
+      "20": 0.2564,
+      "21": 0.2564,
+      "22": 0.2564,
+      "23": 0.2564,
+      "24": 0.2308,
+      "25": 0.2308,
+      "26": 0.2051,
+      "27": 0.1795,
+      "28": 0.1282,
+      "29": 0.1282,
+      "30": 0.1026,
+      "31": 0.1282,
+      "32": 0.1026,
+      "33": 0.0769,
+      "34": 0.0769,
+      "35": 0.1026,
+      "36": 0.1026
+     },
+     "post_video_followers": 0
+    }
+   },
+   {
+    "id": "1788308915563822",
+    "kind": "review-quiz",
+    "label": "hammock, lantern, sparkle, pebble, simmer",
+    "fb_mode": "live",
+    "title": "🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?\n🧠 Quick Qui",
+    "published": "2026-12-17T04:49:12+0000",
+    "length_s": 35.066,
+    "url": "/reel/1788308915563822/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 2055,
+     "post_video_social_actions": {},
+     "post_video_view_time": 419334,
+     "blue_reels_play_count": 204,
+     "fb_reels_total_plays": 214,
+     "fb_reels_replay_count": 10,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0.6667,
+      "6": 0.6,
+      "7": 0.4667,
+      "8": 0.4667,
+      "9": 0.4667,
+      "10": 0.4667,
+      "11": 0.4667,
+      "12": 0.3333,
+      "13": 0.3333,
+      "14": 0.3333,
+      "15": 0.3333,
+      "16": 0.3333,
+      "17": 0.3333,
+      "18": 0.3333,
+      "19": 0.3333,
+      "20": 0.3333,
+      "21": 0.3333,
+      "22": 0.3333,
+      "23": 0.3333,
+      "24": 0.2667,
+      "25": 0.2667,
+      "26": 0.2667,
+      "27": 0.2667,
+      "28": 0.2667,
+      "29": 0.2667,
+      "30": 0.2667,
+      "31": 0.2667,
+      "32": 0.2667,
+      "33": 0.2,
+      "34": 0.2,
+      "35": 0.1333,
+      "36": 0.1333
      },
      "post_video_followers": 0
     }
@@ -5292,10 +5381,6 @@
   ],
   "daily": {
    "page_follows": [
-    {
-     "day": "2026-09-19",
-     "value": 6
-    },
     {
      "day": "2026-09-20",
      "value": 6
@@ -5643,13 +5728,13 @@
     {
      "day": "2026-12-15",
      "value": 362
+    },
+    {
+     "day": "2026-12-16",
+     "value": 359
     }
    ],
    "page_daily_follows_unique": [
-    {
-     "day": "2026-09-19",
-     "value": 0
-    },
     {
      "day": "2026-09-20",
      "value": 0
@@ -5997,13 +6082,13 @@
     {
      "day": "2026-12-15",
      "value": 0
+    },
+    {
+     "day": "2026-12-16",
+     "value": 0
     }
    ],
    "page_post_engagements": [
-    {
-     "day": "2026-09-19",
-     "value": 0
-    },
     {
      "day": "2026-09-20",
      "value": 0
@@ -6351,13 +6436,13 @@
     {
      "day": "2026-12-15",
      "value": 6
+    },
+    {
+     "day": "2026-12-16",
+     "value": 2
     }
    ],
    "page_video_views": [
-    {
-     "day": "2026-09-19",
-     "value": 0
-    },
     {
      "day": "2026-09-20",
      "value": 0
@@ -6705,6 +6790,10 @@
     {
      "day": "2026-12-15",
      "value": 67
+    },
+    {
+     "day": "2026-12-16",
+     "value": 60
     }
    ]
   }
@@ -6713,7 +6802,7 @@
   "account": {
    "username": "daily_english_mn",
    "followers": 11,
-   "posts": 44
+   "posts": 45
   },
   "videos": [
    {
@@ -7608,15 +7697,15 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 7,
-     "reach": 6,
+     "views": 11,
+     "reach": 10,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 2502,
-     "ig_reels_video_view_total_time": 17517
+     "ig_reels_avg_watch_time": 2279,
+     "ig_reels_video_view_total_time": 25077
     }
    },
    {
@@ -7629,15 +7718,36 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 13,
-     "reach": 11,
+     "views": 20,
+     "reach": 16,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 1175,
-     "ig_reels_video_view_total_time": 15281
+     "ig_reels_avg_watch_time": 2378,
+     "ig_reels_video_view_total_time": 45185
+    }
+   },
+   {
+    "id": "18161812504524123",
+    "kind": "review-quiz",
+    "label": "hammock, lantern, sparkle, pebble, simmer",
+    "title": "🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?\n🧠 Quick Qui",
+    "published": "2026-12-17T04:49:02+0000",
+    "url": "https://www.instagram.com/reel/DhBYwevzqSr/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 18,
+     "reach": 13,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 1144,
+     "ig_reels_video_view_total_time": 17174
     }
    }
   ]
