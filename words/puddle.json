@@ -1,0 +1,50 @@
+{
+ "word": "puddle",
+ "ipa": "/ˈpʌdəl/",
+ "pos": "noun",
+ "vi": "vũng nước",
+ "meaning": "A small pool of water on the ground, usually after rain.",
+ "mean_say": "a small pool of water on the ground, usually after rain.",
+ "example": "The kids jumped in every puddle on the way home.",
+ "ex_say": "The kids jumped in every puddle on the way home.",
+ "forms": [
+  "puddle"
+ ],
+ "ph": "pˈʌdəl",
+ "syl": [
+  "pˈʌ",
+  "dəl"
+ ],
+ "chips": [
+  "pud",
+  "dle"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "PUD",
+   true
+  ],
+  [
+   "-ul",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"u\" is short, like in \"cup\".",
+ "note_say": "The stress is on the first syllable. The u is short, like in cup.",
+ "tip": "After rain, you \"step in a puddle\" or \"splash in a puddle\".",
+ "tip_say": "After rain, you can step in a puddle, or splash in a puddle.",
+ "vn_tip": "Đừng bỏ âm /l/ cuối: nói “PĂ-đồl”, không phải “păt”.",
+ "vn_tip_say": "Don't drop the soft L at the end. Say puddle, not pud.",
+ "bg": [
+  210,
+  226,
+  240
+ ],
+ "accent": [
+  50,
+  100,
+  160
+ ],
+ "scene": "A quiet street after rain with a big puddle reflecting the sky, raindrops making rings in it, yellow rubber boots beside it and a little paper boat floating across."
+}

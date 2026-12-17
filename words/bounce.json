@@ -1,0 +1,71 @@
+{
+ "word": "bounce",
+ "ipa": "/baʊns/",
+ "pos": "verb",
+ "vi": "nảy, nhún nhảy",
+ "meaning": "To jump up and down again and again, full of energy.",
+ "mean_say": "to jump up and down again and again, full of energy.",
+ "example": "The puppy bounced happily around the garden.",
+ "ex_say": "The puppy bounced happily around the garden.",
+ "forms": [
+  "bounced",
+  "bounce"
+ ],
+ "ph": "bˈaʊns",
+ "syl": [
+  "bˈaʊns"
+ ],
+ "chips": [
+  "bounce"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "BOWNSS",
+   true
+  ]
+ ],
+ "note": "One syllable. \"ou\" sounds like in \"house\".",
+ "note_say": "It's just one syllable. O U sounds like in house.",
+ "tip": "A ball bounces too: it hits the ground and jumps back up.",
+ "tip_say": "A ball bounces too. It hits the ground and jumps back up.",
+ "vn_tip": "Giữ âm /ns/ cuối, kết thúc bằng tiếng “xì” nhẹ: “BAO-n-s”, đừng nói “bao”.",
+ "vn_tip_say": "Finish with N and a soft S at the end. Say bounce, not bow.",
+ "bg": [
+  230,
+  240,
+  206
+ ],
+ "accent": [
+  80,
+  130,
+  50
+ ],
+ "scene": "A sunny garden where a red ball and a little bunny bounce up and down on the grass, with flowers nodding, a butterfly fluttering and small clouds drifting by.",
+ "card": {
+  "base": "jump",
+  "base_vi": "nhảy",
+  "base_strength": 2,
+  "fits": "Watch the puppy ___ around the garden.",
+  "words": [
+   {
+    "word": "hop",
+    "vi": "nhảy lò cò",
+    "level": "casual",
+    "strength": 2
+   },
+   {
+    "word": "bounce",
+    "vi": "nảy, nhún nhảy",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "bound",
+    "vi": "nhảy vọt",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

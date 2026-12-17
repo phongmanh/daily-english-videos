@@ -1,0 +1,76 @@
+{
+ "word": "hearty",
+ "ipa": "/ˈhɑrti/",
+ "pos": "adjective",
+ "vi": "thịnh soạn, no nê",
+ "meaning": "Big, warm and filling (about a meal).",
+ "mean_say": "big, warm and filling (about a meal).",
+ "example": "We had a hearty breakfast before the long walk.",
+ "ex_say": "We had a hearty breakfast before the long walk.",
+ "forms": [
+  "hearty"
+ ],
+ "ph": "hˈɑːɹɾi",
+ "syl": [
+  "hˈɑːɹ",
+  "ɾi"
+ ],
+ "chips": [
+  "hear",
+  "ty"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "HAR",
+   true
+  ],
+  [
+   "-tee",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"ear\" sounds like \"ar\" in \"car\".",
+ "note_say": "The stress is on the first syllable. E A R sounds like A R in car.",
+ "tip": "A \"hearty laugh\" is a loud, happy, warm laugh.",
+ "tip_say": "A hearty laugh is a loud, happy, warm laugh.",
+ "vn_tip": "Đọc “ear” thành /ɑr/ như trong “car”: “HAR-ti”, không đọc “hia-ti” như “hear”.",
+ "vn_tip_say": "Say it like car, not like hear. Hearty.",
+ "bg": [
+  248,
+  228,
+  204
+ ],
+ "accent": [
+  170,
+  88,
+  40
+ ],
+ "scene": "A wooden table by a sunny window with a hearty breakfast: eggs and bacon in a pan, a stack of toast, a bowl of soup and a mug, with steam curling up and butter slowly melting.",
+ "card": {
+  "base": "big",
+  "base_vi": "nhiều, to",
+  "base_strength": 2,
+  "fits": "We had a ___ breakfast before the long walk.",
+  "words": [
+   {
+    "word": "filling",
+    "vi": "no bụng",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "hearty",
+    "vi": "thịnh soạn, no nê",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "substantial",
+    "vi": "đầy đủ, nhiều",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

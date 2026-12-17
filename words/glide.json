@@ -1,0 +1,71 @@
+{
+ "word": "glide",
+ "ipa": "/ɡlaɪd/",
+ "pos": "verb",
+ "vi": "lướt, lượn nhẹ",
+ "meaning": "To move smoothly and quietly, with no effort.",
+ "mean_say": "to move smoothly and quietly, with no effort.",
+ "example": "Two swans glided across the calm lake.",
+ "ex_say": "Two swans glided across the calm lake.",
+ "forms": [
+  "glided",
+  "glide"
+ ],
+ "ph": "ɡlˈaɪd",
+ "syl": [
+  "ɡlˈaɪd"
+ ],
+ "chips": [
+  "glide"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "GLYDE",
+   true
+  ]
+ ],
+ "note": "One syllable. Rhymes with \"ride\" and \"side\".",
+ "note_say": "It's just one syllable. It rhymes with ride and side.",
+ "tip": "Birds glide in the air, and skaters glide on ice.",
+ "tip_say": "Birds glide in the air, and skaters glide on ice.",
+ "vn_tip": "Giữ âm /d/ cuối thật nhẹ: “GLAI-d”, đừng nói “glai”.",
+ "vn_tip_say": "Don't drop the D at the end. Say glide, not gly.",
+ "bg": [
+  214,
+  232,
+  236
+ ],
+ "accent": [
+  40,
+  110,
+  130
+ ],
+ "scene": "Two white swans gliding slowly across a calm lake at sunrise, leaving soft V-shaped ripples, with reeds, lily pads and a few birds gliding in the pink sky.",
+ "card": {
+  "base": "move",
+  "base_vi": "di chuyển",
+  "base_strength": 2,
+  "fits": "Two swans ___ slowly across the calm lake.",
+  "words": [
+   {
+    "word": "float",
+    "vi": "trôi",
+    "level": "everyday",
+    "strength": 2
+   },
+   {
+    "word": "glide",
+    "vi": "lướt nhẹ",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "sail",
+    "vi": "lướt (như thuyền)",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}
