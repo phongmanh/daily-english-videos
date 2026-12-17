@@ -1,0 +1,76 @@
+{
+ "word": "toasty",
+ "ipa": "/ˈtoʊsti/",
+ "pos": "adjective",
+ "vi": "ấm áp, ấm sực",
+ "meaning": "Warm and comfortable, in a nice way.",
+ "mean_say": "warm and comfortable, in a nice way.",
+ "example": "It's nice and toasty by the fire.",
+ "ex_say": "It's nice and toasty by the fire.",
+ "forms": [
+  "toasty"
+ ],
+ "ph": "tˈoʊsti",
+ "syl": [
+  "tˈoʊ",
+  "sti"
+ ],
+ "chips": [
+  "toas",
+  "ty"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "TOH",
+   true
+  ],
+  [
+   "-stee",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"oa\" sounds like \"oh\".",
+ "note_say": "The stress is on the first syllable. O A sounds like oh.",
+ "tip": "It comes from \"toast\": warm like fresh toast.",
+ "tip_say": "It comes from toast. Warm, like fresh toast.",
+ "vn_tip": "Âm “oa” là /oʊ/ tròn môi như “ô-u”: “TÔU-sti”, đừng đọc “toa-xì”.",
+ "vn_tip_say": "Round your lips for the oh sound. Say toasty, not twa-sty.",
+ "bg": [
+  250,
+  224,
+  200
+ ],
+ "accent": [
+  184,
+  74,
+  40
+ ],
+ "scene": "A cozy fireplace with crackling flames, a pair of wool socks drying on the mantel, a cat curled up asleep on a rug and a mug of cocoa steaming on a stool.",
+ "card": {
+  "base": "warm",
+  "base_vi": "ấm",
+  "base_strength": 2,
+  "fits": "It's nice and ___ by the fire.",
+  "words": [
+   {
+    "word": "toasty",
+    "vi": "ấm sực",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "cozy",
+    "vi": "ấm cúng",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "snug",
+    "vi": "ấm áp, dễ chịu",
+    "level": "everyday",
+    "strength": 3
+   }
+  ]
+ }
+}
