@@ -703,6 +703,20 @@
    "made_at": "2026-12-17T19:44:46+00:00",
    "word": "sprinkle",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "tnA8wYee1tA",
+   "facebook_id": "1164594339825092",
+   "instagram_id": "",
+   "publish_at": "2026-12-18T12:00:00+07:00",
+   "made_at": "2026-12-17T19:47:36+00:00",
+   "words": [
+    "pebble",
+    "nibble"
+   ],
+   "style": "recall",
+   "fb_mode": "scheduled"
   }
  ]
 }
