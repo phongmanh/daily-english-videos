@@ -693,6 +693,16 @@
    ],
    "style": "quiz",
    "fb_mode": "live"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "inwalw6c16k",
+   "facebook_id": "1539345704720641",
+   "instagram_id": "",
+   "publish_at": "2026-12-18T18:00:00+07:00",
+   "made_at": "2026-12-17T19:44:46+00:00",
+   "word": "sprinkle",
+   "fb_mode": "scheduled"
   }
  ]
 }
