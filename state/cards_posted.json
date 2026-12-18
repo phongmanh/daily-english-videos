@@ -105,6 +105,12 @@
    "slot": "2026-12-19T07:00:00+07:00",
    "facebook_id": "122114717247563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "angry",
+   "slot": "2026-12-20T07:00:00+07:00",
+   "facebook_id": "122115125469563932",
+   "state": "SCHEDULED"
   }
  ]
 }
