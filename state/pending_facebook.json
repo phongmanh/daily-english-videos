@@ -9,20 +9,5 @@
   "video": "hearty.mp4",
   "publish_at": "2026-12-19T18:00:00+07:00",
   "created": 1797623073
- },
- {
-  "run_id": "50374732809",
-  "artifact": "review-pebble-hammock-vivid-sparkle-crisp",
-  "kind": "review",
-  "words": [
-   "pebble",
-   "hammock",
-   "vivid",
-   "sparkle",
-   "crisp"
-  ],
-  "video": "review.mp4",
-  "publish_at": "2026-12-19T12:00:00+07:00",
-  "created": 1797623251
  }
 ]
