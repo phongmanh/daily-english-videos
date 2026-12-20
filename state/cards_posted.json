@@ -117,6 +117,12 @@
    "slot": "2026-12-21T07:00:00+07:00",
    "facebook_id": "122115540747563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "beautiful",
+   "slot": "2026-12-22T07:00:00+07:00",
+   "facebook_id": "122115997137563932",
+   "state": "SCHEDULED"
   }
  ]
 }
