@@ -123,6 +123,13 @@
    "slot": "2026-12-22T07:00:00+07:00",
    "facebook_id": "122115997137563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "move",
+   "slot": "2026-12-23T07:00:00+07:00",
+   "facebook_id": "122116450395563932",
+   "state": "SCHEDULED",
+   "word": "glide"
   }
  ]
 }
