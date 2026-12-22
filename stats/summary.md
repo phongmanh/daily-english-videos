@@ -1,11 +1,11 @@
 # Daily English stats
-Updated 2026-12-21 16:09 (Vietnam time). Last 90 days.
+Updated 2026-12-22 16:09 (Vietnam time). Last 90 days.
 
 ## Followers
 | Platform | Followers | Total views |
 |---|---|---|
-| YouTube | 6 | 3,208 |
-| Facebook | 368 | |
+| YouTube | 6 | 3,214 |
+| Facebook | 374 | |
 | Instagram | 13 | |
 
 ## YouTube videos
@@ -26,7 +26,7 @@ Updated 2026-12-21 16:09 (Vietnam time). Last 90 days.
 | 2026-11-26 | review-recall | drowsy, unwind | 6 | 1 | 0 | 37 | 111.7 | 0 |
 | 2026-11-26 | word | soothing | 4 | 1 | 0 | 17 | 39.4 | 0 |
 | 2026-11-27 | review-quiz | sip, breeze, unwind, soothing, doze | 28 | 1 | 0 | 12 | 39.8 | 0 |
-| 2026-11-27 | word | linger | 8 | 1 | 0 | 24 | 60.3 | 0 |
+| 2026-11-27 | word | linger | 11 | 1 | 0 | 24 | 60.3 | 0 |
 | 2026-11-28 | review-recall | unwind, soothing | 24 | 0 | 0 | 12 | 37.6 | 0 |
 | 2026-11-28 | long | stroll, sip, doze, soothing, linger | 1 | 1 | 0 | 144 | 62.1 | 0 |
 | 2026-11-29 | review-story | rainy-evening | 8 | 0 | 0 | 38 | 99.8 | 0 |
@@ -67,22 +67,28 @@ Updated 2026-12-21 16:09 (Vietnam time). Last 90 days.
 | 2026-12-16 | review-recall | chirp, sparkle | 32 | 0 | 0 | 23 | 69.6 | 0 |
 | 2026-12-16 | word | pebble | 76 | 4 | 0 | 10 | 39.2 | 1 |
 | 2026-12-17 | review-quiz | hammock, lantern, sparkle, pebble, simmer | 25 | 0 | 0 | 10 | 28.2 | 0 |
-| 2026-12-17 | word | sturdy | 76 | 1 | 0 | 38 | 149.9 | 0 |
-| 2026-12-18 | review-recall | pebble, nibble | 36 | 1 | 0 | 27 | 83.2 | 1 |
+| 2026-12-17 | word | sturdy | 79 | 1 | 0 | 40 | 155.0 | 0 |
+| 2026-12-18 | review-recall | pebble, nibble | 35 | 1 | 0 | 27 | 83.2 | 1 |
 | 2026-12-18 | word | sprinkle | 9 | 0 | 0 | 16 | 59.9 | 0 |
-| 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | 23 | 0 | 0 | 17 | 52.7 | 0 |
+| 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | 24 | 1 | 0 | 17 | 52.7 | 0 |
 
-Where YouTube views come from: SHORTS 2,880, YT_SEARCH 207, SUBSCRIBER 44, YT_OTHER_PAGE 26, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, PLAYLIST 2, NO_LINK_OTHER 1
+Where YouTube views come from: SHORTS 2,878, YT_SEARCH 215, SUBSCRIBER 44, YT_OTHER_PAGE 26, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, PLAYLIST 2, NO_LINK_OTHER 1
 
 ## Facebook videos
 | Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-23 | manual | 5 Calm English Words with Pronunciation  | by hand | ~248 | 7.4 | 4 | 0 | 0 |
+| 2026-11-23 | manual | serene – how to pronounce it | by hand | ~225 | 3.0 | 3 | 0 | 0 |
 | 2026-11-23 | manual | cozy – how to pronounce it   | by hand | ~235 | 3.5 | 3 | 0 | 0 |
 | 2026-11-23 | manual | breeze – how to pronounce it | by hand | ~237 | 3.6 | 4 | 1 | 0 |
 | 2026-11-24 | manual | drowsy – how to pronounce it 🌙   | by hand | 263 | 3.9 | 11 | 3 | 0 |
 | 2026-11-24 | manual | unwind – how to pronounce it 🌴 | by hand | 270 | 4.5 | 15 | 4 | 0 |
 | 2026-11-24 | word | stroll | scheduled | 8 | 12.7 | 2 | 0 | 0 |
+| 2026-11-25 | word | sip | scheduled | 11 | 7.7 | 1 | 0 | 0 |
+| 2026-11-25 | word | doze | scheduled | 18 | 8.2 | 1 | 0 | 0 |
+| 2026-11-25 | review-quiz | serene, cozy, stroll, drowsy, breeze | scheduled | 20 | 8.0 | 2 | 0 | 0 |
+| 2026-11-26 | word | soothing | scheduled | 34 | 11.7 | 2 | 0 | 0 |
+| 2026-11-26 | review-recall | drowsy, unwind | scheduled | 12 | 13.6 | 2 | 0 | 0 |
 | 2026-11-27 | word | linger | scheduled | 14 | 6.5 | 2 | 0 | 0 |
 | 2026-11-27 | review-quiz | sip, breeze, unwind, soothing, doze | scheduled | 15 | 11.2 | 2 | 0 | 0 |
 | 2026-11-28 | long | stroll, sip, doze, soothing, linger | scheduled | 9 | 45.8 | 1 | 0 | 0 |
@@ -92,15 +98,19 @@ Where YouTube views come from: SHORTS 2,880, YT_SEARCH 207, SUBSCRIBER 44, YT_OT
 | 2026-11-30 | word | gentle | scheduled | 33 | 8.6 | 1 | 0 | 0 |
 | 2026-11-30 | review-recall | doze, bloom | scheduled | 8 | 7.2 | 1 | 0 | 0 |
 | 2026-12-01 | word | drizzle | scheduled | 19 | 10.8 | 1 | 0 | 0 |
+| 2026-12-01 | review-quiz | linger, sip, gentle, bloom, stroll | scheduled | 8 | 6.4 | 1 | 0 | 0 |
 | 2026-12-01 | manual | 🧠 Quick Quiz: Can you get 3/3? | by hand | 253 | 1.9 | 3 | 0 | 0 |
 | 2026-12-01 | review-recall | unwind, drowsy | scheduled | 15 | 5.9 | 1 | 0 | 0 |
 | 2026-12-01 | word | picnic | scheduled | 21 | 6.9 | 2 | 0 | 0 |
 | 2026-12-03 | review-story | after-work | live | 27 | 10.1 | 2 | 0 | 1 |
+| 2026-12-03 | word | wander | live | 31 | 9.4 | 5 | 0 | 1 |
+| 2026-12-03 | word | snuggle | scheduled | 18 | 8.1 | 1 | 0 | 0 |
 | 2026-12-03 | review-recall | linger, stroll | scheduled | 20 | 8.5 | 2 | 0 | 2 |
 | 2026-12-05 | review-quiz | wander, picnic, gentle, sip, linger | live | 31 | 9.1 | 2 | 0 | 0 |
 | 2026-12-05 | word | meadow | live | 223 | 4.2 | 5 | 0 | 1 |
 | 2026-12-05 | word | fluffy | scheduled | 288 | 2.6 | 1 | 0 | 1 |
 | 2026-12-05 | review-story | slow-afternoon | scheduled | 244 | 3.9 | 3 | 0 | 0 |
+| 2026-12-07 | review-quiz | picnic, fluffy, bloom, soothing, linger | live | 260 | 3.4 | 7 | 0 | 1 |
 | 2026-12-07 | word | drift | live | 229 | 3.0 | 5 | 0 | 0 |
 | 2026-12-07 | word | lantern | scheduled | 230 | 3.4 | 4 | 0 | 0 |
 | 2026-12-07 | review-story | sunday-park | scheduled | 252 | 3.8 | 6 | 0 | 0 |
@@ -115,21 +125,23 @@ Where YouTube views come from: SHORTS 2,880, YT_SEARCH 207, SUBSCRIBER 44, YT_OT
 | 2026-12-13 | review-quiz | meadow, simmer, drift, nibble, sparkle | live | 214 | 2.7 | 2 | 0 | 0 |
 | 2026-12-13 | word | hammock | live | 223 | 2.8 | 3 | 0 | 0 |
 | 2026-12-14 | word | crisp | scheduled | 260 | 3.0 | 3 | 0 | 0 |
-| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | live | 233 | 3.1 | 1 | 0 | 0 |
+| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | live | 235 | 3.1 | 1 | 0 | 0 |
 | 2026-12-15 | word | chirp | live | 120 | 3.8 | 0 | 0 | 0 |
 | 2026-12-15 | word | pebble | scheduled | 199 | 3.1 | 0 | 0 | 0 |
 | 2026-12-15 | review-recall | chirp, sparkle | scheduled | 273 | 2.8 | 1 | 0 | 0 |
 | 2026-12-17 | review-quiz | hammock, lantern, sparkle, pebble, simmer | live | 227 | 2.1 | 0 | 0 | 0 |
 | 2026-12-17 | word | sturdy | live | 10 | 7.0 | 1 | 0 | 0 |
-| 2026-12-17 | word | sprinkle | scheduled | 170 | 2.6 | 2 | 0 | 0 |
+| 2026-12-17 | word | sprinkle | scheduled | 171 | 2.8 | 2 | 0 | 0 |
 | 2026-12-17 | review-recall | pebble, nibble | scheduled | 193 | 4.2 | 4 | 0 | 0 |
 | 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | live | 205 | 3.2 | 0 | 0 | 0 |
-| 2026-12-19 | word | hearty | live | 441 | 3.7 | 3 | 0 | 0 |
-| 2026-12-19 | word | puddle | scheduled | 496 | 3.0 | 4 | 0 | 1 |
-| 2026-12-19 | review-recall | pebble, simmer | scheduled | 456 | 3.0 | 4 | 0 | 0 |
-| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | live | 315 | 3.3 | 2 | 0 | 1 |
+| 2026-12-19 | word | hearty | live | 455 | 3.7 | 3 | 0 | 0 |
+| 2026-12-19 | word | puddle | scheduled | 506 | 3.0 | 4 | 0 | 1 |
+| 2026-12-19 | review-recall | pebble, simmer | scheduled | 458 | 3.0 | 4 | 0 | 0 |
+| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | live | 639 | 2.6 | 2 | 0 | 1 |
+| 2026-12-21 | word | toasty | live | 168 | 4.5 | 0 | 0 | 0 |
+| 2026-12-21 | review-recall | hammock, sturdy | scheduled | 140 | 5.5 | 3 | 0 | 1 |
 
-(24 Facebook videos with no plays are not shown.)
+(14 Facebook videos with no plays are not shown.)
 
 ## Instagram Reels
 | Published | Kind | Word(s) | Views | Reach | Likes | Saves | Shares | Avg watch (s) |
@@ -185,5 +197,7 @@ Where YouTube views come from: SHORTS 2,880, YT_SEARCH 207, SUBSCRIBER 44, YT_OT
 | 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | 45 | 35 | 0 | 0 | 0 | 5.5 |
 | 2026-12-19 | word | hearty | 87 | 82 | 1 | 1 | 0 | 1.6 |
 | 2026-12-20 | review-recall | pebble, simmer | 35 | 34 | 0 | 0 | 0 | 2.0 |
-| 2026-12-20 | word | puddle | 27 | 21 | 1 | 2 | 0 | 3.3 |
-| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | 32 | 25 | 0 | 1 | 0 | 5.2 |
+| 2026-12-20 | word | puddle | 28 | 22 | 1 | 2 | 0 | 3.2 |
+| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | 40 | 33 | 0 | 1 | 0 | 4.4 |
+| 2026-12-21 | word | toasty | 19 | 17 | 1 | 0 | 0 | 2.1 |
+| 2026-12-22 | review-recall | hammock, sturdy | 73 | 65 | 0 | 0 | 0 | 1.8 |
