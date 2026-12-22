@@ -130,6 +130,13 @@
    "facebook_id": "122116450395563932",
    "state": "SCHEDULED",
    "word": "glide"
+  },
+  {
+   "card": "jump",
+   "slot": "2026-12-24T07:00:00+07:00",
+   "facebook_id": "122116806945563932",
+   "state": "SCHEDULED",
+   "word": "bounce"
   }
  ]
 }
