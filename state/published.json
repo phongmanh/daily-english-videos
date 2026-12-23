@@ -872,6 +872,20 @@
    "made_at": "2026-12-23T19:44:41+00:00",
    "word": "seashell",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "KyJ3JLWnKHc",
+   "facebook_id": "1026886753823438",
+   "instagram_id": "",
+   "publish_at": "2026-12-24T12:00:00+07:00",
+   "made_at": "2026-12-23T20:02:19+00:00",
+   "words": [
+    "toasty",
+    "glide"
+   ],
+   "style": "recall",
+   "fb_mode": "scheduled"
   }
  ]
 }
