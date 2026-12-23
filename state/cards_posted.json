@@ -137,6 +137,12 @@
    "facebook_id": "122116806945563932",
    "state": "SCHEDULED",
    "word": "bounce"
+  },
+  {
+   "card": "hungry",
+   "slot": "2026-12-25T07:00:00+07:00",
+   "facebook_id": "122117188917563932",
+   "state": "SCHEDULED"
   }
  ]
 }
