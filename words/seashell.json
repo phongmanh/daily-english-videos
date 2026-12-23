@@ -1,0 +1,51 @@
+{
+ "word": "seashell",
+ "ipa": "/ˈsiʃɛl/",
+ "pos": "noun",
+ "vi": "vỏ sò, vỏ ốc biển",
+ "meaning": "The hard shell of a small sea animal, often found on the beach.",
+ "mean_say": "the hard shell of a small sea animal, often found on the beach.",
+ "example": "We collected pretty seashells on the beach.",
+ "ex_say": "We collected pretty seashells on the beach.",
+ "forms": [
+  "seashells",
+  "seashell"
+ ],
+ "ph": "sˈiːʃɛl",
+ "syl": [
+  "sˈiː",
+  "ʃɛl"
+ ],
+ "chips": [
+  "sea",
+  "shell"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SEE",
+   true
+  ],
+  [
+   "-shell",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"sh\" like in \"she\".",
+ "note_say": "The stress is on the first syllable. S H sounds like in she.",
+ "tip": "You can just say \"shell\": \"I found a shell on the beach.\"",
+ "tip_say": "You can just say shell. I found a shell on the beach.",
+ "vn_tip": "Phân biệt /s/ và /ʃ/: “SEE” nói thẳng, “shell” chu môi ra như “suỵt”. Đừng nói “xi-xeo”.",
+ "vn_tip_say": "Say S for sea, then push your lips out for S H in shell. Seashell.",
+ "bg": [
+  246,
+  232,
+  214
+ ],
+ "accent": [
+  60,
+  120,
+  150
+ ],
+ "scene": "A sunny beach with pretty seashells and a starfish on the wet sand, gentle waves sliding in and out, a little crab walking by and a sailboat far away."
+}

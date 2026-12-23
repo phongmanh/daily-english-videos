@@ -1,0 +1,76 @@
+{
+ "word": "cheerful",
+ "ipa": "/ˈtʃɪrfəl/",
+ "pos": "adjective",
+ "vi": "vui vẻ, tươi tắn",
+ "meaning": "Happy and bright, and making others feel happy too.",
+ "mean_say": "happy and bright, and making others feel happy too.",
+ "example": "She always has a cheerful smile.",
+ "ex_say": "She always has a cheerful smile.",
+ "forms": [
+  "cheerful"
+ ],
+ "ph": "tʃˈɪɹfəl",
+ "syl": [
+  "tʃˈɪɹ",
+  "fəl"
+ ],
+ "chips": [
+  "cheer",
+  "ful"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "CHEER",
+   true
+  ],
+  [
+   "-ful",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"-ful\" is short and soft.",
+ "note_say": "The stress is on the first syllable. The F U L at the end is short and soft.",
+ "tip": "Places and colors can be cheerful too: \"a cheerful yellow room\".",
+ "tip_say": "Places and colors can be cheerful too. A cheerful yellow room.",
+ "vn_tip": "Âm “ch” bật hơi, và âm cuối “-ful” nhẹ, không đọc “phun”: “CHIA-fồl”.",
+ "vn_tip_say": "Say the end softly, ful, not fool. Cheerful.",
+ "bg": [
+  252,
+  238,
+  196
+ ],
+ "accent": [
+  196,
+  120,
+  20
+ ],
+ "scene": "A bright, cheerful kitchen window with sunflowers in a jar, colorful bunting swaying, a yellow teapot and a little bird hopping on the sill in the morning sun.",
+ "card": {
+  "base": "happy",
+  "base_vi": "vui",
+  "base_strength": 2,
+  "fits": "She always has a ___ smile.",
+  "words": [
+   {
+    "word": "bright",
+    "vi": "rạng rỡ",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "cheerful",
+    "vi": "vui vẻ, tươi tắn",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "joyful",
+    "vi": "hân hoan",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

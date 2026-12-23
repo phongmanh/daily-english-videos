@@ -1,0 +1,70 @@
+{
+ "word": "whisk",
+ "ipa": "/wɪsk/",
+ "pos": "verb",
+ "vi": "đánh (trứng, kem), khuấy nhanh",
+ "meaning": "To mix food quickly, so it becomes light and smooth.",
+ "mean_say": "to mix food quickly, so it becomes light and smooth.",
+ "example": "Whisk the eggs and sugar together.",
+ "ex_say": "Whisk the eggs and sugar together.",
+ "forms": [
+  "whisk"
+ ],
+ "ph": "wˈɪsk",
+ "syl": [
+  "wˈɪsk"
+ ],
+ "chips": [
+  "whisk"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "WISK",
+   true
+  ]
+ ],
+ "note": "One syllable. The \"h\" is silent: say \"wisk\".",
+ "note_say": "It's just one syllable. The H is silent. Say wisk.",
+ "tip": "It's also a noun: a whisk is the kitchen tool you mix with.",
+ "tip_say": "It's also a noun. A whisk is the kitchen tool you mix with.",
+ "vn_tip": "Giữ cụm âm cuối /sk/: nói “wisk”, đừng nói “guýt” hay “quýt”.",
+ "vn_tip_say": "Keep the S K at the end. Say whisk, not wis.",
+ "bg": [
+  250,
+  236,
+  210
+ ],
+ "accent": [
+  176,
+  100,
+  40
+ ],
+ "scene": "A kitchen counter with a big bowl where a whisk spins through creamy batter, with eggs, a bag of flour, a milk jug and sunlight from a window.",
+ "card": {
+  "base": "mix",
+  "base_vi": "trộn",
+  "base_strength": 2,
+  "fits": "Gently ___ the eggs and sugar together.",
+  "words": [
+   {
+    "word": "stir",
+    "vi": "khuấy",
+    "level": "everyday",
+    "strength": 2
+   },
+   {
+    "word": "whisk",
+    "vi": "đánh, khuấy nhanh",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "blend",
+    "vi": "trộn đều",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}

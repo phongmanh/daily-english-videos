@@ -1,0 +1,76 @@
+{
+ "word": "tangy",
+ "ipa": "/ˈtæŋi/",
+ "pos": "adjective",
+ "vi": "chua nhẹ, chua thanh",
+ "meaning": "Having a fresh, sharp taste, a little sour, like lemon.",
+ "mean_say": "having a fresh, sharp taste, a little sour, like lemon.",
+ "example": "This lemonade is nice and tangy.",
+ "ex_say": "This lemonade is nice and tangy.",
+ "forms": [
+  "tangy"
+ ],
+ "ph": "tˈæŋi",
+ "syl": [
+  "tˈæ",
+  "ŋi"
+ ],
+ "chips": [
+  "tan",
+  "gy"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "TANG",
+   true
+  ],
+  [
+   "-ee",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"ng\" like in \"sing\", no hard \"g\".",
+ "note_say": "The stress is on the first syllable. N G sounds like in sing, with no hard G.",
+ "tip": "Use it for food with a nice sour kick: \"a tangy sauce\".",
+ "tip_say": "Use it for food with a nice sour kick. A tangy sauce.",
+ "vn_tip": "Âm /æ/ mở miệng rộng như “e” kéo về “a”: “TENG-i”, không phải “tan-gi”.",
+ "vn_tip_say": "Open your mouth wide for the A, and don't say a hard G. Tangy.",
+ "bg": [
+  246,
+  242,
+  190
+ ],
+ "accent": [
+  150,
+  130,
+  20
+ ],
+ "scene": "A glass pitcher of lemonade on a picnic table with lemon slices, ice cubes, a striped straw and fresh lemons, with bubbles rising and leaves swaying above.",
+ "card": {
+  "base": "sour",
+  "base_vi": "chua",
+  "base_strength": 2,
+  "fits": "This lemonade is nice and ___.",
+  "words": [
+   {
+    "word": "zesty",
+    "vi": "chua thơm, tươi mát",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "tangy",
+    "vi": "chua thanh",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "tart",
+    "vi": "chua gắt nhẹ",
+    "level": "everyday",
+    "strength": 4
+   }
+  ]
+ }
+}

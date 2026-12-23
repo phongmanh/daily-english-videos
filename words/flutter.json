@@ -1,0 +1,77 @@
+{
+ "word": "flutter",
+ "ipa": "/ˈflʌtər/",
+ "pos": "verb",
+ "vi": "bay chập chờn, vỗ cánh nhẹ",
+ "meaning": "To move or fly with quick, light movements, like a butterfly's wings.",
+ "mean_say": "to move or fly with quick, light movements, like a butterfly's wings.",
+ "example": "Butterflies fluttered around the flowers.",
+ "ex_say": "Butterflies fluttered around the flowers.",
+ "forms": [
+  "fluttered",
+  "flutter"
+ ],
+ "ph": "flˈʌɾɚ",
+ "syl": [
+  "flˈʌ",
+  "ɾɚ"
+ ],
+ "chips": [
+  "flut",
+  "ter"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "FLUT",
+   true
+  ],
+  [
+   "-er",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. The \"tt\" sounds like a soft \"d\".",
+ "note_say": "The stress is on the first syllable. The double T sounds like a soft D.",
+ "tip": "Flags and leaves can flutter in the wind too.",
+ "tip_say": "Flags and leaves can flutter in the wind too.",
+ "vn_tip": "Nói liền cụm “fl” và chạm môi dưới vào răng trên: “FLĂ-đơ”, đừng nói “phờ-lát-tơ”.",
+ "vn_tip_say": "Say F L together, and touch your top teeth to your bottom lip for the F. Flutter.",
+ "bg": [
+  234,
+  228,
+  246
+ ],
+ "accent": [
+  110,
+  80,
+  170
+ ],
+ "scene": "Colorful butterflies fluttering over a flower garden full of daisies and lavender, wings opening and closing, with soft clouds drifting in a sunny sky.",
+ "card": {
+  "base": "fly",
+  "base_vi": "bay",
+  "base_strength": 2,
+  "fits": "Butterflies ___ around the flowers in the garden.",
+  "words": [
+   {
+    "word": "dance",
+    "vi": "nhảy múa (bay lượn)",
+    "level": "casual",
+    "strength": 2
+   },
+   {
+    "word": "flutter",
+    "vi": "bay chập chờn",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "flit",
+    "vi": "bay vụt qua lại",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}
