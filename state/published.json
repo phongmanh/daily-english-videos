@@ -886,6 +886,16 @@
    ],
    "style": "recall",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "zhDfCF3Kh78",
+   "facebook_id": "",
+   "instagram_id": "",
+   "publish_at": "2026-12-25T18:00:00+07:00",
+   "made_at": "2026-12-24T19:44:03+00:00",
+   "word": "whisk",
+   "fb_mode": "live"
   }
  ]
 }
