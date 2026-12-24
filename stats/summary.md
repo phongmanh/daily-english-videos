@@ -1,12 +1,12 @@
 # Daily English stats
-Updated 2026-12-23 15:54 (Vietnam time). Last 90 days.
+Updated 2026-12-24 15:59 (Vietnam time). Last 90 days.
 
 ## Followers
 | Platform | Followers | Total views |
 |---|---|---|
-| YouTube | 6 | 3,223 |
-| Facebook | 371 | |
-| Instagram | 13 | |
+| YouTube | 6 | 3,230 |
+| Facebook | 372 | |
+| Instagram | 14 | |
 
 ## YouTube videos
 (YouTube Analytics is 1-3 days behind.)
@@ -61,7 +61,7 @@ Updated 2026-12-23 15:54 (Vietnam time). Last 90 days.
 | 2026-12-13 | review-quiz | meadow, simmer, drift, nibble, sparkle | 73 | 1 | 0 | 14 | 41.5 | 0 |
 | 2026-12-13 | word | hammock | 133 | 1 | 0 | 12 | 47.4 | 0 |
 | 2026-12-14 | review-recall | fluffy, simmer | 39 | 3 | 0 | 39 | 115.7 | 0 |
-| 2026-12-14 | word | crisp | 32 | 0 | 0 | 7 | 29.9 | 0 |
+| 2026-12-14 | word | crisp | 33 | 0 | 0 | 7 | 29.9 | 0 |
 | 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | 64 | 1 | 0 | 20 | 59.6 | 0 |
 | 2026-12-15 | word | chirp | 64 | 0 | 0 | 11 | 48.5 | 0 |
 | 2026-12-16 | review-recall | chirp, sparkle | 32 | 0 | 0 | 23 | 69.6 | 0 |
@@ -71,9 +71,11 @@ Updated 2026-12-23 15:54 (Vietnam time). Last 90 days.
 | 2026-12-18 | review-recall | pebble, nibble | 34 | 1 | 0 | 27 | 83.2 | 1 |
 | 2026-12-18 | word | sprinkle | 8 | 0 | 0 | 16 | 59.9 | 0 |
 | 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | 23 | 1 | 0 | 17 | 52.7 | 0 |
-| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | 7 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | 11 | 2 | 0 | 30 | 93.7 | 0 |
+| 2026-12-21 | word | toasty | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-22 | review-recall | hammock, sturdy | 2 | 1 | 0 | 25 | 74.2 | 0 |
 
-Where YouTube views come from: SHORTS 2,885, YT_SEARCH 220, SUBSCRIBER 44, YT_OTHER_PAGE 26, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, PLAYLIST 2, NO_LINK_OTHER 1
+Where YouTube views come from: SHORTS 2,889, YT_SEARCH 221, SUBSCRIBER 44, YT_OTHER_PAGE 26, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, PLAYLIST 2, NO_LINK_OTHER 1
 
 ## Facebook videos
 | Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |
@@ -83,7 +85,7 @@ Where YouTube views come from: SHORTS 2,885, YT_SEARCH 220, SUBSCRIBER 44, YT_OT
 | 2026-11-23 | manual | cozy – how to pronounce it   | by hand | ~235 | 3.5 | 3 | 0 | 0 |
 | 2026-11-23 | manual | breeze – how to pronounce it | by hand | ~237 | 3.6 | 4 | 1 | 0 |
 | 2026-11-24 | manual | drowsy – how to pronounce it 🌙   | by hand | 263 | 3.9 | 11 | 3 | 0 |
-| 2026-11-24 | manual | unwind – how to pronounce it 🌴 | by hand | 270 | 4.5 | 15 | 4 | 0 |
+| 2026-11-24 | manual | unwind – how to pronounce it 🌴 | by hand | 271 | 4.5 | 15 | 4 | 0 |
 | 2026-11-24 | word | stroll | scheduled | 8 | 12.7 | 2 | 0 | 0 |
 | 2026-11-25 | word | sip | scheduled | 12 | 7.2 | 1 | 0 | 0 |
 | 2026-11-25 | word | doze | scheduled | 18 | 8.2 | 1 | 0 | 0 |
@@ -112,7 +114,7 @@ Where YouTube views come from: SHORTS 2,885, YT_SEARCH 220, SUBSCRIBER 44, YT_OT
 | 2026-12-05 | word | fluffy | scheduled | 288 | 2.6 | 1 | 0 | 1 |
 | 2026-12-05 | review-story | slow-afternoon | scheduled | 244 | 3.9 | 3 | 0 | 0 |
 | 2026-12-07 | review-quiz | picnic, fluffy, bloom, soothing, linger | live | 260 | 3.4 | 7 | 0 | 1 |
-| 2026-12-07 | word | drift | live | 229 | 3.0 | 5 | 0 | 0 |
+| 2026-12-07 | word | drift | live | 230 | 3.0 | 5 | 0 | 0 |
 | 2026-12-07 | word | lantern | scheduled | 230 | 3.4 | 4 | 0 | 0 |
 | 2026-12-07 | review-story | sunday-park | scheduled | 252 | 3.8 | 6 | 0 | 0 |
 | 2026-12-09 | review-quiz | bloom, gentle, fluffy, snuggle, drizzle | live | 215 | 2.5 | 4 | 0 | 0 |
@@ -134,15 +136,16 @@ Where YouTube views come from: SHORTS 2,885, YT_SEARCH 220, SUBSCRIBER 44, YT_OT
 | 2026-12-17 | word | sturdy | live | 11 | 6.4 | 1 | 0 | 0 |
 | 2026-12-17 | word | sprinkle | scheduled | 171 | 2.8 | 2 | 0 | 0 |
 | 2026-12-17 | review-recall | pebble, nibble | scheduled | 193 | 4.2 | 4 | 0 | 0 |
-| 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | live | 205 | 3.2 | 0 | 0 | 0 |
+| 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | live | 206 | 3.2 | 0 | 0 | 0 |
 | 2026-12-19 | word | hearty | live | 455 | 3.7 | 3 | 0 | 0 |
 | 2026-12-19 | word | puddle | scheduled | 508 | 3.0 | 4 | 0 | 1 |
 | 2026-12-19 | review-recall | pebble, simmer | scheduled | 458 | 3.0 | 4 | 0 | 0 |
 | 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | live | 645 | 2.6 | 2 | 0 | 1 |
-| 2026-12-21 | word | toasty | live | 171 | 4.5 | 0 | 0 | 0 |
-| 2026-12-21 | word | glide | scheduled | 224 | 3.1 | 2 | 0 | 0 |
+| 2026-12-21 | word | toasty | live | 172 | 4.5 | 0 | 0 | 0 |
+| 2026-12-21 | word | glide | scheduled | 227 | 3.1 | 2 | 0 | 0 |
 | 2026-12-21 | review-recall | hammock, sturdy | scheduled | 169 | 5.3 | 3 | 0 | 1 |
-| 2026-12-23 | review-quiz | hammock, pebble, glide, hearty, puddle | live | 235 | 1.5 | 2 | 0 | 0 |
+| 2026-12-23 | review-quiz | hammock, pebble, glide, hearty, puddle | live | 242 | 1.5 | 2 | 0 | 0 |
+| 2026-12-23 | word | bounce | live | 223 | 1.9 | 1 | 0 | 0 |
 
 (14 Facebook videos with no plays are not shown.)
 
@@ -204,5 +207,7 @@ Where YouTube views come from: SHORTS 2,885, YT_SEARCH 220, SUBSCRIBER 44, YT_OT
 | 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | 40 | 33 | 0 | 1 | 0 | 4.4 |
 | 2026-12-21 | word | toasty | 19 | 17 | 1 | 0 | 0 | 2.1 |
 | 2026-12-22 | review-recall | hammock, sturdy | 102 | 93 | 0 | 0 | 0 | 1.8 |
-| 2026-12-22 | word | glide | 8 | 7 | 0 | 0 | 0 | 6.7 |
-| 2026-12-23 | review-quiz | hammock, hearty, glide, pebble, puddle | 6 | 4 | 0 | 0 | 0 | 2.9 |
+| 2026-12-22 | word | glide | 9 | 7 | 0 | 0 | 0 | 6.1 |
+| 2026-12-23 | review-quiz | hammock, hearty, glide, pebble, puddle | 27 | 23 | 0 | 0 | 0 | 5.2 |
+| 2026-12-23 | word | bounce | 14 | 12 | 1 | 0 | 0 | 3.7 |
+| 2026-12-24 | review-recall | toasty, glide | 69 | 64 | 0 | 0 | 0 | 1.5 |
