@@ -143,6 +143,13 @@
    "slot": "2026-12-25T07:00:00+07:00",
    "facebook_id": "122117188917563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "mix",
+   "slot": "2026-12-26T07:00:00+07:00",
+   "facebook_id": "122117608731563932",
+   "state": "SCHEDULED",
+   "word": "whisk"
   }
  ]
 }
