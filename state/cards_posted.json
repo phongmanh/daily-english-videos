@@ -150,6 +150,12 @@
    "facebook_id": "122117608731563932",
    "state": "SCHEDULED",
    "word": "whisk"
+  },
+  {
+   "card": "scared",
+   "slot": "2026-12-27T07:00:00+07:00",
+   "facebook_id": "122118000057563932",
+   "state": "SCHEDULED"
   }
  ]
 }
