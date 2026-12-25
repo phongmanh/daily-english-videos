@@ -9,20 +9,5 @@
   "video": "whisk.mp4",
   "publish_at": "2026-12-25T18:00:00+07:00",
   "created": 1798141420
- },
- {
-  "run_id": "51655265611",
-  "artifact": "review-chirp-hearty-puddle-pebble-sturdy",
-  "kind": "review",
-  "words": [
-   "chirp",
-   "hearty",
-   "puddle",
-   "pebble",
-   "sturdy"
-  ],
-  "video": "review.mp4",
-  "publish_at": "2026-12-25T12:00:00+07:00",
-  "created": 1798141552
  }
 ]
