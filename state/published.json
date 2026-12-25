@@ -913,6 +913,16 @@
    ],
    "style": "quiz",
    "fb_mode": "live"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "U77sNVBSwF8",
+   "facebook_id": "920807227756216",
+   "instagram_id": "",
+   "publish_at": "2026-12-26T18:00:00+07:00",
+   "made_at": "2026-12-25T19:44:10+00:00",
+   "word": "cheerful",
+   "fb_mode": "scheduled"
   }
  ]
 }
