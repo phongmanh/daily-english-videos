@@ -1,10 +1,10 @@
 # Daily English stats
-Updated 2026-12-26 15:48 (Vietnam time). Last 90 days.
+Updated 2026-12-27 15:59 (Vietnam time). Last 90 days.
 
 ## Followers
 | Platform | Followers | Total views |
 |---|---|---|
-| YouTube | 6 | 3,328 |
+| YouTube | 6 | 3,377 |
 | Facebook | 372 | |
 | Instagram | 15 | |
 
@@ -67,21 +67,23 @@ Updated 2026-12-26 15:48 (Vietnam time). Last 90 days.
 | 2026-12-16 | review-recall | chirp, sparkle | 32 | 0 | 0 | 23 | 69.6 | 0 |
 | 2026-12-16 | word | pebble | 76 | 4 | 0 | 10 | 39.2 | 1 |
 | 2026-12-17 | review-quiz | hammock, lantern, sparkle, pebble, simmer | 25 | 0 | 0 | 10 | 28.2 | 0 |
-| 2026-12-17 | word | sturdy | 79 | 1 | 0 | 40 | 155.0 | 0 |
+| 2026-12-17 | word | sturdy | 80 | 1 | 0 | 37 | 145.7 | 0 |
 | 2026-12-18 | review-recall | pebble, nibble | 34 | 1 | 0 | 27 | 83.2 | 1 |
 | 2026-12-18 | word | sprinkle | 8 | 0 | 0 | 16 | 59.9 | 0 |
 | 2026-12-19 | review-quiz | pebble, hammock, vivid, sparkle, crisp | 23 | 1 | 0 | 17 | 52.7 | 0 |
 | 2026-12-19 | word | hearty | 1 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-20 | word | puddle | 2 | 0 | 0 | 53 | 206.3 | 0 |
-| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | 14 | 2 | 0 | 30 | 93.7 | 0 |
+| 2026-12-21 | review-quiz | nibble, pebble, chirp, sturdy, crisp | 11 | 2 | 0 | 30 | 93.7 | 0 |
 | 2026-12-21 | word | toasty | 4 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-22 | review-recall | hammock, sturdy | 5 | 1 | 0 | 16 | 48.6 | 0 |
 | 2026-12-22 | word | glide | 40 | 0 | 0 | 3 | 15.2 | 0 |
-| 2026-12-23 | review-quiz | hammock, pebble, glide, hearty, puddle | 16 | 0 | 0 | 135 | 386.4 | 0 |
-| 2026-12-23 | word | bounce | 22 | 2 | 0 | 19 | 83.2 | 0 |
-| 2026-12-24 | review-recall | toasty, glide | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-23 | review-quiz | hammock, pebble, glide, hearty, puddle | 19 | 0 | 0 | 70 | 200.9 | 0 |
+| 2026-12-23 | word | bounce | 31 | 2 | 0 | 15 | 64.6 | 0 |
+| 2026-12-24 | review-recall | toasty, glide | 9 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-24 | word | seashell | 22 | 1 | 0 | 12 | 44.8 | 0 |
+| 2026-12-25 | review-quiz | chirp, hearty, puddle, pebble, sturdy | 8 | 0 | 0 | 6 | 19.4 | 0 |
 
-Where YouTube views come from: SHORTS 2,971, YT_SEARCH 235, SUBSCRIBER 44, YT_OTHER_PAGE 26, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, PLAYLIST 2, NO_LINK_OTHER 1
+Where YouTube views come from: SHORTS 3,015, YT_SEARCH 237, SUBSCRIBER 45, YT_OTHER_PAGE 26, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, NO_LINK_OTHER 2, PLAYLIST 2, EXT_URL 1
 
 ## Facebook videos
 | Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |
@@ -122,7 +124,7 @@ Where YouTube views come from: SHORTS 2,971, YT_SEARCH 235, SUBSCRIBER 44, YT_OT
 | 2026-12-07 | review-quiz | picnic, fluffy, bloom, soothing, linger | live | 261 | 3.4 | 7 | 0 | 1 |
 | 2026-12-07 | word | drift | live | 230 | 3.0 | 5 | 0 | 0 |
 | 2026-12-07 | word | lantern | scheduled | 230 | 3.4 | 4 | 0 | 0 |
-| 2026-12-07 | review-story | sunday-park | scheduled | 252 | 3.8 | 6 | 0 | 0 |
+| 2026-12-07 | review-story | sunday-park | scheduled | 253 | 3.8 | 6 | 0 | 0 |
 | 2026-12-09 | review-quiz | bloom, gentle, fluffy, snuggle, drizzle | live | 215 | 2.5 | 4 | 0 | 0 |
 | 2026-12-09 | word | sparkle | live | 223 | 2.7 | 4 | 0 | 0 |
 | 2026-12-09 | word | vivid | scheduled | 227 | 3.1 | 5 | 0 | 0 |
@@ -152,13 +154,15 @@ Where YouTube views come from: SHORTS 2,971, YT_SEARCH 235, SUBSCRIBER 44, YT_OT
 | 2026-12-21 | review-recall | hammock, sturdy | scheduled | 169 | 5.3 | 3 | 0 | 1 |
 | 2026-12-23 | review-quiz | hammock, pebble, glide, hearty, puddle | live | 242 | 1.5 | 2 | 0 | 0 |
 | 2026-12-23 | word | bounce | live | 224 | 1.9 | 1 | 0 | 0 |
-| 2026-12-23 | word | seashell | scheduled | 228 | 2.1 | 2 | 0 | 0 |
+| 2026-12-23 | word | seashell | scheduled | 229 | 2.1 | 2 | 0 | 0 |
 | 2026-12-23 | review-recall | toasty, glide | scheduled | 1 | 136.6 | 0 | 0 | 0 |
 | 2026-12-25 | review-quiz | chirp, hearty, puddle, pebble, sturdy | live | 212 | 2.8 | 0 | 0 | 0 |
-| 2026-12-25 | word | whisk | live | 224 | 3.2 | 2 | 0 | 0 |
-| 2026-12-25 | review-recall | pebble, toasty | scheduled | 102 | 2.3 | 1 | 0 | 0 |
+| 2026-12-25 | word | whisk | live | 230 | 3.2 | 2 | 0 | 0 |
+| 2026-12-25 | word | cheerful | scheduled | 165 | 3.1 | 2 | 0 | 0 |
+| 2026-12-25 | review-recall | pebble, toasty | scheduled | 107 | 2.4 | 1 | 0 | 0 |
+| 2026-12-27 | review-quiz | sprinkle, bounce, sturdy, toasty, glide | live | 128 | 2.6 | 0 | 0 | 0 |
 
-(10 Facebook videos with no plays are not shown.)
+(8 Facebook videos with no plays are not shown.)
 
 ## Instagram Reels
 | Published | Kind | Word(s) | Views | Reach | Likes | Saves | Shares | Avg watch (s) |
@@ -223,6 +227,8 @@ Where YouTube views come from: SHORTS 2,971, YT_SEARCH 235, SUBSCRIBER 44, YT_OT
 | 2026-12-23 | word | bounce | 14 | 12 | 1 | 0 | 0 | 3.7 |
 | 2026-12-24 | review-recall | toasty, glide | 75 | 67 | 0 | 0 | 0 | 1.5 |
 | 2026-12-24 | word | seashell | 23 | 21 | 0 | 0 | 0 | 2.4 |
-| 2026-12-25 | review-quiz | chirp, hearty, puddle, pebble, sturdy | 18 | 19 | 0 | 0 | 0 | 0.9 |
+| 2026-12-25 | review-quiz | chirp, hearty, puddle, pebble, sturdy | 20 | 20 | 0 | 0 | 0 | 1.0 |
 | 2026-12-25 | word | whisk | 39 | 38 | 1 | 0 | 5 | 2.6 |
-| 2026-12-26 | review-recall | pebble, toasty | 1 | 1 | 0 | 0 | 0 | 0.4 |
+| 2026-12-26 | review-recall | pebble, toasty | 29 | 28 | 1 | 0 | 0 | 4.2 |
+| 2026-12-26 | word | cheerful | 103 | 94 | 0 | 0 | 0 | 1.2 |
+| 2026-12-27 | review-quiz | sprinkle, bounce, sturdy, toasty, glide | 69 | 62 | 1 | 0 | 0 | 4.3 |
