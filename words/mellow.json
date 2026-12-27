@@ -1,0 +1,76 @@
+{
+ "word": "mellow",
+ "ipa": "/ˈmɛloʊ/",
+ "pos": "adjective",
+ "vi": "êm dịu, thư thái",
+ "meaning": "Soft, warm and relaxed, not loud or sharp.",
+ "mean_say": "soft, warm and relaxed, not loud or sharp.",
+ "example": "The café has a mellow, cozy vibe.",
+ "ex_say": "The café has a mellow, cozy vibe.",
+ "forms": [
+  "mellow"
+ ],
+ "ph": "mˈɛloʊ",
+ "syl": [
+  "mˈɛ",
+  "loʊ"
+ ],
+ "chips": [
+  "mel",
+  "low"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "MEL",
+   true
+  ],
+  [
+   "-oh",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. Ends with \"oh\", like in \"yellow\".",
+ "note_say": "The stress is on the first syllable. It ends with oh, like yellow.",
+ "tip": "Music, light, colors and people can all be mellow.",
+ "tip_say": "Music, light, colors and even people can all be mellow.",
+ "vn_tip": "Âm cuối “-low” tròn môi “lôu”: “ME-lôu”, đừng đọc “me-lô” cụt.",
+ "vn_tip_say": "Round your lips at the end: mel, low. Mellow.",
+ "bg": [
+  244,
+  226,
+  206
+ ],
+ "accent": [
+  150,
+  86,
+  50
+ ],
+ "scene": "A mellow café corner at evening with a record player spinning, warm hanging lamps, a cup of coffee with steam, a sleeping plant and soft rain on the window.",
+ "card": {
+  "base": "calm",
+  "base_vi": "yên tĩnh, bình yên",
+  "base_strength": 2,
+  "fits": "The café has a ___ vibe in the evening.",
+  "words": [
+   {
+    "word": "laid-back",
+    "vi": "thoải mái",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "mellow",
+    "vi": "êm dịu, thư thái",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "relaxed",
+    "vi": "thư giãn",
+    "level": "everyday",
+    "strength": 3
+   }
+  ]
+ }
+}

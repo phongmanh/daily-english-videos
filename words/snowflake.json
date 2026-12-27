@@ -1,0 +1,50 @@
+{
+ "word": "snowflake",
+ "ipa": "/ˈsnoʊfleɪk/",
+ "pos": "noun",
+ "vi": "bông tuyết",
+ "meaning": "One small, soft piece of snow that falls from the sky.",
+ "mean_say": "one small, soft piece of snow that falls from the sky.",
+ "example": "A snowflake landed softly on my glove.",
+ "ex_say": "A snowflake landed softly on my glove.",
+ "forms": [
+  "snowflake"
+ ],
+ "ph": "snˈoʊfleɪk",
+ "syl": [
+  "snˈoʊ",
+  "fleɪk"
+ ],
+ "chips": [
+  "snow",
+  "flake"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SNOH",
+   true
+  ],
+  [
+   "-flayk",
+   false
+  ]
+ ],
+ "note": "Stress on \"snow\". Say both clusters: \"sn\" and \"fl\".",
+ "note_say": "The stress is on snow. Say S N together, and F L together.",
+ "tip": "People say no two snowflakes are exactly the same.",
+ "tip_say": "People say no two snowflakes are exactly the same.",
+ "vn_tip": "Nói liền cụm “sn” ở đầu (không chèn “xờ”) và giữ âm /k/ cuối: “SNÔU-flêik”.",
+ "vn_tip_say": "Say S N together at the start, and keep the K at the end. Snowflake.",
+ "bg": [
+  220,
+  232,
+  246
+ ],
+ "accent": [
+  60,
+  96,
+  160
+ ],
+ "scene": "Big, lacy snowflakes drifting down over a quiet snowy village at dusk, with warm lit windows, snowy pine trees and smoke curling from chimneys."
+}

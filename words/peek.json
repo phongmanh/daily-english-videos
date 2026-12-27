@@ -1,0 +1,71 @@
+{
+ "word": "peek",
+ "ipa": "/pik/",
+ "pos": "verb",
+ "vi": "nhìn trộm, ló nhìn",
+ "meaning": "To look quickly at something, often secretly or through a small space.",
+ "mean_say": "to look quickly at something, often secretly or through a small space.",
+ "example": "The kids peeked through the window at the snow.",
+ "ex_say": "The kids peeked through the window at the snow.",
+ "forms": [
+  "peeked",
+  "peek"
+ ],
+ "ph": "pˈiːk",
+ "syl": [
+  "pˈiːk"
+ ],
+ "chips": [
+  "peek"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "PEEK",
+   true
+  ]
+ ],
+ "note": "One syllable. Long \"ee\", like in \"see\".",
+ "note_say": "It's just one syllable. The E E is long, like in see.",
+ "tip": "It's also a noun: \"take a peek\" means have a quick look.",
+ "tip_say": "It's also a noun. Take a peek means have a quick look.",
+ "vn_tip": "Âm /iː/ dài và giữ âm /k/ cuối: “PIIK”, không phải “píc”.",
+ "vn_tip_say": "Make the E E long, and keep the K at the end. Peek.",
+ "bg": [
+  246,
+  230,
+  214
+ ],
+ "accent": [
+  170,
+  90,
+  60
+ ],
+ "scene": "A fluffy kitten peeking out of an open gift box on a soft rug, its ears and paws popping up over the edge, with ribbons, a ball of yarn rolling and fairy lights twinkling.",
+ "card": {
+  "base": "look",
+  "base_vi": "nhìn",
+  "base_strength": 2,
+  "fits": "The kids ___ through the window at the snow.",
+  "words": [
+   {
+    "word": "peep",
+    "vi": "nhìn lén",
+    "level": "casual",
+    "strength": 2
+   },
+   {
+    "word": "peek",
+    "vi": "nhìn trộm, ló nhìn",
+    "level": "everyday",
+    "strength": 2
+   },
+   {
+    "word": "glance",
+    "vi": "liếc nhìn",
+    "level": "everyday",
+    "strength": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "word": "sprout",
+ "ipa": "/spraʊt/",
+ "pos": "verb",
+ "vi": "nảy mầm, đâm chồi",
+ "meaning": "To start to grow, as a small new plant or leaf.",
+ "mean_say": "to start to grow, as a small new plant or leaf.",
+ "example": "Tiny green leaves sprouted in the pots.",
+ "ex_say": "Tiny green leaves sprouted in the pots.",
+ "forms": [
+  "sprouted",
+  "sprout"
+ ],
+ "ph": "spɹˈaʊt",
+ "syl": [
+  "spɹˈaʊt"
+ ],
+ "chips": [
+  "sprout"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SPROWT",
+   true
+  ]
+ ],
+ "note": "One syllable. \"ou\" sounds like in \"out\".",
+ "note_say": "It's just one syllable. O U sounds like in out.",
+ "tip": "It's also a noun: \"bean sprouts\" are young bean plants you eat.",
+ "tip_say": "It's also a noun. Bean sprouts are young bean plants you can eat.",
+ "vn_tip": "Nói liền cụm “spr” và giữ âm /t/ cuối: “SPRAO-t”, không phải “xờ-prao”.",
+ "vn_tip_say": "Say S P R together, and keep the T at the end. Sprout.",
+ "bg": [
+  222,
+  238,
+  210
+ ],
+ "accent": [
+  70,
+  130,
+  60
+ ],
+ "scene": "Little pots on a sunny windowsill with green seedlings sprouting up and slowly unfolding their leaves, a watering can, a ladybug walking and light rain outside.",
+ "card": {
+  "base": "grow",
+  "base_vi": "mọc",
+  "base_strength": 2,
+  "fits": "Little green plants ___ everywhere in spring.",
+  "words": [
+   {
+    "word": "pop up",
+    "vi": "mọc lên",
+    "level": "casual",
+    "strength": 3
+   },
+   {
+    "word": "sprout",
+    "vi": "nảy mầm, đâm chồi",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "spring up",
+    "vi": "mọc lên nhanh",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}

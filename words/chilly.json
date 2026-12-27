@@ -1,0 +1,76 @@
+{
+ "word": "chilly",
+ "ipa": "/ˈtʃɪli/",
+ "pos": "adjective",
+ "vi": "se lạnh, hơi lạnh",
+ "meaning": "A little cold, in a way you can feel.",
+ "mean_say": "a little cold, in a way you can feel.",
+ "example": "It's a bit chilly outside this morning.",
+ "ex_say": "It's a bit chilly outside this morning.",
+ "forms": [
+  "chilly"
+ ],
+ "ph": "tʃˈɪli",
+ "syl": [
+  "tʃˈɪ",
+  "li"
+ ],
+ "chips": [
+  "chil",
+  "ly"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "CHIL",
+   true
+  ],
+  [
+   "-ee",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. Short \"i\", like in \"chip\".",
+ "note_say": "The stress is on the first syllable. The i is short, like in chip.",
+ "tip": "Don't mix it up with \"chili\", the hot pepper. They sound the same!",
+ "tip_say": "Don't mix it up with chili, the hot pepper. They sound the same!",
+ "vn_tip": "Âm /ɪ/ ngắn, đừng kéo dài thành “chiii-li”. Nói nhanh: “CHI-li”.",
+ "vn_tip_say": "Keep the first i short and quick. Chilly, not cheely.",
+ "bg": [
+  214,
+  228,
+  240
+ ],
+ "accent": [
+  60,
+  100,
+  150
+ ],
+ "scene": "A chilly winter morning seen from a cozy window, with frost on the glass, a knitted scarf and mittens on a hook, a steaming mug and pale sun over bare trees.",
+ "card": {
+  "base": "cold",
+  "base_vi": "lạnh",
+  "base_strength": 2,
+  "fits": "It's a bit ___ outside this morning.",
+  "words": [
+   {
+    "word": "nippy",
+    "vi": "se lạnh",
+    "level": "casual",
+    "strength": 2
+   },
+   {
+    "word": "chilly",
+    "vi": "se lạnh, hơi lạnh",
+    "level": "everyday",
+    "strength": 2
+   },
+   {
+    "word": "frosty",
+    "vi": "lạnh giá",
+    "level": "everyday",
+    "strength": 4
+   }
+  ]
+ }
+}
