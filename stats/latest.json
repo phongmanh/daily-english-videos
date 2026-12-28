@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-27 15:59",
+ "collected_at": "2026-12-28 16:58",
  "days": 90,
  "youtube": {
   "channel": {
-   "subscribers": 6,
-   "views": 3377
+   "subscribers": 7,
+   "views": 3585
   },
   "videos": [
    {
@@ -58,7 +58,7 @@
     "label": "",
     "title": "youtu.be/OTQ4Nfp6AsA",
     "published": "",
-    "views": 38,
+    "views": 41,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -298,13 +298,13 @@
     "label": "gentle",
     "title": "youtu.be/lEeRqpMldWQ",
     "published": "2026-11-30T18:00:00+07:00",
-    "views": 5,
+    "views": 6,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "watch_minutes": 0,
-    "avg_view_seconds": 44,
-    "avg_view_percent": 107.0,
+    "avg_view_seconds": 27,
+    "avg_view_percent": 65.7,
     "subs_gained": 0
    },
    {
@@ -493,7 +493,7 @@
     "label": "fluffy",
     "title": "youtu.be/Fgd5FmqDkek",
     "published": "2026-12-06T18:00:00+07:00",
-    "views": 221,
+    "views": 222,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -598,13 +598,13 @@
     "label": "gentle, snuggle",
     "title": "youtu.be/vxz5Sp5-tyU",
     "published": "2026-12-10T12:00:00+07:00",
-    "views": 31,
+    "views": 32,
     "likes": 1,
     "comments": 1,
     "shares": 0,
     "watch_minutes": 3,
     "avg_view_seconds": 20,
-    "avg_view_percent": 61.4,
+    "avg_view_percent": 60.6,
     "subs_gained": 0
    },
    {
@@ -658,7 +658,7 @@
     "label": "nibble, sparkle",
     "title": "youtu.be/iXdkr-MivxM",
     "published": "2026-12-12T12:00:00+07:00",
-    "views": 104,
+    "views": 105,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -823,13 +823,13 @@
     "label": "sturdy",
     "title": "youtu.be/UZE1xKY89J4",
     "published": "2026-12-17T18:00:00+07:00",
-    "views": 80,
+    "views": 82,
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 9,
+    "watch_minutes": 10,
     "avg_view_seconds": 37,
-    "avg_view_percent": 145.7,
+    "avg_view_percent": 144.9,
     "subs_gained": 0
    },
    {
@@ -838,7 +838,7 @@
     "label": "pebble, nibble",
     "title": "youtu.be/tnA8wYee1tA",
     "published": "2026-12-18T12:00:00+07:00",
-    "views": 34,
+    "views": 35,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -883,7 +883,7 @@
     "label": "hearty",
     "title": "youtu.be/vtIqQgWZ5WY",
     "published": "2026-12-19T18:00:00+07:00",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -988,13 +988,13 @@
     "label": "bounce",
     "title": "youtu.be/gE1ZknXOHIU",
     "published": "2026-12-23T18:00:00+07:00",
-    "views": 31,
+    "views": 50,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "watch_minutes": 2,
-    "avg_view_seconds": 15,
-    "avg_view_percent": 64.6,
+    "avg_view_seconds": 8,
+    "avg_view_percent": 36.8,
     "subs_gained": 0
    },
    {
@@ -1003,13 +1003,13 @@
     "label": "toasty, glide",
     "title": "youtu.be/KyJ3JLWnKHc",
     "published": "2026-12-24T12:00:00+07:00",
-    "views": 9,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 0,
-    "avg_view_seconds": 0,
-    "avg_view_percent": 0,
+    "watch_minutes": 1,
+    "avg_view_seconds": 22,
+    "avg_view_percent": 67.1,
     "subs_gained": 0
    },
    {
@@ -1018,13 +1018,13 @@
     "label": "seashell",
     "title": "youtu.be/rG-UWuRJxn8",
     "published": "2026-12-24T18:00:00+07:00",
-    "views": 22,
+    "views": 46,
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 1,
-    "avg_view_seconds": 12,
-    "avg_view_percent": 44.8,
+    "watch_minutes": 3,
+    "avg_view_seconds": 20,
+    "avg_view_percent": 74.6,
     "subs_gained": 0
    },
    {
@@ -1033,24 +1033,47 @@
     "label": "chirp, hearty, puddle, pebble, sturdy",
     "title": "youtu.be/z6NoPC7D3pg",
     "published": "2026-12-25T12:00:00+07:00",
-    "views": 8,
+    "views": 35,
     "likes": 0,
     "comments": 0,
     "shares": 0,
+    "watch_minutes": 2,
+    "avg_view_seconds": 13,
+    "avg_view_percent": 42.3,
+    "subs_gained": 0
+   },
+   {
+    "id": "zhDfCF3Kh78",
+    "kind": "word",
+    "label": "whisk",
+    "title": "youtu.be/zhDfCF3Kh78",
+    "published": "2026-12-25T18:00:00+07:00",
+    "views": 110,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 8,
+    "avg_view_seconds": 15,
+    "avg_view_percent": 68.2,
+    "subs_gained": 1
+   },
+   {
+    "id": "w1YbbBTFFL0",
+    "kind": "review-recall",
+    "label": "pebble, toasty",
+    "title": "youtu.be/w1YbbBTFFL0",
+    "published": "2026-12-26T12:00:00+07:00",
+    "views": 4,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
     "watch_minutes": 0,
-    "avg_view_seconds": 6,
-    "avg_view_percent": 19.4,
+    "avg_view_seconds": 10,
+    "avg_view_percent": 32.1,
     "subs_gained": 0
    }
   ],
   "daily": [
-   {
-    "day": "2026-09-28",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
    {
     "day": "2026-09-29",
     "views": 0,
@@ -1648,8 +1671,8 @@
    },
    {
     "day": "2026-12-23",
-    "views": 42,
-    "estimatedMinutesWatched": 5,
+    "views": 38,
+    "estimatedMinutesWatched": 4,
     "subscribersGained": 0,
     "subscribersLost": 0
    },
@@ -1659,22 +1682,29 @@
     "estimatedMinutesWatched": 2,
     "subscribersGained": 0,
     "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-25",
+    "views": 212,
+    "estimatedMinutesWatched": 16,
+    "subscribersGained": 1,
+    "subscribersLost": 0
    }
   ],
   "traffic_sources": {
-   "SHORTS": 3015,
-   "YT_SEARCH": 237,
-   "SUBSCRIBER": 45,
-   "YT_OTHER_PAGE": 26,
+   "SHORTS": 3207,
+   "YT_SEARCH": 251,
+   "SUBSCRIBER": 44,
+   "YT_OTHER_PAGE": 27,
    "YT_CHANNEL": 20,
    "NOTIFICATION": 13,
    "RELATED_VIDEO": 12,
-   "NO_LINK_OTHER": 2,
    "PLAYLIST": 2,
+   "NO_LINK_OTHER": 1,
    "EXT_URL": 1
   },
   "top_countries": {
-   "VN": 663,
+   "VN": 742,
    "IN": 54,
    "GB": 0,
    "ID": 0,
@@ -1687,8 +1717,8 @@
  "facebook": {
   "page": {
    "name": "Daily English",
-   "followers": 372,
-   "likes": 372
+   "followers": 377,
+   "likes": 377
   },
   "videos": [
    {
@@ -5549,11 +5579,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 3
      },
-     "post_video_avg_time_watched": 3726,
+     "post_video_avg_time_watched": 3715,
      "post_video_social_actions": {},
-     "post_video_view_time": 1695652,
-     "blue_reels_play_count": 455,
-     "fb_reels_total_plays": 520,
+     "post_video_view_time": 1698055,
+     "blue_reels_play_count": 457,
+     "fb_reels_total_plays": 522,
      "fb_reels_replay_count": 65,
      "post_video_retention_graph": {
       "0": 1,
@@ -6046,11 +6076,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 2101,
+     "post_video_avg_time_watched": 2099,
      "post_video_social_actions": {},
-     "post_video_view_time": 481324,
-     "blue_reels_play_count": 229,
-     "fb_reels_total_plays": 245,
+     "post_video_view_time": 482888,
+     "blue_reels_play_count": 230,
+     "fb_reels_total_plays": 246,
      "fb_reels_replay_count": 16,
      "post_video_retention_graph": {
       "0": 1,
@@ -6266,11 +6296,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 3086,
+     "post_video_avg_time_watched": 3096,
      "post_video_social_actions": {},
-     "post_video_view_time": 509348,
-     "blue_reels_play_count": 165,
-     "fb_reels_total_plays": 184,
+     "post_video_view_time": 513953,
+     "blue_reels_play_count": 166,
+     "fb_reels_total_plays": 185,
      "fb_reels_replay_count": 19,
      "post_video_retention_graph": {
       "0": 1,
@@ -6278,30 +6308,30 @@
       "2": 1,
       "3": 1,
       "4": 1,
-      "5": 0.6571,
-      "6": 0.5714,
-      "7": 0.4286,
-      "8": 0.4286,
-      "9": 0.4,
-      "10": 0.3429,
-      "11": 0.2857,
-      "12": 0.2857,
-      "13": 0.2857,
-      "14": 0.2286,
-      "15": 0.2286,
-      "16": 0.2286,
-      "17": 0.2,
-      "18": 0.1714,
-      "19": 0.1714,
-      "20": 0.1143,
-      "21": 0.0857,
-      "22": 0.0857,
-      "23": 0.0857,
-      "24": 0.0571,
-      "25": 0.0571,
-      "26": 0.0286,
-      "27": 0.0286,
-      "28": 0.0286
+      "5": 0.6667,
+      "6": 0.5556,
+      "7": 0.4167,
+      "8": 0.4167,
+      "9": 0.3889,
+      "10": 0.3333,
+      "11": 0.2778,
+      "12": 0.2778,
+      "13": 0.2778,
+      "14": 0.2222,
+      "15": 0.2222,
+      "16": 0.2222,
+      "17": 0.1944,
+      "18": 0.1667,
+      "19": 0.1667,
+      "20": 0.1111,
+      "21": 0.0833,
+      "22": 0.0833,
+      "23": 0.0833,
+      "24": 0.0556,
+      "25": 0.0556,
+      "26": 0.0278,
+      "27": 0.0278,
+      "28": 0.0278
      },
      "post_video_followers": 0
     }
@@ -6317,13 +6347,13 @@
     "url": "/reel/1218125257439954/",
     "insights": {
      "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 1
+      "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 2387,
+     "post_video_avg_time_watched": 2372,
      "post_video_social_actions": {},
-     "post_video_view_time": 255515,
-     "blue_reels_play_count": 107,
-     "fb_reels_total_plays": 114,
+     "post_video_view_time": 256213,
+     "blue_reels_play_count": 109,
+     "fb_reels_total_plays": 116,
      "fb_reels_replay_count": 7,
      "post_video_retention_graph": {
       "0": 1,
@@ -6378,61 +6408,165 @@
     "url": "/reel/1220334367061002/",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2597,
+     "post_video_avg_time_watched": 2669,
      "post_video_social_actions": {},
-     "post_video_view_time": 332481,
-     "blue_reels_play_count": 128,
-     "fb_reels_total_plays": 137,
-     "fb_reels_replay_count": 9,
+     "post_video_view_time": 395149,
+     "blue_reels_play_count": 148,
+     "fb_reels_total_plays": 159,
+     "fb_reels_replay_count": 11,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.7692,
-      "5": 0.7692,
-      "6": 0.6154,
-      "7": 0.6154,
-      "8": 0.5385,
-      "9": 0.4615,
-      "10": 0.4615,
-      "11": 0.4615,
-      "12": 0.4615,
-      "13": 0.3846,
-      "14": 0.3077,
-      "15": 0.3077,
-      "16": 0.3077,
-      "17": 0.3077,
-      "18": 0.3077,
-      "19": 0.3077,
-      "20": 0.3077,
-      "21": 0.3077,
-      "22": 0.3077,
-      "23": 0.3077,
-      "24": 0.3077,
-      "25": 0.3077,
-      "26": 0.3077,
-      "27": 0.3077,
-      "28": 0.3077,
-      "29": 0.3077,
-      "30": 0.3077,
-      "31": 0.3077,
-      "32": 0.3077,
-      "33": 0.2308,
-      "34": 0.2308,
-      "35": 0.2308,
-      "36": 0.1538
+      "4": 0.6111,
+      "5": 0.6111,
+      "6": 0.5,
+      "7": 0.5,
+      "8": 0.4444,
+      "9": 0.3889,
+      "10": 0.3889,
+      "11": 0.3889,
+      "12": 0.3889,
+      "13": 0.3333,
+      "14": 0.2778,
+      "15": 0.2778,
+      "16": 0.2778,
+      "17": 0.2222,
+      "18": 0.2222,
+      "19": 0.2222,
+      "20": 0.2222,
+      "21": 0.2222,
+      "22": 0.2222,
+      "23": 0.2222,
+      "24": 0.2222,
+      "25": 0.2222,
+      "26": 0.2222,
+      "27": 0.2222,
+      "28": 0.2222,
+      "29": 0.2222,
+      "30": 0.2222,
+      "31": 0.2222,
+      "32": 0.2222,
+      "33": 0.1667,
+      "34": 0.1667,
+      "35": 0.1667,
+      "36": 0.1111
      },
      "post_video_followers": 0
+    }
+   },
+   {
+    "id": "2200768007194740",
+    "kind": "word",
+    "label": "tangy",
+    "fb_mode": "live",
+    "title": "🇻🇳 tangy nghĩa là gì? → chua nhẹ, chua thanh\n📖 Word of the D",
+    "published": "2026-12-27T10:49:34+0000",
+    "length_s": 23.866,
+    "url": "/reel/2200768007194740/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 3
+     },
+     "post_video_avg_time_watched": 3719,
+     "post_video_social_actions": {},
+     "post_video_view_time": 729078,
+     "blue_reels_play_count": 196,
+     "fb_reels_total_plays": 211,
+     "fb_reels_replay_count": 15,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 0.9783,
+      "3": 0.9783,
+      "4": 0.8696,
+      "5": 0.8478,
+      "6": 0.8043,
+      "7": 0.7609,
+      "8": 0.5652,
+      "9": 0.5217,
+      "10": 0.5217,
+      "11": 0.5,
+      "12": 0.5,
+      "13": 0.413,
+      "14": 0.3913,
+      "15": 0.3261,
+      "16": 0.2609,
+      "17": 0.2609,
+      "18": 0.1957,
+      "19": 0.1957,
+      "20": 0.1957,
+      "21": 0.1522,
+      "22": 0.1304,
+      "23": 0.1087,
+      "24": 0.0652
+     },
+     "post_video_followers": 2
+    }
+   },
+   {
+    "id": "2361169284737155",
+    "kind": "review-recall",
+    "label": "cheerful, glide",
+    "fb_mode": "scheduled",
+    "title": "🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?\n🧠 Daily",
+    "published": "2026-12-27T19:46:35+0000",
+    "length_s": 33.3,
+    "url": "/reel/2361169284737155/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 2781,
+     "post_video_social_actions": {},
+     "post_video_view_time": 709278,
+     "blue_reels_play_count": 257,
+     "fb_reels_total_plays": 265,
+     "fb_reels_replay_count": 8,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.9063,
+      "5": 0.8438,
+      "6": 0.7813,
+      "7": 0.7813,
+      "8": 0.75,
+      "9": 0.75,
+      "10": 0.75,
+      "11": 0.6875,
+      "12": 0.625,
+      "13": 0.5938,
+      "14": 0.5,
+      "15": 0.4688,
+      "16": 0.4375,
+      "17": 0.4063,
+      "18": 0.375,
+      "19": 0.3438,
+      "20": 0.3438,
+      "21": 0.3438,
+      "22": 0.3438,
+      "23": 0.3438,
+      "24": 0.3438,
+      "25": 0.3438,
+      "26": 0.2813,
+      "27": 0.25,
+      "28": 0.2188,
+      "29": 0.2188,
+      "30": 0.1563,
+      "31": 0.1563,
+      "32": 0.1563,
+      "33": 0.125,
+      "34": 0.0938,
+      "35": 0.0938,
+      "36": 0.0938
+     },
+     "post_video_followers": 3
     }
    }
   ],
   "daily": {
    "page_follows": [
-    {
-     "day": "2026-09-30",
-     "value": 6
-    },
     {
      "day": "2026-10-01",
      "value": 6
@@ -6780,13 +6914,13 @@
     {
      "day": "2026-12-26",
      "value": 372
+    },
+    {
+     "day": "2026-12-27",
+     "value": 372
     }
    ],
    "page_daily_follows_unique": [
-    {
-     "day": "2026-09-30",
-     "value": 0
-    },
     {
      "day": "2026-10-01",
      "value": 0
@@ -7134,13 +7268,13 @@
     {
      "day": "2026-12-26",
      "value": 2
+    },
+    {
+     "day": "2026-12-27",
+     "value": 0
     }
    ],
    "page_post_engagements": [
-    {
-     "day": "2026-09-30",
-     "value": 0
-    },
     {
      "day": "2026-10-01",
      "value": 0
@@ -7488,13 +7622,13 @@
     {
      "day": "2026-12-26",
      "value": 4
+    },
+    {
+     "day": "2026-12-27",
+     "value": 3
     }
    ],
    "page_video_views": [
-    {
-     "day": "2026-09-30",
-     "value": 0
-    },
     {
      "day": "2026-10-01",
      "value": 0
@@ -7842,6 +7976,10 @@
     {
      "day": "2026-12-26",
      "value": 61
+    },
+    {
+     "day": "2026-12-27",
+     "value": 55
     }
    ]
   }
@@ -7850,7 +7988,7 @@
   "account": {
    "username": "daily_english_mn",
    "followers": 15,
-   "posts": 65
+   "posts": 67
   },
   "videos": [
    {
@@ -9102,15 +9240,15 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 23,
+     "views": 24,
      "reach": 21,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 2404,
-     "ig_reels_video_view_total_time": 50495
+     "ig_reels_avg_watch_time": 2466,
+     "ig_reels_video_view_total_time": 54264
     }
    },
    {
@@ -9204,18 +9342,60 @@
     "title": "🇻🇳 Đố vui từ vựng tiếng Anh – bạn được mấy điểm?\n🧠 Quick Qui",
     "published": "2026-12-27T04:49:22+0000",
     "url": "https://www.instagram.com/reel/DhbIvNOPpS4/",
+    "likes": 2,
+    "comments": 0,
+    "insights": {
+     "views": 104,
+     "reach": 94,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 2,
+     "ig_reels_avg_watch_time": 4465,
+     "ig_reels_video_view_total_time": 424216
+    }
+   },
+   {
+    "id": "18125849960327727",
+    "kind": "word",
+    "label": "tangy",
+    "title": "🇻🇳 tangy nghĩa là gì? → chua nhẹ, chua thanh\n📖 Word of the D",
+    "published": "2026-12-27T10:49:25+0000",
+    "url": "https://www.instagram.com/reel/DhbIbvnoirs/",
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 69,
-     "reach": 62,
+     "views": 37,
+     "reach": 34,
      "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
      "total_interactions": 1,
-     "ig_reels_avg_watch_time": 4334,
-     "ig_reels_video_view_total_time": 281728
+     "ig_reels_avg_watch_time": 3780,
+     "ig_reels_video_view_total_time": 128549
+    }
+   },
+   {
+    "id": "17971114805983075",
+    "kind": "review-recall",
+    "label": "cheerful, glide",
+    "title": "🇻🇳 Ôn tập: bạn còn nhớ nghĩa của những từ này không?\n🧠 Daily",
+    "published": "2026-12-28T04:49:34+0000",
+    "url": "https://www.instagram.com/reel/DhdtjLePDP-/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 11,
+     "reach": 11,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 3109,
+     "ig_reels_video_view_total_time": 34200
     }
    }
   ]
