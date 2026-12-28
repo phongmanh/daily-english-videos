@@ -988,6 +988,16 @@
    ],
    "style": "recall",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "a5bP5b2yv48",
+   "facebook_id": "",
+   "instagram_id": "",
+   "publish_at": "2026-12-29T18:00:00+07:00",
+   "made_at": "2026-12-28T19:44:32+00:00",
+   "word": "snowflake",
+   "fb_mode": "live"
   }
  ]
 }
