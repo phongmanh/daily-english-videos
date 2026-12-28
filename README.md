@@ -16,7 +16,10 @@ is skipped on Instagram with a warning; YouTube and Facebook still post. Change 
 TikTok app, paste the caption from <https://phongmanh.github.io/daily-english-videos/tiktok.html> and post.
 Setup: SETUP.md section 2c.
 
-At 12:00 every day there is a review Short. **On Sundays** it is a **Story Short** instead, when a story
+At 12:00 every day there is a **"problem first" Short** (~16–19 s): it opens with a sentence Vietnamese learners
+often say wrong ("I'm boring"), shows the joke, then the right sentence, two examples and a "your turn" question.
+Topics live in `problems/` (how to write one: [`problems/README.md`](problems/README.md)). When that queue is empty,
+or the video can't be made, a review Short goes out instead. **On Sundays** (without a topic) it is a **Story Short** instead, when a story
 is ready: a tiny story (~40 s) where each line uses one word we already taught, then a
 "Do you remember?" recap. Stories live in `stories/`, in the order of `stories/queue.json`.
 
@@ -63,6 +66,8 @@ GitHub Actions (daily, 11:47 and 17:47 VN)  .github/workflows/publish-instagram.
 | `engine/listen.py` | Relaxing listening video (all public words, slow, review rounds) |
 | `engine/story.py` | Story Short (one word per line, words light up as they are read) |
 | `stories/<name>.json` | One story: title + lines (`stories/queue.json` = posting order) |
+| `engine/problem/` | "Problem first" Short: scenes drawn on a canvas in headless Chrome, own voices and sounds |
+| `problems/<name>.json` | One topic (`problems/queue.json` = posting order; `scripts/check_problems.py` checks them) |
 | `engine/voice.py` | Narration script + Kokoro TTS |
 | `engine/music.py` | Generated background music |
 | `assets/fonts/` | Inter, Gelasio, DejaVu Sans (open licenses included) |

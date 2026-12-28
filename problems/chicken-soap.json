@@ -1,0 +1,30 @@
+{
+ "name": "chicken-soap",
+ "place": "kitchen",
+ "a": "ben",
+ "b": "hoa",
+ "tag": "Đừng nhầm 2 từ này!",
+ "wrong": "I want chicken soap.",
+ "wrong_show": "I want|chicken soap.",
+ "wrong_vi": "= tôi muốn xà phòng gà ???",
+ "react": "You want to eat soap?",
+ "right": "I want chicken soup.",
+ "right_show": "I want|chicken soup.",
+ "right_vi": "Tôi muốn ăn súp gà.",
+ "examples": [
+  {
+   "en": "This soup is hot.",
+   "vi": "Món súp này nóng."
+  },
+  {
+   "en": "Wash your hands with soap.",
+   "vi": "Rửa tay bằng xà phòng."
+  }
+ ],
+ "quiz": {
+  "vi": "Cho tôi một tô súp",
+  "blank": "A bowl of|_____, please.",
+  "answer": "A bowl of soup, please.",
+  "answer_show": "A bowl of|soup, please."
+ }
+}

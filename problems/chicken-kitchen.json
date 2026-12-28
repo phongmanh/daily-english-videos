@@ -1,0 +1,30 @@
+{
+ "name": "chicken-kitchen",
+ "place": "home",
+ "a": "mai",
+ "b": "tom",
+ "tag": "Đừng nhầm 2 từ này!",
+ "wrong": "Mom is in the chicken.",
+ "wrong_show": "Mom is in|the chicken.",
+ "wrong_vi": "= mẹ đang ở trong con gà ???",
+ "react": "In the... chicken?",
+ "right": "Mom is in the kitchen.",
+ "right_show": "Mom is in|the kitchen.",
+ "right_vi": "Mẹ đang ở trong bếp.",
+ "examples": [
+  {
+   "en": "The kitchen is clean.",
+   "vi": "Nhà bếp sạch sẽ."
+  },
+  {
+   "en": "I like fried chicken.",
+   "vi": "Tôi thích gà rán."
+  }
+ ],
+ "quiz": {
+  "vi": "Mẹ nấu gà ở trong bếp",
+  "blank": "She cooks chicken|in the _____.",
+  "answer": "She cooks chicken in the kitchen.",
+  "answer_show": "She cooks chicken|in the kitchen."
+ }
+}

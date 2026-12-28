@@ -1,0 +1,29 @@
+{
+ "name": "borrow-me",
+ "place": "office",
+ "a": "linh",
+ "b": "nam",
+ "wrong": "Can you borrow me a pen?",
+ "wrong_show": "Can you borrow|me a pen?",
+ "wrong_vi": "= cho mình mượn bút ???",
+ "react": "Borrow... you?",
+ "right": "Can you lend me a pen?",
+ "right_show": "Can you lend|me a pen?",
+ "right_vi": "Cho mình mượn cây bút nhé?",
+ "examples": [
+  {
+   "en": "Can I borrow your pen?",
+   "vi": "Mình mượn bút của bạn nhé?"
+  },
+  {
+   "en": "I’ll lend you my book.",
+   "vi": "Mình sẽ cho bạn mượn sách."
+  }
+ ],
+ "quiz": {
+  "vi": "Cho mình mượn ít tiền nhé?",
+  "blank": "Can you _____|me some money?",
+  "answer": "Can you lend me some money?",
+  "answer_show": "Can you lend|me some money?"
+ }
+}

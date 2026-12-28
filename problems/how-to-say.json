@@ -1,0 +1,29 @@
+{
+ "name": "how-to-say",
+ "place": "office",
+ "a": "tom",
+ "b": "mai",
+ "wrong": "How to say this?",
+ "wrong_show": "How to say this?",
+ "wrong_vi": "= cái này nói sao ???",
+ "react": "Is that a book?",
+ "right": "How do you say this?",
+ "right_show": "How do you|say this?",
+ "right_vi": "Cái này nói sao?",
+ "examples": [
+  {
+   "en": "How do you spell it?",
+   "vi": "Từ này đánh vần sao?"
+  },
+  {
+   "en": "How do you open this?",
+   "vi": "Cái này mở sao?"
+  }
+ ],
+ "quiz": {
+  "vi": "Món này nấu sao?",
+  "blank": "How _____|cook this?",
+  "answer": "How do you cook this?",
+  "answer_show": "How do you|cook this?"
+ }
+}

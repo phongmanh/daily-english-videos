@@ -1,0 +1,22 @@
+{
+ "name": "very-happy",
+ "custom": true,
+ "wrong": "I'm very happy",
+ "right": "I'm thrilled! / I'm over the moon!",
+ "right_vi": "vui sướng / vui như lên mây",
+ "examples": [
+  {
+   "en": "I'm delighted!",
+   "vi": "Tôi rất vui mừng (lịch sự)."
+  },
+  {
+   "en": "I'm over the moon!",
+   "vi": "Tôi vui như lên mây."
+  }
+ ],
+ "quiz": {
+  "vi": "Bạn vừa thi đậu! Bạn thấy sao?",
+  "answer": "I'm thrilled!"
+ },
+ "fine": true
+}

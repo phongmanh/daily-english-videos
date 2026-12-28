@@ -1,8 +1,9 @@
 """Decide what today's post is, render it, and write out/meta.json.
 
 18:00 cycle (repeats): 5 x word Short  ->  long video (those 5 words)
-12:00 review (every day, --kind review): 3 words already posted, alternating
-      "Do you remember?" (recall) and an A/B/C quiz.
+12:00 slot (every day, --kind review): the next "problem first" Short from problems/queue.json
+      (a sentence learners often say wrong). When that queue is empty, or the video can't be made,
+      a review of words already posted: "Do you remember?" (recall) or an A/B/C quiz, alternating.
 
 Usage:
   python scripts/make_video.py                 # automatic: next item in the cycle
@@ -10,6 +11,7 @@ Usage:
   python scripts/make_video.py --kind quiz --words stroll,sip,doze,soothing,linger
   python scripts/make_video.py --kind long --words stroll,sip,doze,soothing,linger
   python scripts/make_video.py --kind review                 # today's 12:00 review
+  python scripts/make_video.py --kind problem --problem im-boring
   python scripts/make_video.py --kind story --story rainy-evening
   python scripts/make_video.py --kind listen                 # relaxing listening video: every public word
   python scripts/make_video.py --kind listen --words cozy,sip,doze
@@ -29,7 +31,7 @@ BATCH = 5
 LONG_VIDEO = os.environ.get("LONG_VIDEO", "off").lower() == "on"
 # 12:00 slot: a story on these weekdays (Mon=0 ... Sun=6) when one is ready; other days recall/quiz.
 STORY_DAYS = {1, 3, 6}      # Tue, Thu, Sun
-from scripts.captions import word_meta, quiz_meta, long_meta, review_meta, story_meta, listen_meta
+from scripts.captions import word_meta, quiz_meta, long_meta, review_meta, story_meta, listen_meta, problem_meta
 VN = timezone(timedelta(hours=7))
 
 def load(p):
@@ -85,6 +87,11 @@ def next_story(public_words):
             return name
     return None
 
+def next_problem():
+    """First topic in problems/queue.json that hasn't been posted yet."""
+    done = {e.get("problem") for e in load("state/published.json")["published"]}
+    return next((n for n in load("problems/queue.json")["queue"] if n not in done), None)
+
 def plan_review(day=None):
     """Story days (Tue/Thu/Sun): the next ready story, if any. Otherwise pick 3 words that are already public,
     mostly recent ones. Even days: recall, odd days: quiz."""
@@ -125,9 +132,10 @@ def meta_long(words, chapters):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--kind", choices=["auto", "word", "quiz", "long", "review", "story", "listen"], default="auto")
+    ap.add_argument("--kind", choices=["auto", "word", "quiz", "long", "review", "story", "problem", "listen"], default="auto")
     ap.add_argument("--style", choices=["recall", "quiz"], help="for --kind review (default: by date)")
     ap.add_argument("--story", help="for --kind story: stories/<name>.json (empty = next ready story)")
+    ap.add_argument("--problem", help="for --kind problem: problems/<name>.json (empty = next in the queue)")
     ap.add_argument("--word")
     ap.add_argument("--words", help="comma-separated, for quiz/long")
     ap.add_argument("--out", default=os.path.join(ROOT, "out"))
@@ -151,6 +159,12 @@ def main():
             arg = next_story({e["word"] for e in pub if e.get("kind", "word") == "word" and "word" in e})
             if not arg:
                 print("No story ready: add one to stories/queue.json (all its words must be posted)", file=sys.stderr); sys.exit(2)
+    elif kind == "problem":
+        kind, style, arg = "review", "problem", a.problem or next_problem()
+        if not arg:
+            print("No topic left: add one to problems/queue.json", file=sys.stderr); sys.exit(2)
+    elif kind == "review" and not a.style and not a.words and next_problem():
+        style, arg = "problem", next_problem()
     elif kind == "review":
         style, arg = plan_review()
         if style is None:
@@ -168,7 +182,25 @@ def main():
     else:
         arg = a.words.split(",") if a.words else plan()[1]
 
-    if kind == "review" and style == "story":
+    if kind == "review" and style == "problem":
+        try:
+            from engine.problem import render_problem
+            tp = load(f"problems/{arg}.json")
+            video = os.path.join(a.out, "problem.mp4")
+            dur = render_problem(tp, video, preview_png=os.path.join(a.out, "problem.png"))
+            # recorded as a 12:00 review post, like stories, so the upload steps need no special case
+            meta = {"kind": "review", "style": "problem", "problem": arg, "words": [arg], **problem_meta(tp)}
+        except Exception as e:
+            if a.kind == "problem":        # asked for by hand: show the error
+                raise
+            print(f"::warning::problem video '{arg}' failed ({e}); making a word review instead")
+            style, arg = plan_review()
+            if style is None:
+                print(arg, file=sys.stderr); sys.exit(2)
+
+    if kind == "review" and style == "problem":
+        pass
+    elif kind == "review" and style == "story":
         from engine.story import render_story
         st = story(arg)
         words = [word(l["word"]) for l in st["lines"]]

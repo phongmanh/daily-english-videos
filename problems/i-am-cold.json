@@ -1,0 +1,29 @@
+{
+ "name": "i-am-cold",
+ "place": "street",
+ "a": "linh",
+ "b": "tom",
+ "wrong": "I’m cold.",
+ "wrong_show": "I’m cold.",
+ "wrong_vi": "= tôi bị cảm ???",
+ "react": "Here, take my jacket!",
+ "right": "I have a cold.",
+ "right_show": "I have a cold.",
+ "right_vi": "Tôi bị cảm.",
+ "examples": [
+  {
+   "en": "I’m cold.",
+   "vi": "Tôi thấy lạnh."
+  },
+  {
+   "en": "I have a headache.",
+   "vi": "Tôi bị đau đầu."
+  }
+ ],
+ "quiz": {
+  "vi": "Cô ấy bị cảm",
+  "blank": "She _____|a cold.",
+  "answer": "She has a cold.",
+  "answer_show": "She has|a cold."
+ }
+}

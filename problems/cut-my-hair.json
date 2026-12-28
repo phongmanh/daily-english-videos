@@ -1,0 +1,29 @@
+{
+ "name": "cut-my-hair",
+ "place": "street",
+ "a": "hoa",
+ "b": "ben",
+ "wrong": "I cut my hair.",
+ "wrong_show": "I cut my hair.",
+ "wrong_vi": "= tôi tự cắt tóc ???",
+ "react": "By yourself?",
+ "right": "I got a haircut.",
+ "right_show": "I got a haircut.",
+ "right_vi": "Tôi đi cắt tóc (ở tiệm).",
+ "examples": [
+  {
+   "en": "I need a haircut.",
+   "vi": "Tôi cần đi cắt tóc."
+  },
+  {
+   "en": "Nice haircut!",
+   "vi": "Kiểu tóc mới đẹp đó!"
+  }
+ ],
+ "quiz": {
+  "vi": "Hôm qua tôi đi cắt tóc",
+  "blank": "I _____ a haircut|yesterday.",
+  "answer": "I got a haircut yesterday.",
+  "answer_show": "I got a haircut|yesterday."
+ }
+}
