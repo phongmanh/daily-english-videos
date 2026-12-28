@@ -1,0 +1,29 @@
+{
+ "name": "drink-medicine",
+ "place": "home",
+ "a": "nam",
+ "b": "hoa",
+ "wrong": "I drink medicine.",
+ "wrong_show": "I drink medicine.",
+ "wrong_vi": "= tôi uống thuốc ???",
+ "react": "With a straw?",
+ "right": "I take medicine.",
+ "right_show": "I take medicine.",
+ "right_vi": "Tôi uống thuốc.",
+ "examples": [
+  {
+   "en": "Take this pill.",
+   "vi": "Uống viên thuốc này đi."
+  },
+  {
+   "en": "Did you take your medicine?",
+   "vi": "Bạn uống thuốc chưa?"
+  }
+ ],
+ "quiz": {
+  "vi": "Uống thuốc đi!",
+  "blank": "_____ your|medicine!",
+  "answer": "Take your medicine!",
+  "answer_show": "Take your|medicine!"
+ }
+}

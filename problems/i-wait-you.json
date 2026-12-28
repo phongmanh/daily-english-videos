@@ -1,0 +1,29 @@
+{
+ "name": "i-wait-you",
+ "place": "street",
+ "a": "mai",
+ "b": "nam",
+ "wrong": "I wait you here.",
+ "wrong_show": "I wait you here.",
+ "wrong_vi": "= tôi đợi bạn ở đây ???",
+ "react": "Wait... what?",
+ "right": "I’m waiting for you.",
+ "right_show": "I’m waiting|for you.",
+ "right_vi": "Tôi đang đợi bạn.",
+ "examples": [
+  {
+   "en": "Wait for me!",
+   "vi": "Đợi mình với!"
+  },
+  {
+   "en": "I’m waiting for the bus.",
+   "vi": "Tôi đang đợi xe buýt."
+  }
+ ],
+ "quiz": {
+  "vi": "Tôi đang đợi bạn tôi",
+  "blank": "I’m waiting|_____ my friend.",
+  "answer": "I’m waiting for my friend.",
+  "answer_show": "I’m waiting|for my friend."
+ }
+}

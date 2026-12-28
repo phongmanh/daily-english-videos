@@ -1,0 +1,21 @@
+{
+ "name": "open-the-light",
+ "custom": true,
+ "wrong": "Open the light",
+ "right": "Turn on the light",
+ "right_vi": "bật đèn / mở đèn",
+ "examples": [
+  {
+   "en": "Turn on the fan.",
+   "vi": "Bật quạt lên."
+  },
+  {
+   "en": "Open the door.",
+   "vi": "Mở cửa ra."
+  }
+ ],
+ "quiz": {
+  "vi": "Mở máy lạnh đi!",
+  "answer": "Turn on the AC!"
+ }
+}

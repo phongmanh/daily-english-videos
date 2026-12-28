@@ -1,0 +1,22 @@
+{
+ "name": "im-fine-thank-you",
+ "custom": true,
+ "wrong": "I'm fine, thank you. And you?",
+ "right": "Pretty good! You?",
+ "right_vi": "Khá ổn! Còn bạn?",
+ "examples": [
+  {
+   "en": "Not bad, thanks!",
+   "vi": "Cũng ổn, cảm ơn nha!"
+  },
+  {
+   "en": "A bit tired, actually.",
+   "vi": "Thật ra hơi mệt."
+  }
+ ],
+ "quiz": {
+  "vi": "How are you?",
+  "answer": "Pretty good! You?"
+ },
+ "fine": true
+}

@@ -2,8 +2,8 @@ name: Daily video
 
 # Two posts a day:
 #   18:00  a new word Short every day
-#   12:00  review Short: 3 words already posted ("Do you remember?" or an A/B/C quiz, alternating);
-#          on Tue/Thu/Sun, the next story from stories/queue.json instead (when all its words are posted)
+#   12:00  the next "problem first" Short from problems/queue.json; when that queue is empty, a review Short
+#          of words already posted (recall or quiz, or a ready story on Tue/Thu/Sun)
 #   The weekly long video is paused (LONG_VIDEO=off in scripts/make_video.py). When turned back on,
 #   it takes the 18:00 slot every 6th day, on YouTube only (Facebook, Instagram and TikTok skip it).
 # Runs at night (off the hour, so GitHub delays don't matter); the videos are scheduled to go public later.
@@ -21,7 +21,7 @@ on:
       kind:
         description: "What to make (auto = next in the cycle)"
         type: choice
-        options: [auto, word, review, story, long, quiz]
+        options: [auto, word, review, problem, story, long, quiz]
         default: auto
       word:
         description: "For kind=word: which word (empty = next in queue)"
@@ -31,6 +31,9 @@ on:
         required: false
       story:
         description: "For kind=story: story name in stories/ (empty = next ready story)"
+        required: false
+      problem:
+        description: "For kind=problem: topic name in problems/ (empty = next in the queue)"
         required: false
       platforms:
         description: "Where to upload"
@@ -73,6 +76,7 @@ jobs:
           esac
           [ "$IN_KIND" = "review" ] && SLOT=review
           [ "$IN_KIND" = "story" ] && SLOT=review
+          [ "$IN_KIND" = "problem" ] && SLOT=review
           echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
           # Vietnam time (UTC+7) when the post goes public
           if [ "$SLOT" = "review" ]; then echo "hour=12"; else echo "hour=18"; fi >> "$GITHUB_OUTPUT"
@@ -115,15 +119,17 @@ jobs:
 
       - name: Make the video
         env:
-          IN_KIND: ${{ inputs.kind == 'story' && 'story' || needs.check.outputs.slot == 'review' && 'review' || inputs.kind || 'auto' }}
+          IN_KIND: ${{ inputs.kind == 'story' && 'story' || inputs.kind == 'problem' && 'problem' || needs.check.outputs.slot == 'review' && 'review' || inputs.kind || 'auto' }}
           IN_WORD: ${{ inputs.word }}
           IN_WORDS: ${{ inputs.words }}
           IN_STORY: ${{ inputs.story }}
+          IN_PROBLEM: ${{ inputs.problem }}
         run: |
           args=(--kind "$IN_KIND")
           [ -n "$IN_WORD" ] && args+=(--word "$IN_WORD")
           [ -n "$IN_WORDS" ] && args+=(--words "$IN_WORDS")
           [ -n "$IN_STORY" ] && args+=(--story "$IN_STORY")
+          [ -n "$IN_PROBLEM" ] && args+=(--problem "$IN_PROBLEM")
           python scripts/make_video.py "${args[@]}"
           echo "KIND=$(python -c "import json;print(json.load(open('out/meta.json'))['kind'])")" >> $GITHUB_ENV
           echo "LABEL=$(python -c "import json;print('-'.join(json.load(open('out/meta.json'))['words']))")" >> $GITHUB_ENV

@@ -52,6 +52,8 @@ else:
         entry["style"] = meta["style"]
     if meta.get("story"):
         entry["story"] = meta["story"]
+    if meta.get("problem"):
+        entry["problem"] = meta["problem"]
     if a.tiktok:
         entry["tiktok_id"] = a.tiktok
     if a.fb_mode:

@@ -1,0 +1,29 @@
+{
+ "name": "im-boring",
+ "place": "cafe",
+ "a": "mai",
+ "b": "ben",
+ "wrong": "I’m boring.",
+ "wrong_show": "I’m boring.",
+ "wrong_vi": "= tôi là người nhàm chán ???",
+ "react": "You? No, you’re not!",
+ "right": "I’m bored.",
+ "right_show": "I’m bored.",
+ "right_vi": "Tôi thấy chán.",
+ "examples": [
+  {
+   "en": "I’m bored at home.",
+   "vi": "Ở nhà chán quá."
+  },
+  {
+   "en": "This film is boring.",
+   "vi": "Phim này chán quá."
+  }
+ ],
+ "quiz": {
+  "vi": "Lớp học này chán quá!",
+  "blank": "This class|is _____.",
+  "answer": "This class is boring.",
+  "answer_show": "This class|is boring."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "very-like",
+ "place": "cafe",
+ "a": "nam",
+ "b": "linh",
+ "wrong": "I very like it.",
+ "wrong_show": "I very like it.",
+ "wrong_vi": "= tôi rất thích nó ???",
+ "react": "Very... what?",
+ "right": "I really like it.",
+ "right_show": "I really like it.",
+ "right_vi": "Tôi rất thích nó.",
+ "examples": [
+  {
+   "en": "I really like this song.",
+   "vi": "Tôi rất thích bài hát này."
+  },
+  {
+   "en": "I like it very much.",
+   "vi": "Tôi thích nó lắm."
+  }
+ ],
+ "quiz": {
+  "vi": "Tôi rất thích cà phê",
+  "blank": "I _____|like coffee.",
+  "answer": "I really like coffee.",
+  "answer_show": "I really|like coffee."
+ }
+}

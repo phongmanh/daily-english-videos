@@ -8,7 +8,7 @@ YouTube gets title + body (+ #shorts for Shorts). Facebook/Instagram get the bod
 
 BRAND = "Daily English"
 CTA = "🔁 Listen, repeat out loud, and write your own sentence in the comments!"
-SCHEDULE = "📅 New word every day at 6 PM, review at 12 PM · Từ mới lúc 18:00, ôn tập lúc 12:00"
+SCHEDULE = "📅 New word every day at 6 PM, speaking tip at 12 PM · Từ mới lúc 18:00, sửa lỗi nói lúc 12:00"
 PLAY = "🧩 Đố bạn đoán được từ hôm qua! Daily word puzzle: https://phongmanh.github.io/daily-english-videos/play/"
 HASHTAGS = "#DailyEnglish #LearnEnglish #EnglishVocabulary #EnglishPronunciation #HocTiengAnh #TuVungTiengAnh"
 TAGS = ["daily english", "learn english", "english vocabulary", "english pronunciation",
@@ -118,3 +118,17 @@ def story_meta(story, words):
             "description": _body(lines, shorts=True),
             "facebook_description": _body(lines, shorts=False),
             "tags": TAGS + ["english story", "short english story", "learn english with stories"] + names}
+
+def problem_meta(tp):
+    """Problem-first Short: a sentence learners often say wrong, and what to say instead (posted at 12:00)."""
+    wrong, right = tp["wrong"].rstrip("."), tp["right"].rstrip(".")
+    lines = [f"🇻🇳 Bạn có hay nói “{wrong}” không?",
+             f"✅ Say: {right} → {tp['right_vi']}", ""] + \
+            [f"• {e['en']} – {e['vi']}" for e in tp["examples"]] + \
+            ["", f"💬 Đến lượt bạn: “{tp['quiz']['vi']}” nói tiếng Anh thế nào? Viết vào bình luận nhé!"]
+    # "fine": the sentence is correct, just overused
+    hook = f"Đừng nói hoài “{wrong}”! Nói sao cho hay?" if tp.get("fine") else f"Đừng nói “{wrong}”! Nói sao cho đúng?"
+    return {"title": _fit(f"{hook} | {BRAND} #shorts"),
+            "description": _body(lines, shorts=True),
+            "facebook_description": _body(lines, shorts=False),
+            "tags": TAGS + ["lỗi sai tiếng anh", "tiếng anh giao tiếp", "common english mistakes", right]}

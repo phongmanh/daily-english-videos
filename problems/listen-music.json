@@ -1,0 +1,29 @@
+{
+ "name": "listen-music",
+ "place": "home",
+ "a": "ben",
+ "b": "linh",
+ "wrong": "I listen music.",
+ "wrong_show": "I listen music.",
+ "wrong_vi": "= tôi nghe nhạc ???",
+ "react": "Listen, music!",
+ "right": "I listen to music.",
+ "right_show": "I listen to music.",
+ "right_vi": "Tôi nghe nhạc.",
+ "examples": [
+  {
+   "en": "Listen to me!",
+   "vi": "Nghe tôi nói nè!"
+  },
+  {
+   "en": "I listen to podcasts.",
+   "vi": "Tôi hay nghe podcast."
+  }
+ ],
+ "quiz": {
+  "vi": "Tôi thích nghe nhạc",
+  "blank": "I like listening|_____ music.",
+  "answer": "I like listening to music.",
+  "answer_show": "I like listening|to music."
+ }
+}
