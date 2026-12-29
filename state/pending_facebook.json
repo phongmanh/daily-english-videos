@@ -9,16 +9,5 @@
   "video": "snowflake.mp4",
   "publish_at": "2026-12-29T18:00:00+07:00",
   "created": 1798487050
- },
- {
-  "run_id": "52371607405",
-  "artifact": "review-open-the-light",
-  "kind": "review",
-  "words": [
-   "open-the-light"
-  ],
-  "video": "problem.mp4",
-  "publish_at": "2026-12-29T12:00:00+07:00",
-  "created": 1798487186
  }
 ]
