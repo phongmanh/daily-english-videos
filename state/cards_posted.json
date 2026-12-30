@@ -180,6 +180,13 @@
    "slot": "2026-12-31T07:00:00+07:00",
    "facebook_id": "122119773111563932",
    "state": "SCHEDULED"
+  },
+  {
+   "card": "look",
+   "slot": "2027-01-01T07:00:00+07:00",
+   "facebook_id": "122120261013563932",
+   "state": "SCHEDULED",
+   "word": "peek"
   }
  ]
 }
