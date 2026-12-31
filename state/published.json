@@ -1070,6 +1070,20 @@
    "made_at": "2026-12-31T19:44:38+00:00",
    "word": "mellow",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "review",
+   "youtube_id": "qfdCBICa1LQ",
+   "facebook_id": "2113797202654689",
+   "instagram_id": "",
+   "publish_at": "2027-01-01T12:00:00+07:00",
+   "made_at": "2026-12-31T19:46:29+00:00",
+   "words": [
+    "drink-medicine"
+   ],
+   "style": "problem",
+   "problem": "drink-medicine",
+   "fb_mode": "scheduled"
   }
  ]
 }
