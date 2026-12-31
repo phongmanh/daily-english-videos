@@ -9,16 +9,5 @@
   "video": "peek.mp4",
   "publish_at": "2026-12-31T18:00:00+07:00",
   "created": 1798659861
- },
- {
-  "run_id": "52826453451",
-  "artifact": "review-very-happy",
-  "kind": "review",
-  "words": [
-   "very-happy"
-  ],
-  "video": "problem.mp4",
-  "publish_at": "2026-12-31T12:00:00+07:00",
-  "created": 1798660003
  }
 ]
