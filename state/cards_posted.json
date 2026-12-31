@@ -187,6 +187,13 @@
    "facebook_id": "122120261013563932",
    "state": "SCHEDULED",
    "word": "peek"
+  },
+  {
+   "card": "calm",
+   "slot": "2027-01-02T07:00:00+07:00",
+   "facebook_id": "122120647917563932",
+   "state": "SCHEDULED",
+   "word": "mellow"
   }
  ]
 }
