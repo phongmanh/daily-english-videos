@@ -1060,6 +1060,16 @@
    "style": "problem",
    "problem": "very-happy",
    "fb_mode": "live"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "fCXPYDYQoM4",
+   "facebook_id": "1924854752185894",
+   "instagram_id": "",
+   "publish_at": "2027-01-01T18:00:00+07:00",
+   "made_at": "2026-12-31T19:44:38+00:00",
+   "word": "mellow",
+   "fb_mode": "scheduled"
   }
  ]
 }
