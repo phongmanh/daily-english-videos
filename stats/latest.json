@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-30 16:33",
+ "collected_at": "2026-12-31 16:36",
  "days": 90,
  "youtube": {
   "channel": {
    "subscribers": 7,
-   "views": 3897
+   "views": 4051
   },
   "videos": [
    {
@@ -1063,7 +1063,7 @@
     "label": "pebble, toasty",
     "title": "youtu.be/w1YbbBTFFL0",
     "published": "2026-12-26T12:00:00+07:00",
-    "views": 56,
+    "views": 55,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -1078,13 +1078,13 @@
     "label": "cheerful",
     "title": "youtu.be/U77sNVBSwF8",
     "published": "2026-12-26T18:00:00+07:00",
-    "views": 86,
+    "views": 90,
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 5,
-    "avg_view_seconds": 16,
-    "avg_view_percent": 66.9,
+    "watch_minutes": 8,
+    "avg_view_seconds": 24,
+    "avg_view_percent": 103.7,
     "subs_gained": 0
    },
    {
@@ -1093,13 +1093,13 @@
     "label": "sprinkle, bounce, sturdy, toasty, glide",
     "title": "youtu.be/0UCz8wfKqQs",
     "published": "2026-12-27T12:00:00+07:00",
-    "views": 52,
+    "views": 67,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 4,
+    "watch_minutes": 5,
     "avg_view_seconds": 15,
-    "avg_view_percent": 45.2,
+    "avg_view_percent": 43.4,
     "subs_gained": 0
    },
    {
@@ -1108,24 +1108,47 @@
     "label": "tangy",
     "title": "youtu.be/ckrh1M_0vr8",
     "published": "2026-12-27T18:00:00+07:00",
-    "views": 23,
+    "views": 57,
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "watch_minutes": 2,
-    "avg_view_seconds": 17,
-    "avg_view_percent": 72.4,
+    "watch_minutes": 5,
+    "avg_view_seconds": 13,
+    "avg_view_percent": 56.0,
     "subs_gained": 1
+   },
+   {
+    "id": "3vtnqa2m4SM",
+    "kind": "word",
+    "label": "flutter",
+    "title": "youtu.be/3vtnqa2m4SM",
+    "published": "2026-12-28T18:00:00+07:00",
+    "views": 34,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 1,
+    "avg_view_seconds": 10,
+    "avg_view_percent": 38.8,
+    "subs_gained": 0
+   },
+   {
+    "id": "5iR8jvSkD4E",
+    "kind": "review-problem",
+    "label": "open-the-light",
+    "title": "youtu.be/5iR8jvSkD4E",
+    "published": "2026-12-29T12:00:00+07:00",
+    "views": 68,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_minutes": 9,
+    "avg_view_seconds": 20,
+    "avg_view_percent": 106.2,
+    "subs_gained": 0
    }
   ],
   "daily": [
-   {
-    "day": "2026-10-01",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
    {
     "day": "2026-10-02",
     "views": 0,
@@ -1723,8 +1746,8 @@
    },
    {
     "day": "2026-12-26",
-    "views": 247,
-    "estimatedMinutesWatched": 15,
+    "views": 242,
+    "estimatedMinutesWatched": 14,
     "subscribersGained": 0,
     "subscribersLost": 0
    },
@@ -1734,13 +1757,20 @@
     "estimatedMinutesWatched": 6,
     "subscribersGained": 1,
     "subscribersLost": 1
+   },
+   {
+    "day": "2026-12-28",
+    "views": 159,
+    "estimatedMinutesWatched": 16,
+    "subscribersGained": 0,
+    "subscribersLost": 0
    }
   ],
   "traffic_sources": {
-   "SHORTS": 3502,
-   "YT_SEARCH": 264,
+   "SHORTS": 3649,
+   "YT_SEARCH": 278,
    "SUBSCRIBER": 44,
-   "YT_OTHER_PAGE": 27,
+   "YT_OTHER_PAGE": 29,
    "YT_CHANNEL": 20,
    "NOTIFICATION": 13,
    "RELATED_VIDEO": 12,
@@ -1749,7 +1779,7 @@
    "NO_LINK_OTHER": 1
   },
   "top_countries": {
-   "VN": 853,
+   "VN": 895,
    "IN": 54,
    "GB": 0,
    "ID": 0,
@@ -5001,11 +5031,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 3096,
+     "post_video_avg_time_watched": 3080,
      "post_video_social_actions": {},
-     "post_video_view_time": 733764,
-     "blue_reels_play_count": 237,
-     "fb_reels_total_plays": 262,
+     "post_video_view_time": 736234,
+     "blue_reels_play_count": 239,
+     "fb_reels_total_plays": 264,
      "fb_reels_replay_count": 25,
      "post_video_retention_graph": {
       "0": 1,
@@ -6335,11 +6365,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 2341,
+     "post_video_avg_time_watched": 2342,
      "post_video_social_actions": {},
-     "post_video_view_time": 259940,
-     "blue_reels_play_count": 111,
-     "fb_reels_total_plays": 118,
+     "post_video_view_time": 262411,
+     "blue_reels_play_count": 112,
+     "fb_reels_total_plays": 119,
      "fb_reels_replay_count": 7,
      "post_video_retention_graph": {
       "0": 1,
@@ -6504,11 +6534,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 3
      },
-     "post_video_avg_time_watched": 3157,
+     "post_video_avg_time_watched": 3153,
      "post_video_social_actions": {},
-     "post_video_view_time": 685121,
-     "blue_reels_play_count": 217,
-     "fb_reels_total_plays": 236,
+     "post_video_view_time": 687555,
+     "blue_reels_play_count": 218,
+     "fb_reels_total_plays": 237,
      "fb_reels_replay_count": 19,
      "post_video_retention_graph": {
       "0": 1,
@@ -6555,50 +6585,50 @@
     "url": "/reel/2361169284737155/",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2931,
+     "post_video_avg_time_watched": 2942,
      "post_video_social_actions": {},
-     "post_video_view_time": 876637,
-     "blue_reels_play_count": 299,
-     "fb_reels_total_plays": 313,
+     "post_video_view_time": 882732,
+     "blue_reels_play_count": 300,
+     "fb_reels_total_plays": 314,
      "fb_reels_replay_count": 14,
      "post_video_retention_graph": {
-      "0": 0.973,
+      "0": 0.9737,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.9189,
-      "5": 0.8649,
-      "6": 0.7568,
-      "7": 0.7568,
-      "8": 0.7297,
-      "9": 0.7297,
-      "10": 0.7297,
-      "11": 0.6757,
-      "12": 0.6216,
-      "13": 0.5946,
-      "14": 0.5135,
-      "15": 0.4865,
-      "16": 0.4595,
-      "17": 0.4054,
-      "18": 0.3784,
-      "19": 0.3514,
-      "20": 0.3514,
-      "21": 0.3514,
-      "22": 0.3514,
-      "23": 0.3514,
-      "24": 0.3514,
-      "25": 0.3514,
-      "26": 0.2973,
-      "27": 0.2703,
-      "28": 0.2432,
-      "29": 0.2432,
-      "30": 0.1892,
-      "31": 0.1892,
-      "32": 0.1892,
-      "33": 0.1622,
-      "34": 0.1351,
-      "35": 0.1351,
-      "36": 0.1351
+      "4": 0.9211,
+      "5": 0.8684,
+      "6": 0.7632,
+      "7": 0.7368,
+      "8": 0.7105,
+      "9": 0.7105,
+      "10": 0.7105,
+      "11": 0.6579,
+      "12": 0.6053,
+      "13": 0.5789,
+      "14": 0.5,
+      "15": 0.4737,
+      "16": 0.4474,
+      "17": 0.3947,
+      "18": 0.3684,
+      "19": 0.3421,
+      "20": 0.3421,
+      "21": 0.3421,
+      "22": 0.3421,
+      "23": 0.3421,
+      "24": 0.3421,
+      "25": 0.3421,
+      "26": 0.2895,
+      "27": 0.2632,
+      "28": 0.2368,
+      "29": 0.2368,
+      "30": 0.1842,
+      "31": 0.1842,
+      "32": 0.1842,
+      "33": 0.1579,
+      "34": 0.1316,
+      "35": 0.1316,
+      "36": 0.1316
      },
      "post_video_followers": 3
     }
@@ -6616,34 +6646,34 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 39
      },
-     "post_video_avg_time_watched": 5134,
+     "post_video_avg_time_watched": 5136,
      "post_video_social_actions": {},
-     "post_video_view_time": 26906128,
-     "blue_reels_play_count": 5245,
-     "fb_reels_total_plays": 6121,
-     "fb_reels_replay_count": 876,
+     "post_video_view_time": 26984943,
+     "blue_reels_play_count": 5254,
+     "fb_reels_total_plays": 6134,
+     "fb_reels_replay_count": 880,
      "post_video_retention_graph": {
       "0": 0.9994,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.9435,
-      "5": 0.8693,
-      "6": 0.7971,
-      "7": 0.7029,
-      "8": 0.5886,
-      "9": 0.5521,
-      "10": 0.5214,
-      "11": 0.4874,
-      "12": 0.4497,
-      "13": 0.4309,
-      "14": 0.4127,
-      "15": 0.397,
-      "16": 0.3907,
-      "17": 0.3681,
-      "18": 0.3442,
-      "19": 0.3178,
-      "20": 0.2915
+      "4": 0.9436,
+      "5": 0.8697,
+      "6": 0.7976,
+      "7": 0.7036,
+      "8": 0.5896,
+      "9": 0.5533,
+      "10": 0.5226,
+      "11": 0.4881,
+      "12": 0.4505,
+      "13": 0.4317,
+      "14": 0.4135,
+      "15": 0.3979,
+      "16": 0.3916,
+      "17": 0.369,
+      "18": 0.3452,
+      "19": 0.3189,
+      "20": 0.2926
      },
      "post_video_followers": 18
     }
@@ -6661,44 +6691,91 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 3
      },
-     "post_video_avg_time_watched": 4324,
+     "post_video_avg_time_watched": 4269,
      "post_video_social_actions": {},
-     "post_video_view_time": 1349298,
-     "blue_reels_play_count": 314,
-     "fb_reels_total_plays": 345,
-     "fb_reels_replay_count": 31,
+     "post_video_view_time": 1362031,
+     "blue_reels_play_count": 319,
+     "fb_reels_total_plays": 351,
+     "fb_reels_replay_count": 32,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.8594,
-      "5": 0.7344,
-      "6": 0.6719,
-      "7": 0.625,
-      "8": 0.6094,
-      "9": 0.4844,
-      "10": 0.4531,
-      "11": 0.4063,
-      "12": 0.4063,
-      "13": 0.3906,
-      "14": 0.3594,
-      "15": 0.3281,
-      "16": 0.2969,
-      "17": 0.2969,
-      "18": 0.2656,
-      "19": 0.2656,
-      "20": 0.2031,
-      "21": 0.1875,
-      "22": 0.1875,
-      "23": 0.1719,
-      "24": 0.1719,
-      "25": 0.1719,
-      "26": 0.1719,
-      "27": 0.1406,
-      "28": 0.1406
+      "4": 0.8636,
+      "5": 0.7273,
+      "6": 0.6515,
+      "7": 0.6061,
+      "8": 0.5909,
+      "9": 0.4697,
+      "10": 0.4394,
+      "11": 0.3939,
+      "12": 0.3939,
+      "13": 0.3788,
+      "14": 0.3485,
+      "15": 0.3182,
+      "16": 0.2879,
+      "17": 0.2879,
+      "18": 0.2576,
+      "19": 0.2576,
+      "20": 0.197,
+      "21": 0.1818,
+      "22": 0.1818,
+      "23": 0.1667,
+      "24": 0.1667,
+      "25": 0.1667,
+      "26": 0.1667,
+      "27": 0.1364,
+      "28": 0.1364
      },
      "post_video_followers": 1
+    }
+   },
+   {
+    "id": "1744464633984443",
+    "kind": "word",
+    "label": "chilly",
+    "fb_mode": "scheduled",
+    "title": "🇻🇳 chilly nghĩa là gì? → se lạnh, hơi lạnh\n📖 Word of the Day",
+    "published": "2026-12-29T19:43:54+0000",
+    "length_s": 22.666,
+    "url": "/reel/1744464633984443/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 1569,
+     "post_video_social_actions": {},
+     "post_video_view_time": 25114,
+     "blue_reels_play_count": 16,
+     "fb_reels_total_plays": 17,
+     "fb_reels_replay_count": 1,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0
+     },
+     "post_video_followers": 0
     }
    },
    {
@@ -6714,41 +6791,82 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 5657,
+     "post_video_avg_time_watched": 5486,
      "post_video_social_actions": {},
-     "post_video_view_time": 1312427,
-     "blue_reels_play_count": 233,
-     "fb_reels_total_plays": 256,
-     "fb_reels_replay_count": 23,
+     "post_video_view_time": 1366100,
+     "blue_reels_play_count": 249,
+     "fb_reels_total_plays": 277,
+     "fb_reels_replay_count": 28,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.8364,
-      "5": 0.7455,
-      "6": 0.6182,
-      "7": 0.5636,
-      "8": 0.4545,
-      "9": 0.3636,
-      "10": 0.3273,
-      "11": 0.2727,
-      "12": 0.2182,
-      "13": 0.2,
-      "14": 0.1636,
-      "15": 0.1455,
-      "16": 0.1455
+      "4": 0.8136,
+      "5": 0.7288,
+      "6": 0.6102,
+      "7": 0.5593,
+      "8": 0.4576,
+      "9": 0.3729,
+      "10": 0.339,
+      "11": 0.2712,
+      "12": 0.2203,
+      "13": 0.2034,
+      "14": 0.1695,
+      "15": 0.1525,
+      "16": 0.1525
      },
      "post_video_followers": 1
+    }
+   },
+   {
+    "id": "2268523274050376",
+    "kind": "review-problem",
+    "label": "very-happy",
+    "fb_mode": "live",
+    "title": "🇻🇳 Bạn có hay nói “I'm very happy” không?\n✅ Say: I'm thrille",
+    "published": "2026-12-31T04:49:27+0000",
+    "length_s": 16,
+    "url": "/reel/2268523274050376/",
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 3
+     },
+     "post_video_avg_time_watched": 4039,
+     "post_video_social_actions": {},
+     "post_video_view_time": 828072,
+     "blue_reels_play_count": 205,
+     "fb_reels_total_plays": 237,
+     "fb_reels_replay_count": 32,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.9623,
+      "5": 0.8491,
+      "6": 0.717,
+      "7": 0.6415,
+      "8": 0.5849,
+      "9": 0.5094,
+      "10": 0.4906,
+      "11": 0.4906,
+      "12": 0.4717,
+      "13": 0.3962,
+      "14": 0.3208,
+      "15": 0.3208,
+      "16": 0.3208,
+      "17": 0.3019,
+      "18": 0.3019,
+      "19": 0.2642,
+      "20": 0.2075
+     },
+     "post_video_followers": 0
     }
    }
   ],
   "daily": {
    "page_follows": [
-    {
-     "day": "2026-10-03",
-     "value": 6
-    },
     {
      "day": "2026-10-04",
      "value": 6
@@ -7096,13 +7214,13 @@
     {
      "day": "2026-12-29",
      "value": 378
+    },
+    {
+     "day": "2026-12-30",
+     "value": 398
     }
    ],
    "page_daily_follows_unique": [
-    {
-     "day": "2026-10-03",
-     "value": 0
-    },
     {
      "day": "2026-10-04",
      "value": 0
@@ -7450,13 +7568,13 @@
     {
      "day": "2026-12-29",
      "value": 1
+    },
+    {
+     "day": "2026-12-30",
+     "value": 20
     }
    ],
    "page_post_engagements": [
-    {
-     "day": "2026-10-03",
-     "value": 0
-    },
     {
      "day": "2026-10-04",
      "value": 0
@@ -7804,13 +7922,13 @@
     {
      "day": "2026-12-29",
      "value": 6
+    },
+    {
+     "day": "2026-12-30",
+     "value": 47
     }
    ],
    "page_video_views": [
-    {
-     "day": "2026-10-03",
-     "value": 0
-    },
     {
      "day": "2026-10-04",
      "value": 0
@@ -8158,6 +8276,10 @@
     {
      "day": "2026-12-29",
      "value": 121
+    },
+    {
+     "day": "2026-12-30",
+     "value": 1638
     }
    ]
   }
@@ -8166,7 +8288,7 @@
   "account": {
    "username": "daily_english_mn",
    "followers": 15,
-   "posts": 71
+   "posts": 73
   },
   "videos": [
    {
@@ -9646,18 +9768,60 @@
     "title": "🇻🇳 Bạn có hay nói “I’m boring” không?\n✅ Say: I’m bored → Tôi",
     "published": "2026-12-30T04:49:28+0000",
     "url": "https://www.instagram.com/reel/Dhi3HJGuwFX/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 7,
-     "reach": 8,
-     "likes": 0,
+     "views": 40,
+     "reach": 36,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 1,
-     "total_interactions": 1,
-     "ig_reels_avg_watch_time": 3534,
-     "ig_reels_video_view_total_time": 24739
+     "total_interactions": 2,
+     "ig_reels_avg_watch_time": 6773,
+     "ig_reels_video_view_total_time": 223537
+    }
+   },
+   {
+    "id": "18120156863157590",
+    "kind": "word",
+    "label": "chilly",
+    "title": "🇻🇳 chilly nghĩa là gì? → se lạnh, hơi lạnh\n📖 Word of the Day",
+    "published": "2026-12-30T10:49:15+0000",
+    "url": "https://www.instagram.com/reel/Dhi21n6PBeY/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 5,
+     "reach": 5,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 726,
+     "ig_reels_video_view_total_time": 3630
+    }
+   },
+   {
+    "id": "17922351321555235",
+    "kind": "review-problem",
+    "label": "very-happy",
+    "title": "🇻🇳 Bạn có hay nói “I'm very happy” không?\n✅ Say: I'm thrille",
+    "published": "2026-12-31T04:49:18+0000",
+    "url": "https://www.instagram.com/reel/Dhlb8N8NKAo/",
+    "likes": 2,
+    "comments": 0,
+    "insights": {
+     "views": 35,
+     "reach": 32,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 2,
+     "ig_reels_avg_watch_time": 2372,
+     "ig_reels_video_view_total_time": 78301
     }
    }
   ]
