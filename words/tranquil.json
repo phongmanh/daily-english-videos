@@ -1,0 +1,76 @@
+{
+ "word": "tranquil",
+ "ipa": "/ˈtræŋkwɪl/",
+ "pos": "adjective",
+ "vi": "yên bình, tĩnh lặng",
+ "meaning": "Calm, quiet and peaceful.",
+ "mean_say": "calm, quiet and peaceful.",
+ "example": "The lake was tranquil in the early morning.",
+ "ex_say": "The lake was tranquil in the early morning.",
+ "forms": [
+  "tranquil"
+ ],
+ "ph": "tɹˈæŋkwɪl",
+ "syl": [
+  "tɹˈæŋ",
+  "kwɪl"
+ ],
+ "chips": [
+  "tran",
+  "quil"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "TRANG",
+   true
+  ],
+  [
+   "-kwil",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"qu\" sounds like \"kw\".",
+ "note_say": "The stress is on the first syllable. Q U sounds like K W.",
+ "tip": "It's a little more formal than \"quiet\" or \"calm\".",
+ "tip_say": "It's a little more formal than quiet or calm.",
+ "vn_tip": "Nói liền cụm “tr” (không phải “tr” tiếng Việt) và “qu” là /kw/: “TRENG-kwil”.",
+ "vn_tip_say": "Say T R together, and Q U like K W. Tranquil.",
+ "bg": [
+  212,
+  230,
+  234
+ ],
+ "accent": [
+  50,
+  110,
+  120
+ ],
+ "scene": "A tranquil misty lake at dawn with a small wooden rowboat resting by a jetty, pine trees on the far shore, gentle ripples, mist drifting and a heron standing in the reeds.",
+ "card": {
+  "base": "quiet",
+  "base_vi": "yên tĩnh",
+  "base_strength": 2,
+  "fits": "The lake was ___ in the early morning.",
+  "words": [
+   {
+    "word": "still",
+    "vi": "tĩnh lặng",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "peaceful",
+    "vi": "yên bình",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "tranquil",
+    "vi": "yên bình, tĩnh lặng",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

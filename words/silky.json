@@ -1,0 +1,76 @@
+{
+ "word": "silky",
+ "ipa": "/ˈsɪlki/",
+ "pos": "adjective",
+ "vi": "mượt mà, mềm mượt",
+ "meaning": "Very soft and smooth, like silk.",
+ "mean_say": "very soft and smooth, like silk.",
+ "example": "The cat's fur is so silky.",
+ "ex_say": "The cat's fur is so silky.",
+ "forms": [
+  "silky"
+ ],
+ "ph": "sˈɪlki",
+ "syl": [
+  "sˈɪl",
+  "ki"
+ ],
+ "chips": [
+  "sil",
+  "ky"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SIL",
+   true
+  ],
+  [
+   "-kee",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. Short \"i\", and say the \"l\".",
+ "note_say": "The stress is on the first syllable. Keep the i short, and say the L.",
+ "tip": "Food can be silky too: \"silky smooth soup\".",
+ "tip_say": "Food can be silky too. Silky, smooth soup.",
+ "vn_tip": "Đừng bỏ âm /l/ ở giữa: nói “SIL-ki”, không phải “xi-ki”.",
+ "vn_tip_say": "Don't drop the L in the middle. Say silky, not sicky.",
+ "bg": [
+  240,
+  226,
+  240
+ ],
+ "accent": [
+  140,
+  80,
+  140
+ ],
+ "scene": "A fluffy cat curled up asleep on a silky purple cushion by a window, with a silk ribbon rippling in the breeze, soft curtains flowing and gentle light.",
+ "card": {
+  "base": "smooth",
+  "base_vi": "mịn, mượt",
+  "base_strength": 2,
+  "fits": "The cat's fur is so ___.",
+  "words": [
+   {
+    "word": "sleek",
+    "vi": "bóng mượt",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "silky",
+    "vi": "mượt mà",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "velvety",
+    "vi": "mịn như nhung",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

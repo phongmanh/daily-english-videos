@@ -1,0 +1,56 @@
+{
+ "word": "lullaby",
+ "ipa": "/ˈlʌləbaɪ/",
+ "pos": "noun",
+ "vi": "bài hát ru",
+ "meaning": "A soft, gentle song that helps a baby fall asleep.",
+ "mean_say": "a soft, gentle song that helps a baby fall asleep.",
+ "example": "She hummed a lullaby until the baby fell asleep.",
+ "ex_say": "She hummed a lullaby until the baby fell asleep.",
+ "forms": [
+  "lullaby"
+ ],
+ "ph": "lˈʌləbˌaɪ",
+ "syl": [
+  "lˈʌ",
+  "lə",
+  "bˌaɪ"
+ ],
+ "chips": [
+  "lul",
+  "la",
+  "by"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "LUL",
+   true
+  ],
+  [
+   "-uh",
+   false
+  ],
+  [
+   "-bye",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. Ends like \"bye\".",
+ "note_say": "The stress is on the first syllable. It ends like bye.",
+ "tip": "Soft sounds can be a lullaby too: \"the lullaby of the rain\".",
+ "tip_say": "Soft sounds can be a lullaby too. The lullaby of the rain.",
+ "vn_tip": "Phân biệt rõ hai âm /l/ và nhấn âm đầu: “LĂ-lơ-bai”, không phải “lu-la-bai”.",
+ "vn_tip_say": "Stress the first part and keep it short. Lullaby, not loo-la-by.",
+ "bg": [
+  216,
+  218,
+  244
+ ],
+ "accent": [
+  80,
+  80,
+  160
+ ],
+ "scene": "A quiet nursery at night with a music box slowly turning, a mobile of moons and stars swaying above a crib, soft music notes floating and the moon glowing through the window."
+}

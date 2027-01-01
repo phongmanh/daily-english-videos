@@ -1,0 +1,76 @@
+{
+ "word": "savor",
+ "ipa": "/ˈseɪvər/",
+ "pos": "verb",
+ "vi": "thưởng thức, tận hưởng",
+ "meaning": "To enjoy something slowly, so it lasts longer.",
+ "mean_say": "to enjoy something slowly, so it lasts longer.",
+ "example": "I want to savor every moment of this trip.",
+ "ex_say": "I want to savor every moment of this trip.",
+ "forms": [
+  "savor"
+ ],
+ "ph": "sˈeɪvɚ",
+ "syl": [
+  "sˈeɪ",
+  "vɚ"
+ ],
+ "chips": [
+  "sa",
+  "vor"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "SAY",
+   true
+  ],
+  [
+   "-ver",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. \"sa\" sounds like \"say\".",
+ "note_say": "The stress is on the first syllable. S A sounds like say.",
+ "tip": "British English spells it \"savour\". The meaning is the same.",
+ "tip_say": "In British English it is spelled with O U R. The meaning is the same.",
+ "vn_tip": "Âm /v/ rung môi dưới chạm răng trên, đừng đọc thành “b” hay “d”: “SÂY-vơ”.",
+ "vn_tip_say": "Touch your top teeth to your bottom lip for the V. Say savor, not saber.",
+ "bg": [
+  248,
+  228,
+  214
+ ],
+ "accent": [
+  170,
+  80,
+  60
+ ],
+ "scene": "A slice of strawberry cake and a cup of hot chocolate on a little table by a window at sunset, with steam curling, a candle flickering and a fork resting on the plate.",
+ "card": {
+  "base": "enjoy",
+  "base_vi": "tận hưởng",
+  "base_strength": 2,
+  "fits": "I want to ___ every moment of this trip.",
+  "words": [
+   {
+    "word": "treasure",
+    "vi": "trân trọng",
+    "level": "everyday",
+    "strength": 4
+   },
+   {
+    "word": "savor",
+    "vi": "thưởng thức, tận hưởng",
+    "level": "everyday",
+    "strength": 3
+   },
+   {
+    "word": "relish",
+    "vi": "tận hưởng trọn vẹn",
+    "level": "formal",
+    "strength": 4
+   }
+  ]
+ }
+}

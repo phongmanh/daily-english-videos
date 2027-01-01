@@ -1,0 +1,77 @@
+{
+ "word": "amble",
+ "ipa": "/ˈæmbəl/",
+ "pos": "verb",
+ "vi": "đi thong thả, dạo bước",
+ "meaning": "To walk slowly and easily, with no hurry.",
+ "mean_say": "to walk slowly and easily, with no hurry.",
+ "example": "We ambled along the beach after dinner.",
+ "ex_say": "We ambled along the beach after dinner.",
+ "forms": [
+  "ambled",
+  "amble"
+ ],
+ "ph": "ˈæmbəl",
+ "syl": [
+  "ˈæm",
+  "bəl"
+ ],
+ "chips": [
+  "am",
+  "ble"
+ ],
+ "stress": 0,
+ "like": [
+  [
+   "AM",
+   true
+  ],
+  [
+   "-bul",
+   false
+  ]
+ ],
+ "note": "Stress on the 1st syllable. End with a soft \"l\".",
+ "note_say": "The stress is on the first syllable. End with a soft L.",
+ "tip": "It's slower and more relaxed than \"walk\": no plan, no rush.",
+ "tip_say": "It's slower and more relaxed than walk. No plan, no rush.",
+ "vn_tip": "Âm /æ/ mở miệng rộng như giữa “e” và “a”, và giữ âm /l/ cuối: “EM-bồl”.",
+ "vn_tip_say": "Open your mouth wide for the A, and keep the L at the end. Amble.",
+ "bg": [
+  246,
+  230,
+  206
+ ],
+ "accent": [
+  180,
+  100,
+  50
+ ],
+ "scene": "A mother duck and her ducklings ambling slowly along a path by a pond at golden hour, with lamp posts, reeds swaying and a few leaves drifting.",
+ "card": {
+  "base": "walk",
+  "base_vi": "đi bộ",
+  "base_strength": 2,
+  "fits": "We ___ along the beach after dinner.",
+  "words": [
+   {
+    "word": "wander",
+    "vi": "đi lang thang",
+    "level": "everyday",
+    "strength": 2
+   },
+   {
+    "word": "stroll",
+    "vi": "đi dạo",
+    "level": "everyday",
+    "strength": 2
+   },
+   {
+    "word": "amble",
+    "vi": "đi thong thả",
+    "level": "formal",
+    "strength": 3
+   }
+  ]
+ }
+}
