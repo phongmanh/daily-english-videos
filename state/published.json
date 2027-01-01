@@ -1084,6 +1084,16 @@
    "style": "problem",
    "problem": "drink-medicine",
    "fb_mode": "scheduled"
+  },
+  {
+   "kind": "word",
+   "youtube_id": "OIOHge1SfHY",
+   "facebook_id": "",
+   "instagram_id": "",
+   "publish_at": "2027-01-02T18:00:00+07:00",
+   "made_at": "2027-01-01T19:43:46+00:00",
+   "word": "sprout",
+   "fb_mode": "live"
   }
  ]
 }
