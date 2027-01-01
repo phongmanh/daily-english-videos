@@ -194,6 +194,13 @@
    "facebook_id": "122120647917563932",
    "state": "SCHEDULED",
    "word": "mellow"
+  },
+  {
+   "card": "grow",
+   "slot": "2027-01-03T07:00:00+07:00",
+   "facebook_id": "122121014709563932",
+   "state": "SCHEDULED",
+   "word": "sprout"
   }
  ]
 }
