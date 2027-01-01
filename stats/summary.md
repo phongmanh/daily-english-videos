@@ -1,10 +1,10 @@
 # Daily English stats
-Updated 2026-12-31 16:36 (Vietnam time). Last 90 days.
+Updated 2027-01-01 16:55 (Vietnam time). Last 90 days.
 
 ## Followers
 | Platform | Followers | Total views |
 |---|---|---|
-| YouTube | 7 | 4,051 |
+| YouTube | 8 | 5,041 |
 | Facebook | 398 | |
 | Instagram | 15 | |
 
@@ -17,7 +17,7 @@ Updated 2026-12-31 16:36 (Vietnam time). Last 90 days.
 |  | manual | youtu.be/Q8g9TqI3MCo | 83 | 1 | 0 | 12 | 36.7 | 0 |
 |  | manual | youtu.be/Cj6NCXcmH84 | 73 | 1 | 0 | 25 | 69.5 | 1 |
 |  | manual | youtu.be/OTQ4Nfp6AsA | 41 | 1 | 0 | 14 | 43.1 | 0 |
-|  | manual | youtu.be/wFxGrIO0o2Q | 18 | 0 | 0 | 18 | 51.4 | 0 |
+|  | manual | youtu.be/wFxGrIO0o2Q | 19 | 0 | 0 | 17 | 48.4 | 0 |
 |  | manual | youtu.be/-3AUN7G0u7I | 9 | 0 | 0 | 35 | 14.4 | 0 |
 | 2026-11-24 | word | stroll | 8 | 0 | 0 | 25 | 81.3 | 0 |
 | 2026-11-25 | review-quiz | serene, cozy, stroll, drowsy, breeze | 3 | 1 | 0 | 18 | 28.9 | 0 |
@@ -45,7 +45,7 @@ Updated 2026-12-31 16:36 (Vietnam time). Last 90 days.
 | 2026-12-05 | review-quiz | wander, picnic, gentle, sip, linger | 68 | 0 | 0 | 21 | 66.4 | 0 |
 | 2026-12-05 | word | meadow | 62 | 1 | 0 | 7 | 27.2 | 0 |
 | 2026-12-06 | review-story | slow-afternoon | 47 | 1 | 0 | 10 | 29.2 | 0 |
-| 2026-12-06 | word | fluffy | 225 | 2 | 1 | 9 | 37.5 | 0 |
+| 2026-12-06 | word | fluffy | 226 | 2 | 1 | 9 | 36.8 | 0 |
 | 2026-12-07 | review-quiz | picnic, fluffy, bloom, soothing, linger | 84 | 0 | 0 | 12 | 36.8 | 0 |
 | 2026-12-07 | word | drift | 21 | 0 | 0 | 9 | 41.3 | 0 |
 | 2026-12-08 | review-story | sunday-park | 46 | 0 | 0 | 7 | 19.5 | 0 |
@@ -78,19 +78,22 @@ Updated 2026-12-31 16:36 (Vietnam time). Last 90 days.
 | 2026-12-22 | review-recall | hammock, sturdy | 5 | 1 | 0 | 16 | 48.6 | 0 |
 | 2026-12-22 | word | glide | 40 | 0 | 0 | 3 | 15.2 | 0 |
 | 2026-12-23 | review-quiz | hammock, pebble, glide, hearty, puddle | 19 | 0 | 0 | 70 | 200.9 | 0 |
-| 2026-12-23 | word | bounce | 54 | 2 | 0 | 12 | 53.0 | 0 |
+| 2026-12-23 | word | bounce | 55 | 2 | 0 | 12 | 54.0 | 0 |
 | 2026-12-24 | review-recall | toasty, glide | 22 | 0 | 0 | 22 | 67.1 | 0 |
-| 2026-12-24 | word | seashell | 44 | 1 | 0 | 17 | 66.7 | 0 |
+| 2026-12-24 | word | seashell | 45 | 1 | 0 | 17 | 66.7 | 0 |
 | 2026-12-25 | review-quiz | chirp, hearty, puddle, pebble, sturdy | 50 | 0 | 0 | 13 | 42.3 | 0 |
 | 2026-12-25 | word | whisk | 187 | 1 | 0 | 16 | 70.1 | 1 |
 | 2026-12-26 | review-recall | pebble, toasty | 55 | 1 | 0 | 15 | 46.2 | 0 |
 | 2026-12-26 | word | cheerful | 90 | 1 | 0 | 24 | 103.7 | 0 |
 | 2026-12-27 | review-quiz | sprinkle, bounce, sturdy, toasty, glide | 67 | 0 | 0 | 15 | 43.4 | 0 |
-| 2026-12-27 | word | tangy | 57 | 1 | 0 | 13 | 56.0 | 1 |
-| 2026-12-28 | word | flutter | 34 | 1 | 0 | 10 | 38.8 | 0 |
-| 2026-12-29 | review-problem | open-the-light | 68 | 0 | 0 | 20 | 106.2 | 0 |
+| 2026-12-27 | word | tangy | 67 | 1 | 0 | 12 | 53.6 | 1 |
+| 2026-12-28 | review-recall | cheerful, glide | 1 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-28 | word | flutter | 45 | 1 | 0 | 10 | 38 | 0 |
+| 2026-12-29 | review-problem | open-the-light | 987 | 3 | 0 | 18 | 96.5 | 0 |
+| 2026-12-29 | word | snowflake | 19 | 0 | 0 | 6 | 23.7 | 0 |
+| 2026-12-30 | review-problem | im-boring | 26 | 0 | 0 | 9 | 61.3 | 0 |
 
-Where YouTube views come from: SHORTS 3,649, YT_SEARCH 278, SUBSCRIBER 44, YT_OTHER_PAGE 29, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, EXT_URL 7, PLAYLIST 2, NO_LINK_OTHER 1
+Where YouTube views come from: SHORTS 4,592, YT_SEARCH 315, SUBSCRIBER 45, YT_OTHER_PAGE 32, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, EXT_URL 8, PLAYLIST 2, NO_LINK_OTHER 1
 
 ## Facebook videos
 | Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |
@@ -116,15 +119,15 @@ Where YouTube views come from: SHORTS 3,649, YT_SEARCH 278, SUBSCRIBER 44, YT_OT
 | 2026-11-30 | word | gentle | scheduled | 33 | 8.6 | 1 | 0 | 0 |
 | 2026-11-30 | review-recall | doze, bloom | scheduled | 8 | 7.2 | 1 | 0 | 0 |
 | 2026-12-01 | word | drizzle | scheduled | 19 | 10.8 | 1 | 0 | 0 |
-| 2026-12-01 | review-quiz | linger, sip, gentle, bloom, stroll | scheduled | 8 | 6.4 | 1 | 0 | 0 |
-| 2026-12-01 | manual | 🧠 Quick Quiz: Can you get 3/3? | by hand | 253 | 1.9 | 3 | 0 | 0 |
+| 2026-12-01 | review-quiz | linger, sip, gentle, bloom, stroll | scheduled | 9 | 5.8 | 1 | 0 | 0 |
+| 2026-12-01 | manual | 🧠 Quick Quiz: Can you get 3/3? | by hand | 254 | 1.9 | 3 | 0 | 0 |
 | 2026-12-01 | review-recall | unwind, drowsy | scheduled | 15 | 5.9 | 1 | 0 | 0 |
 | 2026-12-01 | word | picnic | scheduled | 21 | 6.9 | 2 | 0 | 0 |
 | 2026-12-03 | review-story | after-work | live | 27 | 10.1 | 2 | 0 | 1 |
 | 2026-12-03 | word | wander | live | 31 | 9.4 | 5 | 0 | 1 |
 | 2026-12-03 | word | snuggle | scheduled | 18 | 8.1 | 1 | 0 | 0 |
 | 2026-12-03 | review-recall | linger, stroll | scheduled | 20 | 8.5 | 2 | 0 | 2 |
-| 2026-12-05 | review-quiz | wander, picnic, gentle, sip, linger | live | 32 | 8.9 | 2 | 0 | 0 |
+| 2026-12-05 | review-quiz | wander, picnic, gentle, sip, linger | live | 33 | 8.6 | 2 | 0 | 0 |
 | 2026-12-05 | word | meadow | live | 223 | 4.2 | 5 | 0 | 1 |
 | 2026-12-05 | word | fluffy | scheduled | 288 | 2.6 | 1 | 0 | 1 |
 | 2026-12-05 | review-story | slow-afternoon | scheduled | 244 | 3.9 | 3 | 0 | 0 |
@@ -143,7 +146,7 @@ Where YouTube views come from: SHORTS 3,649, YT_SEARCH 278, SUBSCRIBER 44, YT_OT
 | 2026-12-13 | review-quiz | meadow, simmer, drift, nibble, sparkle | live | 214 | 2.7 | 2 | 0 | 0 |
 | 2026-12-13 | word | hammock | live | 223 | 2.8 | 3 | 0 | 0 |
 | 2026-12-14 | word | crisp | scheduled | 260 | 3.0 | 3 | 0 | 0 |
-| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | live | 239 | 3.1 | 1 | 0 | 0 |
+| 2026-12-15 | review-quiz | vivid, hammock, crisp, meadow, lantern | live | 240 | 3.1 | 1 | 0 | 0 |
 | 2026-12-15 | word | chirp | live | 120 | 3.8 | 0 | 0 | 0 |
 | 2026-12-15 | word | pebble | scheduled | 199 | 3.1 | 0 | 0 | 0 |
 | 2026-12-15 | review-recall | chirp, sparkle | scheduled | 273 | 2.8 | 1 | 0 | 0 |
@@ -168,14 +171,16 @@ Where YouTube views come from: SHORTS 3,649, YT_SEARCH 278, SUBSCRIBER 44, YT_OT
 | 2026-12-25 | word | cheerful | scheduled | 167 | 3.1 | 2 | 0 | 0 |
 | 2026-12-25 | review-recall | pebble, toasty | scheduled | 112 | 2.3 | 2 | 0 | 0 |
 | 2026-12-27 | review-quiz | sprinkle, bounce, sturdy, toasty, glide | live | 150 | 2.6 | 0 | 0 | 0 |
-| 2026-12-27 | word | tangy | live | 202 | 3.8 | 3 | 0 | 0 |
+| 2026-12-27 | word | tangy | live | 203 | 3.8 | 3 | 0 | 0 |
 | 2026-12-27 | word | flutter | scheduled | 218 | 3.2 | 3 | 0 | 0 |
 | 2026-12-27 | review-recall | cheerful, glide | scheduled | 300 | 2.9 | 0 | 0 | 0 |
-| 2026-12-29 | review-problem | open-the-light | live | 5,254 | 5.1 | 39 | 0 | 0 |
+| 2026-12-29 | review-problem | open-the-light | live | 5,262 | 5.1 | 39 | 0 | 0 |
 | 2026-12-29 | word | snowflake | live | 319 | 4.3 | 3 | 0 | 0 |
-| 2026-12-29 | word | chilly | scheduled | 16 | 1.6 | 0 | 0 | 0 |
-| 2026-12-29 | review-problem | im-boring | scheduled | 249 | 5.5 | 1 | 0 | 0 |
-| 2026-12-31 | review-problem | very-happy | live | 205 | 4.0 | 3 | 0 | 0 |
+| 2026-12-29 | word | chilly | scheduled | 18 | 1.5 | 0 | 0 | 0 |
+| 2026-12-29 | review-problem | im-boring | scheduled | 250 | 5.5 | 1 | 0 | 0 |
+| 2026-12-31 | review-problem | very-happy | live | 223 | 4.1 | 3 | 0 | 0 |
+| 2026-12-31 | word | peek | live | 223 | 2.2 | 2 | 0 | 1 |
+| 2026-12-31 | review-problem | drink-medicine | scheduled | 209 | 1.8 | 0 | 0 | 0 |
 
 (7 Facebook videos with no plays are not shown.)
 
@@ -188,7 +193,7 @@ Where YouTube views come from: SHORTS 3,649, YT_SEARCH 278, SUBSCRIBER 44, YT_OT
 | 2026-11-24 | manual | Relax and learn 5 calm English words — w | 3 | 3 | 0 | 0 | 0 | 3.9 |
 | 2026-11-25 | word | sip | 6 | 4 | 0 | 0 | 0 | 2.9 |
 | 2026-11-25 | word | doze | 19 | 18 | 0 | 0 | 0 | 4.2 |
-| 2026-11-26 | review-recall | drowsy, unwind | 18 | 16 | 0 | 1 | 0 | 5.8 |
+| 2026-11-26 | review-recall | drowsy, unwind | 19 | 16 | 0 | 1 | 0 | 5.5 |
 | 2026-11-27 | word | linger | 61 | 56 | 0 | 3 | 1 | 3.8 |
 | 2026-11-27 | review-quiz | sip, breeze, unwind, soothing, doze | 29 | 22 | 0 | 0 | 0 | 6.9 |
 | 2026-11-28 | review-recall | unwind, soothing | 11 | 11 | 0 | 0 | 0 | 2.5 |
@@ -254,4 +259,6 @@ Where YouTube views come from: SHORTS 3,649, YT_SEARCH 278, SUBSCRIBER 44, YT_OT
 | 2026-12-29 | word | snowflake | 22 | 25 | 0 | 0 | 0 | 1.3 |
 | 2026-12-30 | review-problem | im-boring | 40 | 36 | 1 | 1 | 0 | 6.8 |
 | 2026-12-30 | word | chilly | 5 | 5 | 0 | 0 | 0 | 0.7 |
-| 2026-12-31 | review-problem | very-happy | 35 | 32 | 2 | 0 | 0 | 2.4 |
+| 2026-12-31 | review-problem | very-happy | 55 | 49 | 4 | 0 | 0 | 2.6 |
+| 2026-12-31 | word | peek | 47 | 43 | 1 | 0 | 0 | 1.7 |
+| 2027-01-01 | review-problem | drink-medicine | 0 | 0 | 0 | 0 | 0 |  |
