@@ -1,0 +1,29 @@
+{
+ "name": "drive-a-motorbike",
+ "place": "street",
+ "a": "tom",
+ "b": "mai",
+ "wrong": "I drive a motorbike.",
+ "wrong_show": "I drive|a motorbike.",
+ "wrong_vi": "= lái xe máy như xe hơi ???",
+ "react": "Where’s the wheel?",
+ "right": "I ride a motorbike.",
+ "right_show": "I ride|a motorbike.",
+ "right_vi": "Tôi chạy xe máy.",
+ "examples": [
+  {
+   "en": "I ride a bike to school.",
+   "vi": "Tôi đạp xe đi học."
+  },
+  {
+   "en": "She drives a car.",
+   "vi": "Cô ấy lái xe hơi."
+  }
+ ],
+ "quiz": {
+  "vi": "Tôi đi làm bằng xe máy",
+  "blank": "I _____ a motorbike|to work.",
+  "answer": "I ride a motorbike to work.",
+  "answer_show": "I ride a motorbike|to work."
+ }
+}

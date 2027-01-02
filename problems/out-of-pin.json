@@ -1,0 +1,29 @@
+{
+ "name": "out-of-pin",
+ "place": "street",
+ "a": "linh",
+ "b": "ben",
+ "wrong": "My phone is out of pin.",
+ "wrong_show": "My phone is|out of pin.",
+ "wrong_vi": "= hết đinh ghim ???",
+ "react": "Out of... pins?",
+ "right": "My phone is dead.",
+ "right_show": "My phone is dead.",
+ "right_vi": "Điện thoại tôi hết pin rồi.",
+ "examples": [
+  {
+   "en": "I need to charge it.",
+   "vi": "Tôi cần sạc điện thoại."
+  },
+  {
+   "en": "My battery is low.",
+   "vi": "Máy tôi sắp hết pin."
+  }
+ ],
+ "quiz": {
+  "vi": "Điện thoại cô ấy hết pin rồi",
+  "blank": "Her phone|is _____.",
+  "answer": "Her phone is dead.",
+  "answer_show": "Her phone|is dead."
+ }
+}

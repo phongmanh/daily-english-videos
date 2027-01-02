@@ -1,0 +1,29 @@
+{
+ "name": "eat-rice-yet",
+ "place": "kitchen",
+ "a": "mai",
+ "b": "ben",
+ "wrong": "Did you eat rice yet?",
+ "wrong_show": "Did you|eat rice yet?",
+ "wrong_vi": "= ăn hạt cơm nào chưa ???",
+ "react": "Just rice?",
+ "right": "Have you eaten yet?",
+ "right_show": "Have you|eaten yet?",
+ "right_vi": "Bạn ăn cơm chưa?",
+ "examples": [
+  {
+   "en": "I’m having lunch.",
+   "vi": "Tôi đang ăn trưa."
+  },
+  {
+   "en": "Dinner is ready!",
+   "vi": "Cơm tối xong rồi!"
+  }
+ ],
+ "quiz": {
+  "vi": "Ăn sáng chưa?",
+  "blank": "Have you had|_____ yet?",
+  "answer": "Have you had breakfast yet?",
+  "answer_show": "Have you had|breakfast yet?"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "want-a-desert",
+ "place": "kitchen",
+ "a": "hoa",
+ "b": "nam",
+ "tag": "Đừng nhầm 2 từ này!",
+ "wrong": "I want a desert.",
+ "wrong_show": "I want a desert.",
+ "wrong_vi": "= tôi muốn một sa mạc ???",
+ "react": "With camels?",
+ "right": "I want dessert.",
+ "right_show": "I want dessert.",
+ "right_vi": "Tôi muốn ăn tráng miệng.",
+ "examples": [
+  {
+   "en": "Dessert is ready!",
+   "vi": "Có món tráng miệng rồi!"
+  },
+  {
+   "en": "The desert is hot.",
+   "vi": "Sa mạc rất nóng."
+  }
+ ],
+ "quiz": {
+  "vi": "Tráng miệng có gì vậy?",
+  "blank": "What’s for|_____?",
+  "answer": "What’s for dessert?",
+  "answer_show": "What’s for|dessert?"
+ }
+}

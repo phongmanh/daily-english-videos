@@ -1,0 +1,29 @@
+{
+ "name": "i-was-so-fun",
+ "place": "home",
+ "a": "ben",
+ "b": "mai",
+ "wrong": "I was so fun!",
+ "wrong_show": "I was so fun!",
+ "wrong_vi": "= tôi rất hài hước ???",
+ "react": "Were you a clown?",
+ "right": "I had so much fun!",
+ "right_show": "I had so much fun!",
+ "right_vi": "Tôi đã chơi rất vui!",
+ "examples": [
+  {
+   "en": "Have fun!",
+   "vi": "Đi chơi vui nhé!"
+  },
+  {
+   "en": "The party was fun.",
+   "vi": "Bữa tiệc vui lắm."
+  }
+ ],
+ "quiz": {
+  "vi": "Tụi mình đã chơi rất vui",
+  "blank": "We _____|a lot of fun.",
+  "answer": "We had a lot of fun.",
+  "answer_show": "We had|a lot of fun."
+ }
+}

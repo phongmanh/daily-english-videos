@@ -1,0 +1,29 @@
+{
+ "name": "carry-me",
+ "place": "home",
+ "a": "nam",
+ "b": "hoa",
+ "wrong": "Can you carry me to work?",
+ "wrong_show": "Can you carry|me to work?",
+ "wrong_vi": "= cõng mình đi làm ???",
+ "react": "On my back?",
+ "right": "Can you give me a ride?",
+ "right_show": "Can you give|me a ride?",
+ "right_vi": "Chở mình đi với nhé?",
+ "examples": [
+  {
+   "en": "I’ll give you a ride.",
+   "vi": "Mình chở bạn nhé."
+  },
+  {
+   "en": "Do you need a ride?",
+   "vi": "Bạn cần mình chở không?"
+  }
+ ],
+ "quiz": {
+  "vi": "Cô ấy chở tôi về nhà",
+  "blank": "She gave me|a _____ home.",
+  "answer": "She gave me a ride home.",
+  "answer_show": "She gave me|a ride home."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "i-am-vegetable",
+ "place": "home",
+ "a": "mai",
+ "b": "tom",
+ "wrong": "I’m a vegetable.",
+ "wrong_show": "I’m a vegetable.",
+ "wrong_vi": "= tôi là một loại rau ???",
+ "react": "A carrot?",
+ "right": "I’m a vegetarian.",
+ "right_show": "I’m a vegetarian.",
+ "right_vi": "Tôi ăn chay.",
+ "examples": [
+  {
+   "en": "I don’t eat meat.",
+   "vi": "Tôi không ăn thịt."
+  },
+  {
+   "en": "Eat your vegetables!",
+   "vi": "Ăn rau đi con!"
+  }
+ ],
+ "quiz": {
+  "vi": "Cô ấy ăn chay",
+  "blank": "She’s a|_____.",
+  "answer": "She’s a vegetarian.",
+  "answer_show": "She’s a|vegetarian."
+ }
+}

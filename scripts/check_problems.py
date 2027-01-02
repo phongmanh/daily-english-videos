@@ -1,4 +1,4 @@
-"""Topics for the 12:00 "problem first" Short.
+"""Topics for the "problem first" Shorts: problems/queue.json (12:00) and problems/evening.json (18:00 test).
 
   python scripts/check_problems.py --status            # how many topics are waiting (low=yes/no)
   python scripts/check_problems.py --check <name> ...  # check the fields, then draw a preview sheet of each: out/problem_<name>.jpg
@@ -16,9 +16,9 @@ def load(p):
     with open(os.path.join(ROOT, p), encoding="utf-8") as f:
         return json.load(f)
 
-def waiting():
+def waiting(queue="queue"):
     done = {e.get("problem") for e in load("state/published.json")["published"]}
-    return [n for n in load("problems/queue.json")["queue"] if n not in done]
+    return [n for n in load(f"problems/{queue}.json")["queue"] if n not in done]
 
 def check_fields(name):
     errs = []
@@ -90,8 +90,8 @@ def main():
         bad = False
         for n in a.check:
             d, errs = check_fields(n)
-            if n not in load("problems/queue.json")["queue"]:
-                errs.append("not in problems/queue.json")
+            if n not in load("problems/queue.json")["queue"] + load("problems/evening.json")["queue"]:
+                errs.append("not in problems/queue.json or problems/evening.json")
             if not errs:
                 p = os.path.join(ROOT, "out", f"problem_{n}.jpg")
                 try:
@@ -105,6 +105,8 @@ def main():
         sys.exit(1 if bad else 0)
     w = waiting()
     print(f"low={'yes' if len(w) < LOW else 'no'} waiting={len(w)}: {', '.join(w)}")
+    e = waiting("evening")
+    print(f"18:00 test: waiting={len(e)}: {', '.join(e)}")
 
 if __name__ == "__main__":
     main()

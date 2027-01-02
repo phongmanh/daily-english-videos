@@ -1,0 +1,29 @@
+{
+ "name": "heavy-coffee",
+ "place": "cafe",
+ "a": "tom",
+ "b": "linh",
+ "wrong": "This coffee is heavy.",
+ "wrong_show": "This coffee|is heavy.",
+ "wrong_vi": "= ly cà phê nặng ký ???",
+ "react": "Do you need help?",
+ "right": "This coffee is strong.",
+ "right_show": "This coffee|is strong.",
+ "right_vi": "Cà phê này đậm quá.",
+ "examples": [
+  {
+   "en": "I like strong tea.",
+   "vi": "Tôi thích trà đậm."
+  },
+  {
+   "en": "This bag is heavy.",
+   "vi": "Cái túi này nặng."
+  }
+ ],
+ "quiz": {
+  "vi": "Cho tôi cà phê đậm",
+  "blank": "A _____ coffee,|please.",
+  "answer": "A strong coffee, please.",
+  "answer_show": "A strong coffee,|please."
+ }
+}

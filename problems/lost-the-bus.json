@@ -1,0 +1,29 @@
+{
+ "name": "lost-the-bus",
+ "place": "office",
+ "a": "nam",
+ "b": "mai",
+ "wrong": "I lost the bus.",
+ "wrong_show": "I lost the bus.",
+ "wrong_vi": "= tôi làm mất xe buýt ???",
+ "react": "Did you check your bag?",
+ "right": "I missed the bus.",
+ "right_show": "I missed the bus.",
+ "right_vi": "Tôi bị lỡ xe buýt.",
+ "examples": [
+  {
+   "en": "Don’t miss your flight!",
+   "vi": "Đừng để lỡ chuyến bay!"
+  },
+  {
+   "en": "I lost my keys.",
+   "vi": "Tôi làm mất chìa khóa."
+  }
+ ],
+ "quiz": {
+  "vi": "Tôi bị lỡ chuyến tàu",
+  "blank": "I _____|the train.",
+  "answer": "I missed the train.",
+  "answer_show": "I missed|the train."
+ }
+}

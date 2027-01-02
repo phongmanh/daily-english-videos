@@ -19,7 +19,9 @@ Setup: SETUP.md section 2c.
 At 12:00 every day there is a **"problem first" Short** (~16–19 s): it opens with a sentence Vietnamese learners
 often say wrong ("I'm boring"), shows the joke, then the right sentence, two examples and a "your turn" question.
 Topics live in `problems/` (how to write one: [`problems/README.md`](problems/README.md)). When that queue is empty,
-or the video can't be made, a review Short goes out instead. **On Sundays** (without a topic) it is a **Story Short** instead, when a story
+or the video can't be made, a review Short goes out instead. **Two-week test (Jan 2027):** the 18:00 post is a "problem first" Short
+too, from `problems/evening.json`. When that list is used up, the word Shorts continue by themselves
+(to stop the test early, empty the list). In the stats they are `evening-problem`. **On Sundays** (without a topic) it is a **Story Short** instead, when a story
 is ready: a tiny story (~40 s) where each line uses one word we already taught, then a
 "Do you remember?" recap. Stories live in `stories/`, in the order of `stories/queue.json`.
 

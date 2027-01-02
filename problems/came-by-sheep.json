@@ -1,0 +1,30 @@
+{
+ "name": "came-by-sheep",
+ "place": "street",
+ "a": "linh",
+ "b": "ben",
+ "tag": "Đừng nhầm 2 từ này!",
+ "wrong": "I came by sheep.",
+ "wrong_show": "I came by sheep.",
+ "wrong_vi": "= tôi cưỡi cừu tới ???",
+ "react": "You rode a sheep?",
+ "right": "I came by ship.",
+ "right_show": "I came by ship.",
+ "right_vi": "Tôi đi tàu tới.",
+ "examples": [
+  {
+   "en": "The ship is big.",
+   "vi": "Con tàu to quá."
+  },
+  {
+   "en": "The sheep is white.",
+   "vi": "Con cừu màu trắng."
+  }
+ ],
+ "quiz": {
+  "vi": "Họ đi du lịch bằng tàu",
+  "blank": "They travel|by _____.",
+  "answer": "They travel by ship.",
+  "answer_show": "They travel|by ship."
+ }
+}

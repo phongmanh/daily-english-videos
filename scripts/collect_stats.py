@@ -46,6 +46,8 @@ def post_index():
             continue
         if e.get("style"):
             kind = f"{kind}-{e['style']}"          # review-quiz / review-recall
+        if e.get("kind") == "quiz" and e.get("problem"):
+            kind = "evening-problem"                # 18:00 test; the 12:00 ones are "review-problem"
         label = e.get("word") or e.get("story") or ", ".join(e.get("words", []))
         if kind == "listen":                        # relaxing listening video: all words, label gets too long
             label = f"{len(e.get('words', []))} words ({e['words'][0]} … {e['words'][-1]})" if e.get("words") else "listen"

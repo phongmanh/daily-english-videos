@@ -1,0 +1,29 @@
+{
+ "name": "black-eyes",
+ "place": "cafe",
+ "a": "linh",
+ "b": "tom",
+ "wrong": "She has black eyes.",
+ "wrong_show": "She has|black eyes.",
+ "wrong_vi": "= cô ấy bị bầm mắt ???",
+ "react": "Oh no! Is she okay?",
+ "right": "She has dark brown eyes.",
+ "right_show": "She has|dark brown eyes.",
+ "right_vi": "Cô ấy có mắt đen.",
+ "examples": [
+  {
+   "en": "I have dark eyes.",
+   "vi": "Mắt tôi màu đen."
+  },
+  {
+   "en": "He has black hair.",
+   "vi": "Anh ấy có tóc đen."
+  }
+ ],
+ "quiz": {
+  "vi": "Em bé có mắt đen",
+  "blank": "The baby has|dark _____ eyes.",
+  "answer": "The baby has dark brown eyes.",
+  "answer_show": "The baby has|dark brown eyes."
+ }
+}

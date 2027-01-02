@@ -194,6 +194,36 @@
    "words": [
     {"word": "loaded", "vi": "lắm tiền", "level": "casual", "strength": 5},
     {"word": "wealthy", "vi": "giàu có", "level": "everyday", "strength": 3},
-    {"word": "affluent", "vi": "sung túc", "level": "formal", "strength": 3}]}
+    {"word": "affluent", "vi": "sung túc", "level": "formal", "strength": 3}]},
+  {"base": "strange", "base_vi": "lạ", "base_strength": 3,
+   "fits": "I heard a very ___ noise.",
+   "words": [
+    {"word": "weird", "vi": "kỳ cục", "level": "casual", "strength": 4},
+    {"word": "odd", "vi": "lạ lùng", "level": "everyday", "strength": 3},
+    {"word": "peculiar", "vi": "kỳ lạ", "level": "formal", "strength": 3}]},
+  {"base": "start", "base_vi": "bắt đầu", "base_strength": 2,
+   "fits": "Let’s ___ the meeting.",
+   "words": [
+    {"word": "kick off", "vi": "mở màn", "level": "casual", "strength": 3},
+    {"word": "begin", "vi": "bắt đầu", "level": "everyday", "strength": 2},
+    {"word": "commence", "vi": "khởi sự", "level": "formal", "strength": 3}]},
+  {"base": "buy", "base_vi": "mua", "base_strength": 2,
+   "fits": "I want to ___ a new phone.",
+   "words": [
+    {"word": "pick up", "vi": "sắm", "level": "casual", "strength": 2},
+    {"word": "get", "vi": "mua", "level": "everyday", "strength": 2},
+    {"word": "purchase", "vi": "mua (trang trọng)", "level": "formal", "strength": 3}]},
+  {"base": "rude", "base_vi": "thô lỗ", "base_strength": 3,
+   "fits": "He was ___ to the waiter.",
+   "words": [
+    {"word": "impolite", "vi": "bất lịch sự", "level": "everyday", "strength": 2},
+    {"word": "disrespectful", "vi": "thiếu tôn trọng", "level": "everyday", "strength": 4},
+    {"word": "discourteous", "vi": "khiếm nhã", "level": "formal", "strength": 3}]},
+  {"base": "wet", "base_vi": "ướt", "base_strength": 2,
+   "fits": "My shoes are ___ from the rain.",
+   "words": [
+    {"word": "soggy", "vi": "ướt nhẹp", "level": "casual", "strength": 3},
+    {"word": "soaked", "vi": "ướt sũng", "level": "everyday", "strength": 5},
+    {"word": "sodden", "vi": "sũng nước", "level": "formal", "strength": 5}]}
  ]
 }
