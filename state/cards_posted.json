@@ -201,6 +201,12 @@
    "facebook_id": "122121014709563932",
    "state": "SCHEDULED",
    "word": "sprout"
+  },
+  {
+   "card": "hard",
+   "slot": "2027-01-04T07:00:00+07:00",
+   "facebook_id": "122121361371563932",
+   "state": "SCHEDULED"
   }
  ]
 }
