@@ -1,12 +1,12 @@
 # Daily English stats
-Updated 2027-01-01 16:55 (Vietnam time). Last 90 days.
+Updated 2027-01-02 16:20 (Vietnam time). Last 90 days.
 
 ## Followers
 | Platform | Followers | Total views |
 |---|---|---|
-| YouTube | 8 | 5,041 |
+| YouTube | 7 | 5,179 |
 | Facebook | 398 | |
-| Instagram | 15 | |
+| Instagram | 16 | |
 
 ## YouTube videos
 (YouTube Analytics is 1-3 days behind.)
@@ -36,7 +36,7 @@ Updated 2027-01-01 16:55 (Vietnam time). Last 90 days.
 | 2026-12-01 | review-quiz | linger, sip, gentle, bloom, stroll | 56 | 1 | 0 | 13 | 42.8 | 0 |
 | 2026-12-01 | word | drizzle | 48 | 3 | 0 | 35 | 90.1 | 0 |
 | 2026-12-02 | review-recall | unwind, drowsy | 328 | 2 | 1 | 18 | 54.0 | 0 |
-| 2026-12-02 | word | picnic | 116 | 0 | 1 | 10 | 25.7 | 0 |
+| 2026-12-02 | word | picnic | 121 | 0 | 1 | 24 | 60.4 | 0 |
 | 2026-12-03 | listen | 14 words (serene … picnic) | 29 | 3 | 0 | 20 | 1.9 | 0 |
 | 2026-12-03 | review-story | after-work | 39 | 0 | 0 | 22 | 57.9 | 0 |
 | 2026-12-03 | word | wander | 55 | 0 | 0 | 17 | 64.8 | 0 |
@@ -78,7 +78,7 @@ Updated 2027-01-01 16:55 (Vietnam time). Last 90 days.
 | 2026-12-22 | review-recall | hammock, sturdy | 5 | 1 | 0 | 16 | 48.6 | 0 |
 | 2026-12-22 | word | glide | 40 | 0 | 0 | 3 | 15.2 | 0 |
 | 2026-12-23 | review-quiz | hammock, pebble, glide, hearty, puddle | 19 | 0 | 0 | 70 | 200.9 | 0 |
-| 2026-12-23 | word | bounce | 55 | 2 | 0 | 12 | 54.0 | 0 |
+| 2026-12-23 | word | bounce | 58 | 2 | 0 | 13 | 55.8 | 0 |
 | 2026-12-24 | review-recall | toasty, glide | 22 | 0 | 0 | 22 | 67.1 | 0 |
 | 2026-12-24 | word | seashell | 45 | 1 | 0 | 17 | 66.7 | 0 |
 | 2026-12-25 | review-quiz | chirp, hearty, puddle, pebble, sturdy | 50 | 0 | 0 | 13 | 42.3 | 0 |
@@ -88,12 +88,14 @@ Updated 2027-01-01 16:55 (Vietnam time). Last 90 days.
 | 2026-12-27 | review-quiz | sprinkle, bounce, sturdy, toasty, glide | 67 | 0 | 0 | 15 | 43.4 | 0 |
 | 2026-12-27 | word | tangy | 67 | 1 | 0 | 12 | 53.6 | 1 |
 | 2026-12-28 | review-recall | cheerful, glide | 1 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-28 | word | flutter | 45 | 1 | 0 | 10 | 38 | 0 |
-| 2026-12-29 | review-problem | open-the-light | 987 | 3 | 0 | 18 | 96.5 | 0 |
-| 2026-12-29 | word | snowflake | 19 | 0 | 0 | 6 | 23.7 | 0 |
-| 2026-12-30 | review-problem | im-boring | 26 | 0 | 0 | 9 | 61.3 | 0 |
+| 2026-12-28 | word | flutter | 46 | 1 | 0 | 10 | 38 | 0 |
+| 2026-12-29 | review-problem | open-the-light | 989 | 3 | 0 | 18 | 96.7 | 0 |
+| 2026-12-29 | word | snowflake | 27 | 0 | 0 | 6 | 23.7 | 0 |
+| 2026-12-30 | review-problem | im-boring | 119 | 0 | 0 | 11 | 72.7 | 0 |
+| 2026-12-30 | word | chilly | 14 | 0 | 0 | 7 | 31.6 | 0 |
+| 2026-12-31 | review-problem | very-happy | 12 | 0 | 0 | 16 | 97.3 | 0 |
 
-Where YouTube views come from: SHORTS 4,592, YT_SEARCH 315, SUBSCRIBER 45, YT_OTHER_PAGE 32, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, EXT_URL 8, PLAYLIST 2, NO_LINK_OTHER 1
+Where YouTube views come from: SHORTS 4,718, YT_SEARCH 325, SUBSCRIBER 45, YT_OTHER_PAGE 32, YT_CHANNEL 20, NOTIFICATION 13, RELATED_VIDEO 12, EXT_URL 8, PLAYLIST 2, NO_LINK_OTHER 1
 
 ## Facebook videos
 | Published | Kind | Word(s) | Posted | Plays | Avg watch (s) | Reactions | Comments | Shares |
@@ -174,15 +176,17 @@ Where YouTube views come from: SHORTS 4,592, YT_SEARCH 315, SUBSCRIBER 45, YT_OT
 | 2026-12-27 | word | tangy | live | 203 | 3.8 | 3 | 0 | 0 |
 | 2026-12-27 | word | flutter | scheduled | 218 | 3.2 | 3 | 0 | 0 |
 | 2026-12-27 | review-recall | cheerful, glide | scheduled | 300 | 2.9 | 0 | 0 | 0 |
-| 2026-12-29 | review-problem | open-the-light | live | 5,262 | 5.1 | 39 | 0 | 0 |
+| 2026-12-29 | review-problem | open-the-light | live | 5,270 | 5.2 | 39 | 0 | 0 |
 | 2026-12-29 | word | snowflake | live | 319 | 4.3 | 3 | 0 | 0 |
 | 2026-12-29 | word | chilly | scheduled | 18 | 1.5 | 0 | 0 | 0 |
 | 2026-12-29 | review-problem | im-boring | scheduled | 250 | 5.5 | 1 | 0 | 0 |
-| 2026-12-31 | review-problem | very-happy | live | 223 | 4.1 | 3 | 0 | 0 |
-| 2026-12-31 | word | peek | live | 223 | 2.2 | 2 | 0 | 1 |
-| 2026-12-31 | review-problem | drink-medicine | scheduled | 209 | 1.8 | 0 | 0 | 0 |
+| 2026-12-31 | review-problem | very-happy | live | 224 | 4.2 | 3 | 0 | 0 |
+| 2026-12-31 | word | peek | live | 225 | 2.2 | 2 | 0 | 1 |
+| 2026-12-31 | word | mellow | scheduled | 211 | 3.7 | 0 | 0 | 0 |
+| 2026-12-31 | review-problem | drink-medicine | scheduled | 223 | 2.0 | 1 | 0 | 0 |
+| 2027-01-02 | review-problem | borrow-me | live | 353 | 2.7 | 1 | 0 | 0 |
 
-(7 Facebook videos with no plays are not shown.)
+(5 Facebook videos with no plays are not shown.)
 
 ## Instagram Reels
 | Published | Kind | Word(s) | Views | Reach | Likes | Saves | Shares | Avg watch (s) |
@@ -261,4 +265,6 @@ Where YouTube views come from: SHORTS 4,592, YT_SEARCH 315, SUBSCRIBER 45, YT_OT
 | 2026-12-30 | word | chilly | 5 | 5 | 0 | 0 | 0 | 0.7 |
 | 2026-12-31 | review-problem | very-happy | 55 | 49 | 4 | 0 | 0 | 2.6 |
 | 2026-12-31 | word | peek | 47 | 43 | 1 | 0 | 0 | 1.7 |
-| 2027-01-01 | review-problem | drink-medicine | 0 | 0 | 0 | 0 | 0 |  |
+| 2027-01-01 | review-problem | drink-medicine | 7 | 7 | 0 | 0 | 0 | 1.8 |
+| 2027-01-01 | word | mellow | 47 | 42 | 0 | 2 | 0 | 2.6 |
+| 2027-01-02 | review-problem | borrow-me | 126 | 114 | 0 | 0 | 0 | 2.9 |
