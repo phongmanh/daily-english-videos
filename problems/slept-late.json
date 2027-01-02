@@ -1,0 +1,29 @@
+{
+ "name": "slept-late",
+ "place": "office",
+ "a": "ben",
+ "b": "hoa",
+ "wrong": "I slept late last night.",
+ "wrong_show": "I slept late|last night.",
+ "wrong_vi": "= tôi ngủ dậy trễ ???",
+ "react": "Until noon?",
+ "right": "I went to bed late.",
+ "right_show": "I went to bed late.",
+ "right_vi": "Tối qua tôi ngủ trễ.",
+ "examples": [
+  {
+   "en": "Go to bed early!",
+   "vi": "Đi ngủ sớm đi!"
+  },
+  {
+   "en": "I slept late on Sunday.",
+   "vi": "Chủ nhật tôi dậy trễ."
+  }
+ ],
+ "quiz": {
+  "vi": "Tôi đi ngủ lúc mười giờ",
+  "blank": "I _____ to bed|at ten.",
+  "answer": "I went to bed at ten.",
+  "answer_show": "I went to bed|at ten."
+ }
+}

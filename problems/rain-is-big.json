@@ -1,0 +1,29 @@
+{
+ "name": "rain-is-big",
+ "place": "street",
+ "a": "mai",
+ "b": "tom",
+ "wrong": "The rain is very big.",
+ "wrong_show": "The rain is|very big.",
+ "wrong_vi": "= hạt mưa rất to ???",
+ "react": "How big?",
+ "right": "It’s raining hard.",
+ "right_show": "It’s raining hard.",
+ "right_vi": "Mưa lớn quá.",
+ "examples": [
+  {
+   "en": "Take an umbrella.",
+   "vi": "Mang theo dù nhé."
+  },
+  {
+   "en": "It rained all day.",
+   "vi": "Mưa cả ngày."
+  }
+ ],
+ "quiz": {
+  "vi": "Tối qua mưa lớn",
+  "blank": "It rained _____|last night.",
+  "answer": "It rained hard last night.",
+  "answer_show": "It rained hard|last night."
+ }
+}

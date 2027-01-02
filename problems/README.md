@@ -5,7 +5,7 @@ then we hear the right sentence, two examples and a "your turn" question. One to
 
 1. `problems/<name>.json`: the text (copy `borrow-me.json`)
 2. a joke picture `'<name>'` in `engine/problem/gags.js`
-3. the name added to the end of `problems/queue.json`
+3. the name added to the end of `problems/queue.json` (12:00), or `problems/evening.json` (the 18:00 test); never both
 
 Then run `python scripts/check_problems.py --check <name>` until it prints **All good.**, and look at
 `out/problem_<name>.jpg`. `--status` shows how many topics are waiting. In a place without Google Chrome,

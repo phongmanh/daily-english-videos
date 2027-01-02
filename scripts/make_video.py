@@ -1,6 +1,8 @@
 """Decide what today's post is, render it, and write out/meta.json.
 
 18:00 cycle (repeats): 5 x word Short  ->  long video (those 5 words)
+      Test (Jan 2027): while problems/evening.json still has topics, 18:00 is a "problem first" Short too.
+      When they are used up (or the video can't be made) the word Shorts continue by themselves.
 12:00 slot (every day, --kind review): the next "problem first" Short from problems/queue.json
       (a sentence learners often say wrong). When that queue is empty, or the video can't be made,
       a review of words already posted: "Do you remember?" (recall) or an A/B/C quiz, alternating.
@@ -87,10 +89,10 @@ def next_story(public_words):
             return name
     return None
 
-def next_problem():
-    """First topic in problems/queue.json that hasn't been posted yet."""
+def next_problem(queue="queue"):
+    """First topic that hasn't been posted yet, from problems/queue.json (12:00) or problems/evening.json (18:00 test)."""
     done = {e.get("problem") for e in load("state/published.json")["published"]}
-    return next((n for n in load("problems/queue.json")["queue"] if n not in done), None)
+    return next((n for n in load(f"problems/{queue}.json")["queue"] if n not in done), None)
 
 def plan_review(day=None):
     """Story days (Tue/Thu/Sun): the next ready story, if any. Otherwise pick 3 words that are already public,
@@ -142,10 +144,13 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
 
-    kind, arg = a.kind, None
+    kind, arg, style = a.kind, None, None
     if kind == "auto":
         if a.word:
             kind, arg = "word", a.word
+        elif next_problem("evening"):
+            # Recorded as "quiz": both should_run.py and the nightly Claude task count that as today's 18:00 post.
+            kind, style, arg = "quiz", "problem", next_problem("evening")
         else:
             kind, arg = plan()
             if kind is None:
@@ -182,23 +187,27 @@ def main():
     else:
         arg = a.words.split(",") if a.words else plan()[1]
 
-    if kind == "review" and style == "problem":
+    if style == "problem":
         try:
             from engine.problem import render_problem
             tp = load(f"problems/{arg}.json")
             video = os.path.join(a.out, "problem.mp4")
             dur = render_problem(tp, video, preview_png=os.path.join(a.out, "problem.png"))
-            # recorded as a 12:00 review post, like stories, so the upload steps need no special case
-            meta = {"kind": "review", "style": "problem", "problem": arg, "words": [arg], **problem_meta(tp)}
+            # recorded as a normal 12:00 (review) or 18:00 (quiz) post, so the upload steps need no special case
+            meta = {"kind": kind, "style": "problem", "problem": arg, "words": [arg], **problem_meta(tp)}
         except Exception as e:
             if a.kind == "problem":        # asked for by hand: show the error
                 raise
-            print(f"::warning::problem video '{arg}' failed ({e}); making a word review instead")
-            style, arg = plan_review()
-            if style is None:
+            print(f"::warning::problem video '{arg}' failed ({e}); making the usual post instead")
+            if kind == "quiz":             # 18:00: the next word Short
+                style = None
+                kind, arg = plan()
+            else:
+                style, arg = plan_review()
+            if kind is None or (kind == "review" and style is None):
                 print(arg, file=sys.stderr); sys.exit(2)
 
-    if kind == "review" and style == "problem":
+    if style == "problem":
         pass
     elif kind == "review" and style == "story":
         from engine.story import render_story

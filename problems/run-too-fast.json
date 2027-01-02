@@ -1,0 +1,29 @@
+{
+ "name": "run-too-fast",
+ "place": "street",
+ "a": "hoa",
+ "b": "tom",
+ "wrong": "Your car runs too fast.",
+ "wrong_show": "Your car|runs too fast.",
+ "wrong_vi": "= xe bạn chạy bộ nhanh quá ???",
+ "react": "My car has legs?",
+ "right": "You drive too fast.",
+ "right_show": "You drive too fast.",
+ "right_vi": "Bạn chạy xe nhanh quá.",
+ "examples": [
+  {
+   "en": "Slow down, please!",
+   "vi": "Chạy chậm lại đi!"
+  },
+  {
+   "en": "Drive safely!",
+   "vi": "Lái xe cẩn thận nhé!"
+  }
+ ],
+ "quiz": {
+  "vi": "Anh ấy chạy xe rất chậm",
+  "blank": "He _____|very slowly.",
+  "answer": "He drives very slowly.",
+  "answer_show": "He drives|very slowly."
+ }
+}

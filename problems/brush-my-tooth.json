@@ -1,0 +1,29 @@
+{
+ "name": "brush-my-tooth",
+ "place": "home",
+ "a": "tom",
+ "b": "hoa",
+ "wrong": "I brush my tooth.",
+ "wrong_show": "I brush my tooth.",
+ "wrong_vi": "= tôi đánh một cái răng ???",
+ "react": "Only one?",
+ "right": "I brush my teeth.",
+ "right_show": "I brush my teeth.",
+ "right_vi": "Tôi đánh răng.",
+ "examples": [
+  {
+   "en": "One tooth, two teeth.",
+   "vi": "Một cái răng, hai cái răng."
+  },
+  {
+   "en": "My tooth hurts.",
+   "vi": "Tôi bị đau răng."
+  }
+ ],
+ "quiz": {
+  "vi": "Đánh răng đi con!",
+  "blank": "Brush your|_____!",
+  "answer": "Brush your teeth!",
+  "answer_show": "Brush your|teeth!"
+ }
+}

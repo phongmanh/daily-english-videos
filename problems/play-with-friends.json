@@ -1,0 +1,29 @@
+{
+ "name": "play-with-friends",
+ "place": "cafe",
+ "a": "hoa",
+ "b": "nam",
+ "wrong": "I play with my friends.",
+ "wrong_show": "I play with|my friends.",
+ "wrong_vi": "= chơi đồ chơi với bạn ???",
+ "react": "With toys?",
+ "right": "I hang out with my friends.",
+ "right_show": "I hang out with|my friends.",
+ "right_vi": "Tôi đi chơi với bạn.",
+ "examples": [
+  {
+   "en": "Let’s hang out!",
+   "vi": "Đi chơi đi!"
+  },
+  {
+   "en": "We hung out last night.",
+   "vi": "Tối qua tụi mình đi chơi."
+  }
+ ],
+ "quiz": {
+  "vi": "Cuối tuần đi chơi không?",
+  "blank": "Want to _____|this weekend?",
+  "answer": "Want to hang out this weekend?",
+  "answer_show": "Want to hang out|this weekend?"
+ }
+}

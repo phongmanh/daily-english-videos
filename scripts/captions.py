@@ -9,6 +9,7 @@ YouTube gets title + body (+ #shorts for Shorts). Facebook/Instagram get the bod
 BRAND = "Daily English"
 CTA = "🔁 Listen, repeat out loud, and write your own sentence in the comments!"
 SCHEDULE = "📅 New word every day at 6 PM, speaking tip at 12 PM · Từ mới lúc 18:00, sửa lỗi nói lúc 12:00"
+SCHEDULE_PROBLEM = "📅 New videos every day at 12 PM and 6 PM · Video mới lúc 12:00 và 18:00"   # true with or without the 18:00 test
 PLAY = "🧩 Đố bạn đoán được từ hôm qua! Daily word puzzle: https://phongmanh.github.io/daily-english-videos/play/"
 HASHTAGS = "#DailyEnglish #LearnEnglish #EnglishVocabulary #EnglishPronunciation #HocTiengAnh #TuVungTiengAnh"
 TAGS = ["daily english", "learn english", "english vocabulary", "english pronunciation",
@@ -120,7 +121,7 @@ def story_meta(story, words):
             "tags": TAGS + ["english story", "short english story", "learn english with stories"] + names}
 
 def problem_meta(tp):
-    """Problem-first Short: a sentence learners often say wrong, and what to say instead (posted at 12:00)."""
+    """Problem-first Short: a sentence learners often say wrong, and what to say instead (12:00, and 18:00 during the test)."""
     wrong, right = tp["wrong"].rstrip("."), tp["right"].rstrip(".")
     lines = [f"🇻🇳 Bạn có hay nói “{wrong}” không?",
              f"✅ Say: {right} → {tp['right_vi']}", ""] + \
@@ -129,6 +130,6 @@ def problem_meta(tp):
     # "fine": the sentence is correct, just overused
     hook = f"Đừng nói hoài “{wrong}”! Nói sao cho hay?" if tp.get("fine") else f"Đừng nói “{wrong}”! Nói sao cho đúng?"
     return {"title": _fit(f"{hook} | {BRAND} #shorts"),
-            "description": _body(lines, shorts=True),
-            "facebook_description": _body(lines, shorts=False),
+            "description": _body(lines, shorts=True).replace(SCHEDULE, SCHEDULE_PROBLEM),
+            "facebook_description": _body(lines, shorts=False).replace(SCHEDULE, SCHEDULE_PROBLEM),
             "tags": TAGS + ["lỗi sai tiếng anh", "tiếng anh giao tiếp", "common english mistakes", right]}

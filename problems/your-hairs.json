@@ -1,0 +1,29 @@
+{
+ "name": "your-hairs",
+ "place": "cafe",
+ "a": "mai",
+ "b": "nam",
+ "wrong": "I like your hairs.",
+ "wrong_show": "I like your hairs.",
+ "wrong_vi": "= thích vài sợi tóc của bạn ???",
+ "react": "Which ones?",
+ "right": "I like your hair.",
+ "right_show": "I like your hair.",
+ "right_vi": "Tôi thích tóc của bạn.",
+ "examples": [
+  {
+   "en": "Her hair is long.",
+   "vi": "Tóc cô ấy dài."
+  },
+  {
+   "en": "There’s a hair in my soup!",
+   "vi": "Có sợi tóc trong súp!"
+  }
+ ],
+ "quiz": {
+  "vi": "Tóc bạn đẹp quá!",
+  "blank": "Your _____|is beautiful!",
+  "answer": "Your hair is beautiful!",
+  "answer_show": "Your hair|is beautiful!"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "want-a-snake",
+ "place": "home",
+ "a": "nam",
+ "b": "linh",
+ "tag": "Đừng nhầm 2 từ này!",
+ "wrong": "I want a snake.",
+ "wrong_show": "I want a snake.",
+ "wrong_vi": "= tôi muốn một con rắn ???",
+ "react": "A real snake?",
+ "right": "I want a snack.",
+ "right_show": "I want a snack.",
+ "right_vi": "Tôi muốn ăn vặt.",
+ "examples": [
+  {
+   "en": "Do you have any snacks?",
+   "vi": "Bạn có đồ ăn vặt không?"
+  },
+  {
+   "en": "That snake is long!",
+   "vi": "Con rắn đó dài quá!"
+  }
+ ],
+ "quiz": {
+  "vi": "Ăn vặt chút đi!",
+  "blank": "Let’s have|a _____!",
+  "answer": "Let’s have a snack!",
+  "answer_show": "Let’s have|a snack!"
+ }
+}

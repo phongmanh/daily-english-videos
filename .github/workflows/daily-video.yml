@@ -1,7 +1,8 @@
 name: Daily video
 
 # Two posts a day:
-#   18:00  a new word Short every day
+#   18:00  a new word Short every day (two-week test, Jan 2027: a "problem first" Short
+#          while problems/evening.json has topics left, then words again by itself)
 #   12:00  the next "problem first" Short from problems/queue.json; when that queue is empty, a review Short
 #          of words already posted (recall or quiz, or a ready story on Tue/Thu/Sun)
 #   The weekly long video is paused (LONG_VIDEO=off in scripts/make_video.py). When turned back on,

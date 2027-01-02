@@ -1,0 +1,29 @@
+{
+ "name": "wash-my-head",
+ "place": "home",
+ "a": "ben",
+ "b": "linh",
+ "wrong": "I wash my head.",
+ "wrong_show": "I wash my head.",
+ "wrong_vi": "= tôi rửa cái đầu ???",
+ "react": "Like a dish?",
+ "right": "I wash my hair.",
+ "right_show": "I wash my hair.",
+ "right_vi": "Tôi gội đầu.",
+ "examples": [
+  {
+   "en": "My hair is wet.",
+   "vi": "Tóc tôi đang ướt."
+  },
+  {
+   "en": "I need some shampoo.",
+   "vi": "Tôi cần dầu gội."
+  }
+ ],
+ "quiz": {
+  "vi": "Tối nay tôi gội đầu",
+  "blank": "I’ll wash my|_____ tonight.",
+  "answer": "I’ll wash my hair tonight.",
+  "answer_show": "I’ll wash my|hair tonight."
+ }
+}
